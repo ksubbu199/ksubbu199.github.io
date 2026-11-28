@@ -6,6 +6,16 @@
       "siteUrl": "https://news.ycombinator.com/newest",
       "articles": [
         {
+          "id": "https://news.ycombinator.com/item?id=50678901",
+          "author": "tosh",
+          "description": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063\nComments URL: https://news.ycombinator.com/item?id=50678901\nPoints: 543\n# Comments: 208",
+          "link": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+          "publishedOn": "2026-11-28T15:55:54.000Z",
+          "wordCount": 2453,
+          "title": "Silently degrading the model's capabilities is sabotage",
+          "imageUrl": "https://pbs.twimg.com/profile_images/795819168629198849/SBY3ARvZ_400x400.jpg"
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=50676723",
           "author": "DeepLogin",
           "description": "Article URL: https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks\nComments URL: https://news.ycombinator.com/item?id=50676723\nPoints: 547\n# Comments: 229",
@@ -33,6 +43,16 @@
           "publishedOn": "2026-11-28T10:37:40.000Z",
           "wordCount": 2981,
           "title": "Claude Code sabotage: preliminary benchmarking",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50674452",
+          "author": "ultraficial",
+          "description": "Article URL: https://www-cs-faculty.stanford.edu/~knuth/moratorium.html\nComments URL: https://news.ycombinator.com/item?id=50674452\nPoints: 537\n# Comments: 362",
+          "link": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+          "publishedOn": "2026-11-28T03:49:21.000Z",
+          "wordCount": null,
+          "title": "Moratorium",
           "imageUrl": null
         },
         {
@@ -2164,36 +2184,6 @@
           "wordCount": 5047,
           "title": "US Reps Lead Democratic Resolution Opposing A.I. Bubble Bailout for Big Tech",
           "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50302334",
-          "author": "dsr_",
-          "description": "Article URL: https://cyberplace.social/@GossiTheDog/117528831681803563\nComments URL: https://news.ycombinator.com/item?id=50302334\nPoints: 641\n# Comments: 17",
-          "link": "https://cyberplace.social/@GossiTheDog/117528831681803563",
-          "publishedOn": "2026-10-30T11:05:53.000Z",
-          "wordCount": 257,
-          "title": "Backdoors in official Claude Code extensions",
-          "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50301462",
-          "author": "solarist",
-          "description": "Article URL: https://elect.horse/\nComments URL: https://news.ycombinator.com/item?id=50301462\nPoints: 522\n# Comments: 145",
-          "link": "https://elect.horse/",
-          "publishedOn": "2026-10-30T09:14:34.000Z",
-          "wordCount": 211,
-          "title": "elect.horse",
-          "imageUrl": "https://elect.horse/og-image.png"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50300683",
-          "author": "_chall",
-          "description": "https://cursor.com/blog/claude-code-extension-security-notic...\nComments URL: https://news.ycombinator.com/item?id=50300683\nPoints: 597\n# Comments: 407",
-          "link": "https://phorion.io/blog/offical-claude-code-vsx-compromise/",
-          "publishedOn": "2026-10-30T07:09:12.000Z",
-          "wordCount": 2825,
-          "title": "Backdoor in Claude Code for VS Code extension on the Cursor Marketplace",
-          "imageUrl": "https://phorion.io/images/default-social-card.png"
         }
       ]
     },

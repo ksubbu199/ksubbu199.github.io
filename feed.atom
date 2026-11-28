@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://ksubbu199.github.io/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-11-28T17:57:36.189Z</updated>
+    <updated>2026-11-28T23:30:11.407Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://ksubbu199.github.io/index.html"/>
     <link rel="self" href="https://ksubbu199.github.io/feed.atom"/>
@@ -13,6 +13,19 @@
         <updated>2026-11-28T16:18:11.000Z</updated>
         <author>
             <name>Think School</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Silently degrading the model's capabilities is sabotage]]></title>
+        <id>https://news.ycombinator.com/item?id=50678901</id>
+        <link href="https://twitter.com/TimSweeneyEpic/status/2126682647862862063"/>
+        <updated>2026-11-28T15:55:54.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063
+Comments URL: https://news.ycombinator.com/item?id=50678901
+Points: 543
+# Comments: 208]]></summary>
+        <author>
+            <name>tosh</name>
         </author>
     </entry>
     <entry>
@@ -52,6 +65,19 @@ Points: 572
 # Comments: 193]]></summary>
         <author>
             <name>abedelez</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Moratorium]]></title>
+        <id>https://news.ycombinator.com/item?id=50674452</id>
+        <link href="https://www-cs-faculty.stanford.edu/~knuth/moratorium.html"/>
+        <updated>2026-11-28T03:49:21.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://www-cs-faculty.stanford.edu/~knuth/moratorium.html
+Comments URL: https://news.ycombinator.com/item?id=50674452
+Points: 537
+# Comments: 362]]></summary>
+        <author>
+            <name>ultraficial</name>
         </author>
     </entry>
     <entry>
@@ -3220,45 +3246,6 @@ Points: 604
 # Comments: 445]]></summary>
         <author>
             <name>DeepLogin</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Backdoors in official Claude Code extensions]]></title>
-        <id>https://news.ycombinator.com/item?id=50302334</id>
-        <link href="https://cyberplace.social/@GossiTheDog/117528831681803563"/>
-        <updated>2026-10-30T11:05:53.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://cyberplace.social/@GossiTheDog/117528831681803563
-Comments URL: https://news.ycombinator.com/item?id=50302334
-Points: 641
-# Comments: 17]]></summary>
-        <author>
-            <name>dsr_</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[elect.horse]]></title>
-        <id>https://news.ycombinator.com/item?id=50301462</id>
-        <link href="https://elect.horse/"/>
-        <updated>2026-10-30T09:14:34.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://elect.horse/
-Comments URL: https://news.ycombinator.com/item?id=50301462
-Points: 522
-# Comments: 145]]></summary>
-        <author>
-            <name>solarist</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Backdoor in Claude Code for VS Code extension on the Cursor Marketplace]]></title>
-        <id>https://news.ycombinator.com/item?id=50300683</id>
-        <link href="https://phorion.io/blog/offical-claude-code-vsx-compromise/"/>
-        <updated>2026-10-30T07:09:12.000Z</updated>
-        <summary type="html"><![CDATA[https://cursor.com/blog/claude-code-extension-security-notic...
-Comments URL: https://news.ycombinator.com/item?id=50300683
-Points: 597
-# Comments: 407]]></summary>
-        <author>
-            <name>_chall</name>
         </author>
     </entry>
     <entry>
