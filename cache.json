@@ -6,6 +6,26 @@
       "siteUrl": "https://news.ycombinator.com/newest",
       "articles": [
         {
+          "id": "https://news.ycombinator.com/item?id=50681616",
+          "author": "eiiot",
+          "description": "Hey all!\nFor the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay omage to a place that almost feels like a second home.\nI welcome feedback, and hope you have fun exploring!!\nComments URL: https://news.ycombinator.com/item?id=50681616\nPoints: 507\n# Comments: 154",
+          "link": "https://tinysfo.com/",
+          "publishedOn": "2026-11-28T20:19:37.000Z",
+          "wordCount": 2301,
+          "title": "Show HN: I made a tiny live replica of SFO",
+          "imageUrl": "https://tinysfo.com/og-takeoff.jpg"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50681509",
+          "author": "tombakerbuilds",
+          "description": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing\nComments URL: https://news.ycombinator.com/item?id=50681509\nPoints: 508\n# Comments: 275",
+          "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+          "publishedOn": "2026-11-28T20:07:37.000Z",
+          "wordCount": 3950,
+          "title": "Gmail \"Send as\" ends January 2027",
+          "imageUrl": "https://emailfa.st/og.png"
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=50678901",
           "author": "tosh",
           "description": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063\nComments URL: https://news.ycombinator.com/item?id=50678901\nPoints: 543\n# Comments: 208",
@@ -2144,46 +2164,6 @@
           "wordCount": null,
           "title": "Serbia just elected the world's brainiest parliament",
           "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50312408",
-          "author": "soheilpro",
-          "description": "Article URL: http://rhaas.blogspot.com/2026/10/postgres-19-is-late-and-its-ais-fault.html\nComments URL: https://news.ycombinator.com/item?id=50312408\nPoints: 768\n# Comments: 454",
-          "link": "http://rhaas.blogspot.com/2026/10/postgres-19-is-late-and-its-ais-fault.html",
-          "publishedOn": "2026-10-31T01:38:56.000Z",
-          "wordCount": null,
-          "title": "Postgres 19 is late because so many more bugs are being found now",
-          "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50305693",
-          "author": "dorianniemiec",
-          "description": "Article URL: https://newsletter.signoz.io/p/ai-isnt-replacing-sres-its-deskilling\nComments URL: https://news.ycombinator.com/item?id=50305693\nPoints: 560\n# Comments: 411",
-          "link": "https://newsletter.signoz.io/p/ai-isnt-replacing-sres-its-deskilling",
-          "publishedOn": "2026-10-30T15:52:18.000Z",
-          "wordCount": 4243,
-          "title": "AI isn't replacing SREs, it's deskilling them",
-          "imageUrl": "https://substackcdn.com/image/fetch/$s_!Hgvq!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F530d847f-26cb-4ddd-a6de-875cbbaf8fab_6233x4167.webp"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50303172",
-          "author": "domhudson",
-          "description": "Article URL: https://www.wired.com/story/the-dollar63-billion-binance-hack-was-pulled-off-in-just-20-minutes/\nComments URL: https://news.ycombinator.com/item?id=50303172\nPoints: 553\n# Comments: 391",
-          "link": "https://www.wired.com/story/the-dollar63-billion-binance-hack-was-pulled-off-in-just-20-minutes/",
-          "publishedOn": "2026-10-30T12:50:01.000Z",
-          "wordCount": 28385,
-          "title": "The $6.3B Binance hack was pulled off in just 20 minutes",
-          "imageUrl": "https://media.wired.com/photos/6ae463bdc091c8b8d1ec019e/191:100/w_1280,c_limit/102026-Binance%20Hacked.jpg"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50302814",
-          "author": "DeepLogin",
-          "description": "Article URL: https://progressives.house.gov/2026/10/reps-casar-waters-lead-democratic-resolution-opposing-a-i-bubble-bailout-for-big-tech-commit-to-protecting-american-people-instead\nComments URL: https://news.ycombinator.com/item?id=50302814\nPoints: 604\n# Comments: 445",
-          "link": "https://progressives.house.gov/2026/10/reps-casar-waters-lead-democratic-resolution-opposing-a-i-bubble-bailout-for-big-tech-commit-to-protecting-american-people-instead",
-          "publishedOn": "2026-10-30T12:08:00.000Z",
-          "wordCount": 5047,
-          "title": "US Reps Lead Democratic Resolution Opposing A.I. Bubble Bailout for Big Tech",
-          "imageUrl": null
         }
       ]
     },
@@ -2391,6 +2371,46 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKZozRVHRYsYHGEyNKuhhdA",
       "siteUrl": "https://www.youtube.com/channel/UCKZozRVHRYsYHGEyNKuhhdA",
       "articles": [
+        {
+          "id": "https://www.youtube.com/shorts/4XdjFcauEmk",
+          "author": null,
+          "description": "Is investing in India essentially a bet against the AI revolution?Akshat Shrivastava, investor and founder of Wisdom Hatch, challenges the narrative around I...",
+          "link": "https://www.youtube.com/shorts/4XdjFcauEmk",
+          "publishedOn": "2026-11-29T14:45:03.000Z",
+          "wordCount": 4642,
+          "title": "What If the AI Revolution Is Bad News for Indian Investors?",
+          "imageUrl": "https://i.ytimg.com/vi/4XdjFcauEmk/oar2.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLDqWYiXpL_35d2Yfxf1N--mJyBFoQ"
+        },
+        {
+          "id": "https://www.youtube.com/shorts/me8EziIhgaM",
+          "author": null,
+          "description": "Is India's economic growth translating into real opportunities for investors?Akshat Shrivastava, investor and founder of Wisdom Hatch, questions India's manu...",
+          "link": "https://www.youtube.com/shorts/me8EziIhgaM",
+          "publishedOn": "2026-11-29T14:30:34.000Z",
+          "wordCount": 3510,
+          "title": "Is India Missing Out on the Next Wave of Wealth Creation?",
+          "imageUrl": "https://i.ytimg.com/vi/me8EziIhgaM/oar2.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLAmDLXtw3R577mWHoCY5KFTjL6NeQ"
+        },
+        {
+          "id": "https://www.youtube.com/shorts/Ak3pZRFgKok",
+          "author": null,
+          "description": "Is India still a great investment opportunity?Akshat Shrivastava, investor and founder of Wisdom Hatch, and Harsh Madhusudan, equity fund manager, debate Ind...",
+          "link": "https://www.youtube.com/shorts/Ak3pZRFgKok",
+          "publishedOn": "2026-11-29T14:00:07.000Z",
+          "wordCount": 3448,
+          "title": "Is India Still the Best Place for Indians to Invest?",
+          "imageUrl": "https://i.ytimg.com/vi/Ak3pZRFgKok/oar2.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLBLiRcwvBvCkwpj4Ap_YI7PImLrrA"
+        },
+        {
+          "id": "https://www.youtube.com/watch?v=DwluoN67e84",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=DwluoN67e84",
+          "publishedOn": "2026-11-29T12:06:58.000Z",
+          "wordCount": null,
+          "title": "2 Years, Zero Returns: Is the Indian Stock Market Dead Money? | India’s Great Investment Debate",
+          "imageUrl": null
+        },
         {
           "id": "https://www.youtube.com/watch?v=zMp7glg5pp0",
           "author": null,
