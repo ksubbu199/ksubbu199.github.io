@@ -6,6 +6,36 @@
       "siteUrl": "https://news.ycombinator.com/newest",
       "articles": [
         {
+          "id": "https://news.ycombinator.com/item?id=50697631",
+          "author": "spichakovda",
+          "description": "I'm an independent iOS developer. On September 22, 2026, 44 minutes after an update of my app finished processing, Apple suspended my Apple Developer Program membership. The email said my business \"might involve dealing with or transacting with digital assets\" because I'm \"located in the Russian Federation or the Republic of Belarus\".\nBoth points are wrong:\n- My app shows public exchange rates (including USDT) for exchange points in Argentina. It does not hold, trade, exchange or advise on any digital assets.\n- I'm an Argentine citizen with residence in Argentina. My account was originally registered years ago with Russian documents, which I believe is what an automated screening flagged.\nThe same day I sent everything Apple asked for: written confirmation, Argentine ID, tax registration, citizenship certificate.\nSince then:\n- 0 decisions, 0 explanations, 0 named contacts\n- a formal notice under the Developer Program License Agreement, by email and registered mail: no reply after the 14-day deadline\n- several support cases: only auto-replies\n- phone support is now \"unavailable\" for my account, even during business hours\n- a GDPR / data access request: only an auto-reply so far\nI'm not asking for special treatment. I'm asking Apple to look at the documents it requested and make a decision. Instead, a developer's livelihood can be switched off by an automated flag, with no human, no timeline and no way to appeal.\nI'm honestly very disappointed. I've built for Apple platforms for years, and I didn't expect a company that talks so much about developers to leave one in limbo for more than two months.\nIf anyone at Apple sees this: Team ID 5XJCC23FML. I'm ready to re-verify my identity today.\nHas anyone gone through something similar and actually got it resolved?\nComments URL: https://news.ycombinator.com/item?id=50697631\nPoints: 552\n# Comments: 176",
+          "link": "https://news.ycombinator.com/item?id=50697631",
+          "publishedOn": "2026-11-30T09:28:41.000Z",
+          "wordCount": 9980,
+          "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50693315",
+          "author": "ondas",
+          "description": "Article URL: https://bannedfromgoogle.com/\nComments URL: https://news.ycombinator.com/item?id=50693315\nPoints: 767\n# Comments: 347",
+          "link": "https://bannedfromgoogle.com/",
+          "publishedOn": "2026-11-29T23:02:27.000Z",
+          "wordCount": 458,
+          "title": "Banned from Google?",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50691466",
+          "author": "bifftastic",
+          "description": "Article URL: https://twitter.com/AndrewCurran_/status/2127127873802911864\nComments URL: https://news.ycombinator.com/item?id=50691466\nPoints: 553\n# Comments: 469",
+          "link": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+          "publishedOn": "2026-11-29T19:54:02.000Z",
+          "wordCount": 8060,
+          "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+          "imageUrl": "https://pbs.twimg.com/media/HYUThxtaYAAsYpT?format=webp&name=large"
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=50690685",
           "author": "amaccuish",
           "description": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/\nComments URL: https://news.ycombinator.com/item?id=50690685\nPoints: 511\n# Comments: 253",
@@ -34,6 +64,16 @@
           "wordCount": 9496,
           "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
           "imageUrl": "https://opengraph.githubassets.com/a732bef6e5bb73dec525cf37fe11cde3919b6deed8d1f9565057c87590e89675/google-antigravity/antigravity-cli/issues/1890"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50684400",
+          "author": "ChrisArchitect",
+          "description": "Article URL: https://www.attentionshoppers.net/\nComments URL: https://news.ycombinator.com/item?id=50684400\nPoints: 518\n# Comments: 159",
+          "link": "https://www.attentionshoppers.net/",
+          "publishedOn": "2026-11-29T02:24:23.000Z",
+          "wordCount": 525,
+          "title": "Attention Kmart shoppers – music played over the store PA",
+          "imageUrl": "https://www.attentionshoppers.net/assets/og.png"
         },
         {
           "id": "https://news.ycombinator.com/item?id=50682381",
@@ -2164,36 +2204,6 @@
           "wordCount": null,
           "title": "Restrooms along the Norwegian Scenic Routes",
           "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50320963",
-          "author": "ecares",
-          "description": "Article URL: https://www.smithsonianmag.com/science-nature/italian-farmer-found-unknown-seeds-attic-with-nothing-lose-planted-them-result-biblical-180989644/\nComments URL: https://news.ycombinator.com/item?id=50320963\nPoints: 592\n# Comments: 173",
-          "link": "https://www.smithsonianmag.com/science-nature/italian-farmer-found-unknown-seeds-attic-with-nothing-lose-planted-them-result-biblical-180989644/",
-          "publishedOn": "2026-10-31T22:41:06.000Z",
-          "wordCount": 3570,
-          "title": "An Italian farmer found some unknown seeds in his attic and planted them",
-          "imageUrl": "https://th-thumbnailer.cdn-si-edu.com/_-X8sWyx82CD0eX5ZxIF7dcS2X8=/fit-in/1600x0/filters:focal(1181x787:1182x788)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/37/95/3795362b-64a6-4d5f-b7df-67aa18192521/l2190910.jpg"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50319510",
-          "author": "karpathy",
-          "description": "YouTube-style UI over 6,454 videos sourced from 39,834 HN comments since 2007.\nhttps://hackertube.org/\nComments URL: https://news.ycombinator.com/item?id=50319510\nPoints: 715\n# Comments: 241",
-          "link": "https://karpathy.bearblog.dev/hacker-tube/",
-          "publishedOn": "2026-10-31T19:56:53.000Z",
-          "wordCount": 1038,
-          "title": "HackerTube: YouTube built from videos recommended by HN",
-          "imageUrl": "https://bearblog.dev/static/og-image.png"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50319143",
-          "author": "oger",
-          "description": "Article URL: https://atlasum.net/blog/cve-2026-98432-linux-ipv4-tcp-uaf\nComments URL: https://news.ycombinator.com/item?id=50319143\nPoints: 585\n# Comments: 287",
-          "link": "https://atlasum.net/blog/cve-2026-98432-linux-ipv4-tcp-uaf",
-          "publishedOn": "2026-10-31T19:16:30.000Z",
-          "wordCount": 16367,
-          "title": "TCP Use-After-Free: CVE-2026-98432 / CVSS 9.8",
-          "imageUrl": "https://atlasum.net/blog/cve-2026-98432-linux-ipv4-tcp-uaf/opengraph-image"
         }
       ]
     },
@@ -2619,16 +2629,6 @@
           "publishedOn": "2026-11-01T05:00:37.000Z",
           "wordCount": null,
           "title": "How Small Brands Become Giants | The Business Secrets Behind Epigamia, Veeba and Go Zero",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=Ub4ZmBuSA7Q",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=Ub4ZmBuSA7Q",
-          "publishedOn": "2026-10-31T16:26:32.000Z",
-          "wordCount": null,
-          "title": "Israel's Election Shock! | How Netanyahu Lost His Majority and Why the World Is Watching?",
           "imageUrl": null
         }
       ]
