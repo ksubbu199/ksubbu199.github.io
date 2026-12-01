@@ -6,6 +6,56 @@
       "siteUrl": "https://news.ycombinator.com/newest",
       "articles": [
         {
+          "id": "https://news.ycombinator.com/item?id=50707834",
+          "author": "nwcs",
+          "description": "Article URL: https://cirg.org/statements/1/\nComments URL: https://news.ycombinator.com/item?id=50707834\nPoints: 501\n# Comments: 283",
+          "link": "https://cirg.org/statements/1/",
+          "publishedOn": "2026-11-30T22:55:32.000Z",
+          "wordCount": 1223,
+          "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50701252",
+          "author": "aklein",
+          "description": "See also \nhttps://www.theguardian.com/technology/2026/nov/30/anthropic...\nhttps://scottaaronson.blog/?p=10405\nComments URL: https://news.ycombinator.com/item?id=50701252\nPoints: 540\n# Comments: 737",
+          "link": "https://twitter.com/justalexoki/status/2127397764250456277",
+          "publishedOn": "2026-11-30T15:41:36.000Z",
+          "wordCount": 2466,
+          "title": "Cryptanalytic result from Anthropic: paper title leaked",
+          "imageUrl": "https://pbs.twimg.com/media/HYYI_KBXMAAvcAq?format=webp&name=large"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50699217",
+          "author": "umjunsik132",
+          "description": "Article URL: https://weights-as-code.pages.dev/\nComments URL: https://news.ycombinator.com/item?id=50699217\nPoints: 503\n# Comments: 167",
+          "link": "https://weights-as-code.pages.dev/",
+          "publishedOn": "2026-11-30T13:00:19.000Z",
+          "wordCount": 914,
+          "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+          "imageUrl": "https://weights-as-code.pages.dev/og.png"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50698903",
+          "author": "rreyes1979",
+          "description": "Article URL: https://github.com/QuixiAI/nvdriver\nComments URL: https://news.ycombinator.com/item?id=50698903\nPoints: 851\n# Comments: 419",
+          "link": "https://github.com/QuixiAI/nvdriver",
+          "publishedOn": "2026-11-30T12:24:47.000Z",
+          "wordCount": 7093,
+          "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+          "imageUrl": "https://opengraph.githubassets.com/c2926625794e7dd3468277b034c73b967e292627443f6d652000c18f59da94a0/QuixiAI/nvdriver"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50698797",
+          "author": "nvmdbljstm",
+          "description": "Article URL: https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/\nComments URL: https://news.ycombinator.com/item?id=50698797\nPoints: 1050\n# Comments: 352",
+          "link": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+          "publishedOn": "2026-11-30T12:09:28.000Z",
+          "wordCount": null,
+          "title": "People report Claude sabotages any ML-related projects/tasks",
+          "imageUrl": null
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=50697631",
           "author": "spichakovda",
           "description": "I'm an independent iOS developer. On September 22, 2026, 44 minutes after an update of my app finished processing, Apple suspended my Apple Developer Program membership. The email said my business \"might involve dealing with or transacting with digital assets\" because I'm \"located in the Russian Federation or the Republic of Belarus\".\nBoth points are wrong:\n- My app shows public exchange rates (including USDT) for exchange points in Argentina. It does not hold, trade, exchange or advise on any digital assets.\n- I'm an Argentine citizen with residence in Argentina. My account was originally registered years ago with Russian documents, which I believe is what an automated screening flagged.\nThe same day I sent everything Apple asked for: written confirmation, Argentine ID, tax registration, citizenship certificate.\nSince then:\n- 0 decisions, 0 explanations, 0 named contacts\n- a formal notice under the Developer Program License Agreement, by email and registered mail: no reply after the 14-day deadline\n- several support cases: only auto-replies\n- phone support is now \"unavailable\" for my account, even during business hours\n- a GDPR / data access request: only an auto-reply so far\nI'm not asking for special treatment. I'm asking Apple to look at the documents it requested and make a decision. Instead, a developer's livelihood can be switched off by an automated flag, with no human, no timeline and no way to appeal.\nI'm honestly very disappointed. I've built for Apple platforms for years, and I didn't expect a company that talks so much about developers to leave one in limbo for more than two months.\nIf anyone at Apple sees this: Team ID 5XJCC23FML. I'm ready to re-verify my identity today.\nHas anyone gone through something similar and actually got it resolved?\nComments URL: https://news.ycombinator.com/item?id=50697631\nPoints: 552\n# Comments: 176",
@@ -14,6 +64,16 @@
           "wordCount": 9980,
           "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
           "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50693649",
+          "author": "nhatcher",
+          "description": "https://www.scientificamerican.com/article/amateur-astronome...\nComments URL: https://news.ycombinator.com/item?id=50693649\nPoints: 522\n# Comments: 196",
+          "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+          "publishedOn": "2026-11-29T23:39:37.000Z",
+          "wordCount": 1151,
+          "title": "Claude and I found a dwarf planet candidate",
+          "imageUrl": "https://joshuawolk.com/_next/image?url=https%3A%2F%2Fh5wg5tjy3d6s6uco.public.blob.vercel-storage.com%2F00_slideshow_hero-7Y6IbTcG8Tt5Pi38wyjC6UvH8n7TJF.gif&w=1200&q=75"
         },
         {
           "id": "https://news.ycombinator.com/item?id=50693315",
@@ -44,6 +104,16 @@
           "wordCount": null,
           "title": "Why I can't sell you a €1 email inbox",
           "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50689816",
+          "author": "madflojo",
+          "description": "Article URL: https://bencane.com/posts/2026-11-25-failover-often/\nComments URL: https://news.ycombinator.com/item?id=50689816\nPoints: 538\n# Comments: 142",
+          "link": "https://bencane.com/posts/2026-11-25-failover-often/",
+          "publishedOn": "2026-11-29T17:02:54.000Z",
+          "wordCount": 1224,
+          "title": "If you want failover to work well, use it often",
+          "imageUrl": "https://bencane.com/assets/images/posts/2026-11-25-failover-often.png"
         },
         {
           "id": "https://news.ycombinator.com/item?id=50687973",
@@ -2174,36 +2244,6 @@
           "wordCount": 40769,
           "title": "Ask HN: Which TV do you recommend for privacy?",
           "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50326821",
-          "author": "roansh",
-          "description": "Saw Karpathy's HackerTube and wanted the same thing for books. So I had Claude build one (Opus 5.5).\nIt's ~16.5k books that at least two different HN commenters brought up, from 2007 till now. Each book links back to the comments that mentioned it. Data is downloadable from the about page.\nTo be clear: Claude wrote almost all of it, including the data pipeline and the site. I mostly steered and made calls, bought the domain name, etc.\nIt counts mentions, so it's not perfect (praising a book and trashing it both count). If your favourite book is missing or matched to the wrong thing, tell me.\nComments URL: https://news.ycombinator.com/item?id=50326821\nPoints: 821\n# Comments: 166",
-          "link": "https://hackerbooks.org/",
-          "publishedOn": "2026-11-01T15:58:28.000Z",
-          "wordCount": 141,
-          "title": "Show HN: HackerBooks – HackerTube, but for books mentioned on HN",
-          "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50326099",
-          "author": "entryleveljobsc",
-          "description": "Article URL: https://www.reddit.com/r/technology/comments/1xl2pr3/lenovos_encrypted_fingerprint_usb_drive_is_just/\nComments URL: https://news.ycombinator.com/item?id=50326099\nPoints: 547\n# Comments: 170",
-          "link": "https://www.reddit.com/r/technology/comments/1xl2pr3/lenovos_encrypted_fingerprint_usb_drive_is_just/",
-          "publishedOn": "2026-11-01T14:34:43.000Z",
-          "wordCount": null,
-          "title": "Lenovo's 'encrypted' fingerprint USB is just an unencrypted SD card in a case",
-          "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50324388",
-          "author": "giuliomagnifico",
-          "description": "Article URL: https://www.visitnorway.com/plan-your-trip/travel-tips-a-z/norwegian-scenic-routes/worlds-best-toilets/\nComments URL: https://news.ycombinator.com/item?id=50324388\nPoints: 592\n# Comments: 338",
-          "link": "https://www.visitnorway.com/plan-your-trip/travel-tips-a-z/norwegian-scenic-routes/worlds-best-toilets/",
-          "publishedOn": "2026-11-01T10:47:58.000Z",
-          "wordCount": null,
-          "title": "Restrooms along the Norwegian Scenic Routes",
-          "imageUrl": null
         }
       ]
     },
@@ -2411,6 +2451,16 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKZozRVHRYsYHGEyNKuhhdA",
       "siteUrl": "https://www.youtube.com/channel/UCKZozRVHRYsYHGEyNKuhhdA",
       "articles": [
+        {
+          "id": "https://www.youtube.com/watch?v=XtvtzFF7-Ac",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=XtvtzFF7-Ac",
+          "publishedOn": "2026-11-30T16:10:21.000Z",
+          "wordCount": null,
+          "title": "India’s Game of Thrones! | How the Delimitation Bill Could Change Who Rules India",
+          "imageUrl": null
+        },
         {
           "id": "https://www.youtube.com/shorts/FLDVh2M8GeQ",
           "author": null,
@@ -2620,16 +2670,6 @@
           "wordCount": 3585,
           "title": "How to build a ₹100 crore brand in India!",
           "imageUrl": "https://i.ytimg.com/vi/rmBNnDlJrYk/oardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLCxRCGkg4vmZFgLbeunWPOgRLN7BQ"
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=mfvOJYW25JQ",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=mfvOJYW25JQ",
-          "publishedOn": "2026-11-01T05:00:37.000Z",
-          "wordCount": null,
-          "title": "How Small Brands Become Giants | The Business Secrets Behind Epigamia, Veeba and Go Zero",
-          "imageUrl": null
         }
       ]
     },

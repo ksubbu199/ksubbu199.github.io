@@ -2,10 +2,86 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://ksubbu199.github.io/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-11-30T15:03:37.333Z</updated>
+    <updated>2026-12-01T06:27:05.166Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://ksubbu199.github.io/index.html"/>
     <link rel="self" href="https://ksubbu199.github.io/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Initial Assessment of Anthropic's Findings on Lattice Cryptography]]></title>
+        <id>https://news.ycombinator.com/item?id=50707834</id>
+        <link href="https://cirg.org/statements/1/"/>
+        <updated>2026-11-30T22:55:32.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://cirg.org/statements/1/
+Comments URL: https://news.ycombinator.com/item?id=50707834
+Points: 501
+# Comments: 283]]></summary>
+        <author>
+            <name>nwcs</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[India’s Game of Thrones! | How the Delimitation Bill Could Change Who Rules India]]></title>
+        <id>https://www.youtube.com/watch?v=XtvtzFF7-Ac</id>
+        <link href="https://www.youtube.com/watch?v=XtvtzFF7-Ac"/>
+        <updated>2026-11-30T16:10:21.000Z</updated>
+        <author>
+            <name>Think School</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cryptanalytic result from Anthropic: paper title leaked]]></title>
+        <id>https://news.ycombinator.com/item?id=50701252</id>
+        <link href="https://twitter.com/justalexoki/status/2127397764250456277"/>
+        <updated>2026-11-30T15:41:36.000Z</updated>
+        <summary type="html"><![CDATA[See also 
+https://www.theguardian.com/technology/2026/nov/30/anthropic...
+https://scottaaronson.blog/?p=10405
+Comments URL: https://news.ycombinator.com/item?id=50701252
+Points: 540
+# Comments: 737]]></summary>
+        <author>
+            <name>aklein</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I built an LLM where Gemini 4 wrote the initial weights as code]]></title>
+        <id>https://news.ycombinator.com/item?id=50699217</id>
+        <link href="https://weights-as-code.pages.dev/"/>
+        <updated>2026-11-30T13:00:19.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://weights-as-code.pages.dev/
+Comments URL: https://news.ycombinator.com/item?id=50699217
+Points: 503
+# Comments: 167]]></summary>
+        <author>
+            <name>umjunsik132</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs]]></title>
+        <id>https://news.ycombinator.com/item?id=50698903</id>
+        <link href="https://github.com/QuixiAI/nvdriver"/>
+        <updated>2026-11-30T12:24:47.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://github.com/QuixiAI/nvdriver
+Comments URL: https://news.ycombinator.com/item?id=50698903
+Points: 851
+# Comments: 419]]></summary>
+        <author>
+            <name>rreyes1979</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[People report Claude sabotages any ML-related projects/tasks]]></title>
+        <id>https://news.ycombinator.com/item?id=50698797</id>
+        <link href="https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/"/>
+        <updated>2026-11-30T12:09:28.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/
+Comments URL: https://news.ycombinator.com/item?id=50698797
+Points: 1050
+# Comments: 352]]></summary>
+        <author>
+            <name>nvmdbljstm</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Ask HN: Apple suspended my dev account 69 days ago and no human will respond]]></title>
         <id>https://news.ycombinator.com/item?id=50697631</id>
@@ -31,6 +107,19 @@ Points: 552
 # Comments: 176]]></summary>
         <author>
             <name>spichakovda</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Claude and I found a dwarf planet candidate]]></title>
+        <id>https://news.ycombinator.com/item?id=50693649</id>
+        <link href="https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"/>
+        <updated>2026-11-29T23:39:37.000Z</updated>
+        <summary type="html"><![CDATA[https://www.scientificamerican.com/article/amateur-astronome...
+Comments URL: https://news.ycombinator.com/item?id=50693649
+Points: 522
+# Comments: 196]]></summary>
+        <author>
+            <name>nhatcher</name>
         </author>
     </entry>
     <entry>
@@ -100,6 +189,19 @@ Points: 511
 # Comments: 253]]></summary>
         <author>
             <name>amaccuish</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[If you want failover to work well, use it often]]></title>
+        <id>https://news.ycombinator.com/item?id=50689816</id>
+        <link href="https://bencane.com/posts/2026-11-25-failover-often/"/>
+        <updated>2026-11-29T17:02:54.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://bencane.com/posts/2026-11-25-failover-often/
+Comments URL: https://news.ycombinator.com/item?id=50689816
+Points: 538
+# Comments: 142]]></summary>
+        <author>
+            <name>madflojo</name>
         </author>
     </entry>
     <entry>
@@ -3287,57 +3389,6 @@ Points: 631
 # Comments: 750]]></summary>
         <author>
             <name>LecroJS</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: HackerBooks – HackerTube, but for books mentioned on HN]]></title>
-        <id>https://news.ycombinator.com/item?id=50326821</id>
-        <link href="https://hackerbooks.org/"/>
-        <updated>2026-11-01T15:58:28.000Z</updated>
-        <summary type="html"><![CDATA[Saw Karpathy's HackerTube and wanted the same thing for books. So I had Claude build one (Opus 5.5).
-It's ~16.5k books that at least two different HN commenters brought up, from 2007 till now. Each book links back to the comments that mentioned it. Data is downloadable from the about page.
-To be clear: Claude wrote almost all of it, including the data pipeline and the site. I mostly steered and made calls, bought the domain name, etc.
-It counts mentions, so it's not perfect (praising a book and trashing it both count). If your favourite book is missing or matched to the wrong thing, tell me.
-Comments URL: https://news.ycombinator.com/item?id=50326821
-Points: 821
-# Comments: 166]]></summary>
-        <author>
-            <name>roansh</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Lenovo's 'encrypted' fingerprint USB is just an unencrypted SD card in a case]]></title>
-        <id>https://news.ycombinator.com/item?id=50326099</id>
-        <link href="https://www.reddit.com/r/technology/comments/1xl2pr3/lenovos_encrypted_fingerprint_usb_drive_is_just/"/>
-        <updated>2026-11-01T14:34:43.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://www.reddit.com/r/technology/comments/1xl2pr3/lenovos_encrypted_fingerprint_usb_drive_is_just/
-Comments URL: https://news.ycombinator.com/item?id=50326099
-Points: 547
-# Comments: 170]]></summary>
-        <author>
-            <name>entryleveljobsc</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Restrooms along the Norwegian Scenic Routes]]></title>
-        <id>https://news.ycombinator.com/item?id=50324388</id>
-        <link href="https://www.visitnorway.com/plan-your-trip/travel-tips-a-z/norwegian-scenic-routes/worlds-best-toilets/"/>
-        <updated>2026-11-01T10:47:58.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://www.visitnorway.com/plan-your-trip/travel-tips-a-z/norwegian-scenic-routes/worlds-best-toilets/
-Comments URL: https://news.ycombinator.com/item?id=50324388
-Points: 592
-# Comments: 338]]></summary>
-        <author>
-            <name>giuliomagnifico</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How Small Brands Become Giants | The Business Secrets Behind Epigamia, Veeba and Go Zero]]></title>
-        <id>https://www.youtube.com/watch?v=mfvOJYW25JQ</id>
-        <link href="https://www.youtube.com/watch?v=mfvOJYW25JQ"/>
-        <updated>2026-11-01T05:00:37.000Z</updated>
-        <author>
-            <name>Think School</name>
         </author>
     </entry>
     <entry>
