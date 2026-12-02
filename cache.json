@@ -6,6 +6,76 @@
       "siteUrl": "https://news.ycombinator.com/newest",
       "articles": [
         {
+          "id": "https://news.ycombinator.com/item?id=50722317",
+          "author": "United857",
+          "description": "https://berkshirehathaway.com/dec0126.pdf\nhttps://www.nbcnews.com/business/business-news/warren-buffet...\nComments URL: https://news.ycombinator.com/item?id=50722317\nPoints: 1293\n# Comments: 505",
+          "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+          "publishedOn": "2026-12-01T23:04:12.000Z",
+          "wordCount": 21741,
+          "title": "Warren Buffett has died",
+          "imageUrl": "https://image.cnbcfm.com/api/v1/image/104864179-20150331-0014-1180.jpg?v=1784647282&w=1920&h=1080"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50718402",
+          "author": "mtw14",
+          "description": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-...\nhttps://huggingface.co/Amazon-FMR/Ergo, https://huggingface.co/collections/Amazon-FMR/amazon-ergo\nComments URL: https://news.ycombinator.com/item?id=50718402\nPoints: 1121\n# Comments: 462",
+          "link": "https://www.aboutamazon.com/amazon-ergo",
+          "publishedOn": "2026-12-01T17:52:30.000Z",
+          "wordCount": 11061,
+          "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+          "imageUrl": "https://assets.aboutamazon.com/dims4/default/2949f79/2147483647/strip/true/crop/2000x1000+0+63/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F06%2F6f%2Ff4da98dd4557afc36ebf304929a7%2Fergo-hyphen.jpg"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50717648",
+          "author": "toomuchtodo",
+          "description": "https://www.bbc.com/news/live/cq99erdvv2v4t\nhttps://www.theguardian.com/film/2026/dec/01/michael-caine-a...\nhttps://www.nytimes.com/2026/12/01/movies/michael-caine-dead..., https://archive.is/bTKjQ\nComments URL: https://news.ycombinator.com/item?id=50717648\nPoints: 613\n# Comments: 166",
+          "link": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+          "publishedOn": "2026-12-01T17:09:12.000Z",
+          "wordCount": 14613,
+          "title": "Michael Caine has died",
+          "imageUrl": "https://deadline.com/wp-content/uploads/2026/12/Michael-Caine-obit.jpg?w=1000"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50716305",
+          "author": "_delirium",
+          "description": "https://www.fastcompany.com/91650570/chaotic-rollout-anthrop...\nComments URL: https://news.ycombinator.com/item?id=50716305\nPoints: 519\n# Comments: 292",
+          "link": "https://www.argmin.net/p/cryptopocalypse",
+          "publishedOn": "2026-12-01T15:37:49.000Z",
+          "wordCount": 3025,
+          "title": "Cryptopocalypse",
+          "imageUrl": "https://substackcdn.com/image/fetch/$s_!tXrc!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffeacda57-ab01-45a1-ac7b-ef05db0a9884_840x600.jpeg"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50714945",
+          "author": "meffmadd",
+          "description": "Article URL: https://adventofcode.com/2026\nComments URL: https://news.ycombinator.com/item?id=50714945\nPoints: 746\n# Comments: 4",
+          "link": "https://adventofcode.com/2026",
+          "publishedOn": "2026-12-01T13:47:57.000Z",
+          "wordCount": 314,
+          "title": "Advent of Code 2026",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50712416",
+          "author": "PaoloBarbolini",
+          "description": "Article URL: https://www.hetzner.com/ai/inference-api/\nComments URL: https://news.ycombinator.com/item?id=50712416\nPoints: 535\n# Comments: 174",
+          "link": "https://www.hetzner.com/ai/inference-api/",
+          "publishedOn": "2026-12-01T08:51:47.000Z",
+          "wordCount": 2184,
+          "title": "Hetzner Inference API",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50707866",
+          "author": "kartik147",
+          "description": "Article URL: https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/\nComments URL: https://news.ycombinator.com/item?id=50707866\nPoints: 689\n# Comments: 563",
+          "link": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+          "publishedOn": "2026-11-30T22:58:26.000Z",
+          "wordCount": 2710,
+          "title": "Best Buy putting 4k UHD discs back on store shelves",
+          "imageUrl": "https://cdn.mediaplaynews.com/wp-content/uploads/2025/11/best-buy-storefront.jpg"
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=50707834",
           "author": "nwcs",
           "description": "Article URL: https://cirg.org/statements/1/\nComments URL: https://news.ycombinator.com/item?id=50707834\nPoints: 501\n# Comments: 283",
@@ -16,6 +86,36 @@
           "imageUrl": null
         },
         {
+          "id": "https://news.ycombinator.com/item?id=50705136",
+          "author": "Vxtzq",
+          "description": "Article URL: https://www.crowdgpt.net/\nComments URL: https://news.ycombinator.com/item?id=50705136\nPoints: 587\n# Comments: 238",
+          "link": "https://www.crowdgpt.net/",
+          "publishedOn": "2026-11-30T19:48:01.000Z",
+          "wordCount": 38981,
+          "title": "CrowdGPT – A Collaboratively Trained AI",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50704546",
+          "author": "theanonymousone",
+          "description": "Article URL: https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/\nComments URL: https://news.ycombinator.com/item?id=50704546\nPoints: 581\n# Comments: 254",
+          "link": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
+          "publishedOn": "2026-11-30T19:15:22.000Z",
+          "wordCount": null,
+          "title": "Philip Emanuel Weidmann has died",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50701252",
+          "author": "aklein",
+          "description": "See also\nhttps://twitter.com/justalexoki/status/2127397764250456277\nhttps://www.theguardian.com/technology/2026/nov/30/anthropic...\nComments URL: https://news.ycombinator.com/item?id=50701252\nPoints: 556\n# Comments: 772",
+          "link": "https://scottaaronson.blog/?p=10405",
+          "publishedOn": "2026-11-30T15:41:36.000Z",
+          "wordCount": 19149,
+          "title": "Cryptanalytic result from Anthropic: paper title leaked",
+          "imageUrl": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvc2NvdHRhYXJvbnNvbi5ibG9nXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDIxXC8xMFwvY3JvcHBlZC1KYWNrZXQuZ2lmIiwidHh0IjoiU2h0ZXRsLU9wdGltaXplZCIsInRlbXBsYXRlIjoiZWRnZSIsImZvbnQiOiIiLCJibG9nX2lkIjoxMjk1MjA1ODB9.siOtN7gHw4tefA_rZickBw4GfI6tPxGgOQ1AXr2ZoOQMQ"
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=50701252",
           "author": "aklein",
           "description": "See also \nhttps://www.theguardian.com/technology/2026/nov/30/anthropic...\nhttps://scottaaronson.blog/?p=10405\nComments URL: https://news.ycombinator.com/item?id=50701252\nPoints: 540\n# Comments: 737",
@@ -24,6 +124,16 @@
           "wordCount": 2466,
           "title": "Cryptanalytic result from Anthropic: paper title leaked",
           "imageUrl": "https://pbs.twimg.com/media/HYYI_KBXMAAvcAq?format=webp&name=large"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50699609",
+          "author": "denysvitali",
+          "description": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-model...\nComments URL: https://news.ycombinator.com/item?id=50699609\nPoints: 546\n# Comments: 1177",
+          "link": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "publishedOn": "2026-11-30T13:35:52.000Z",
+          "wordCount": 9454,
+          "title": "We Must Pace the Frontier, Part 2",
+          "imageUrl": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2/opengraph-image?31ae5ca1f2759cab"
         },
         {
           "id": "https://news.ycombinator.com/item?id=50699217",
@@ -2194,56 +2304,6 @@
           "wordCount": 2446,
           "title": "Jailbreaking my car's navigation system just so I can change the time",
           "imageUrl": "https://blog.nns.ee/img/logo.png"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50337608",
-          "author": "chalmovsky",
-          "description": "Article URL: https://chalmovsky.com/posts/wtf-ubuntu\nComments URL: https://news.ycombinator.com/item?id=50337608\nPoints: 725\n# Comments: 364",
-          "link": "https://chalmovsky.com/posts/wtf-ubuntu",
-          "publishedOn": "2026-11-02T14:52:00.000Z",
-          "wordCount": 482,
-          "title": "WTF Ubuntu?",
-          "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50336918",
-          "author": "bookofjoe",
-          "description": "Article URL: https://arstechnica.com/gadgets/2026/10/fujifilm-to-boost-tape-production-5x-as-ai-fuels-archiving-demand/\nComments URL: https://news.ycombinator.com/item?id=50336918\nPoints: 520\n# Comments: 223",
-          "link": "https://arstechnica.com/gadgets/2026/10/fujifilm-to-boost-tape-production-5x-as-ai-fuels-archiving-demand/",
-          "publishedOn": "2026-11-02T14:02:42.000Z",
-          "wordCount": null,
-          "title": "Fujifilm to boost tape production 5x as AI fuels archiving demand",
-          "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50336518",
-          "author": "ingve",
-          "description": "Article URL: https://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/\nComments URL: https://news.ycombinator.com/item?id=50336518\nPoints: 504\n# Comments: 110",
-          "link": "https://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/",
-          "publishedOn": "2026-11-02T13:25:35.000Z",
-          "wordCount": 1792,
-          "title": "If you love a website, back it up",
-          "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50331402",
-          "author": "misswaterfairy",
-          "description": "Article URL: https://occupysaas.com/\nComments URL: https://news.ycombinator.com/item?id=50331402\nPoints: 502\n# Comments: 311",
-          "link": "https://occupysaas.com/",
-          "publishedOn": "2026-11-02T00:17:27.000Z",
-          "wordCount": 1640,
-          "title": "OccupySaaS",
-          "imageUrl": "https://occupysaas.com/assets/img/og.jpg"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50328896",
-          "author": "LecroJS",
-          "description": "I haven’t owned a TV in years and would like one that respects my privacy. Are there any TV’s which do this well? I am looking for something in the 60”to 80”range and would like a 4k display with at least 60hz display. I don’t mind paying a premium.\nI have heard good things about Apple TV as a better alternative to most smart TV native apps. Would some TV’s pair better with this than others for privacy? I don’t want the TV doing anything other than being the display for Apple TV.\nI am curious what success others have had.\nComments URL: https://news.ycombinator.com/item?id=50328896\nPoints: 631\n# Comments: 750",
-          "link": "https://news.ycombinator.com/item?id=50328896",
-          "publishedOn": "2026-11-01T19:35:27.000Z",
-          "wordCount": 40769,
-          "title": "Ask HN: Which TV do you recommend for privacy?",
-          "imageUrl": null
         }
       ]
     },
@@ -2660,16 +2720,6 @@
           "wordCount": null,
           "title": "50 Minute BOND Investing MASTERCLASS | How to Earn 10%+ Fixed Returns When Stocks Fall!",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/shorts/rmBNnDlJrYk",
-          "author": null,
-          "description": "Starting a brand in India is easy. Scaling one is almost impossible. Deepak Shahdadpuri, Managing Director of DSG Consumer Partners and the investor behind V...",
-          "link": "https://www.youtube.com/shorts/rmBNnDlJrYk",
-          "publishedOn": "2026-11-02T08:00:01.000Z",
-          "wordCount": 3585,
-          "title": "How to build a ₹100 crore brand in India!",
-          "imageUrl": "https://i.ytimg.com/vi/rmBNnDlJrYk/oardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLCxRCGkg4vmZFgLbeunWPOgRLN7BQ"
         }
       ]
     },

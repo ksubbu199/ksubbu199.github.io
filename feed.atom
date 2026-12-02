@@ -2,10 +2,105 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://ksubbu199.github.io/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-01T06:27:05.166Z</updated>
+    <updated>2026-12-02T03:59:52.019Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://ksubbu199.github.io/index.html"/>
     <link rel="self" href="https://ksubbu199.github.io/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Warren Buffett has died]]></title>
+        <id>https://news.ycombinator.com/item?id=50722317</id>
+        <link href="https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"/>
+        <updated>2026-12-01T23:04:12.000Z</updated>
+        <summary type="html"><![CDATA[https://berkshirehathaway.com/dec0126.pdf
+https://www.nbcnews.com/business/business-news/warren-buffet...
+Comments URL: https://news.ycombinator.com/item?id=50722317
+Points: 1293
+# Comments: 505]]></summary>
+        <author>
+            <name>United857</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Amazon Ergo: A fast, cost-effective open-weights model]]></title>
+        <id>https://news.ycombinator.com/item?id=50718402</id>
+        <link href="https://www.aboutamazon.com/amazon-ergo"/>
+        <updated>2026-12-01T17:52:30.000Z</updated>
+        <summary type="html"><![CDATA[https://techcrunch.com/2026/12/01/amazon-releases-its-first-...
+https://huggingface.co/Amazon-FMR/Ergo, https://huggingface.co/collections/Amazon-FMR/amazon-ergo
+Comments URL: https://news.ycombinator.com/item?id=50718402
+Points: 1121
+# Comments: 462]]></summary>
+        <author>
+            <name>mtw14</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Michael Caine has died]]></title>
+        <id>https://news.ycombinator.com/item?id=50717648</id>
+        <link href="https://deadline.com/2026/12/michael-caine-dead-2-1237237066/"/>
+        <updated>2026-12-01T17:09:12.000Z</updated>
+        <summary type="html"><![CDATA[https://www.bbc.com/news/live/cq99erdvv2v4t
+https://www.theguardian.com/film/2026/dec/01/michael-caine-a...
+https://www.nytimes.com/2026/12/01/movies/michael-caine-dead..., https://archive.is/bTKjQ
+Comments URL: https://news.ycombinator.com/item?id=50717648
+Points: 613
+# Comments: 166]]></summary>
+        <author>
+            <name>toomuchtodo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cryptopocalypse]]></title>
+        <id>https://news.ycombinator.com/item?id=50716305</id>
+        <link href="https://www.argmin.net/p/cryptopocalypse"/>
+        <updated>2026-12-01T15:37:49.000Z</updated>
+        <summary type="html"><![CDATA[https://www.fastcompany.com/91650570/chaotic-rollout-anthrop...
+Comments URL: https://news.ycombinator.com/item?id=50716305
+Points: 519
+# Comments: 292]]></summary>
+        <author>
+            <name>_delirium</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Advent of Code 2026]]></title>
+        <id>https://news.ycombinator.com/item?id=50714945</id>
+        <link href="https://adventofcode.com/2026"/>
+        <updated>2026-12-01T13:47:57.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://adventofcode.com/2026
+Comments URL: https://news.ycombinator.com/item?id=50714945
+Points: 746
+# Comments: 4]]></summary>
+        <author>
+            <name>meffmadd</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Hetzner Inference API]]></title>
+        <id>https://news.ycombinator.com/item?id=50712416</id>
+        <link href="https://www.hetzner.com/ai/inference-api/"/>
+        <updated>2026-12-01T08:51:47.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://www.hetzner.com/ai/inference-api/
+Comments URL: https://news.ycombinator.com/item?id=50712416
+Points: 535
+# Comments: 174]]></summary>
+        <author>
+            <name>PaoloBarbolini</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Best Buy putting 4k UHD discs back on store shelves]]></title>
+        <id>https://news.ycombinator.com/item?id=50707866</id>
+        <link href="https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/"/>
+        <updated>2026-11-30T22:58:26.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/
+Comments URL: https://news.ycombinator.com/item?id=50707866
+Points: 689
+# Comments: 563]]></summary>
+        <author>
+            <name>kartik147</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Initial Assessment of Anthropic's Findings on Lattice Cryptography]]></title>
         <id>https://news.ycombinator.com/item?id=50707834</id>
@@ -20,12 +115,53 @@ Points: 501
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[CrowdGPT – A Collaboratively Trained AI]]></title>
+        <id>https://news.ycombinator.com/item?id=50705136</id>
+        <link href="https://www.crowdgpt.net/"/>
+        <updated>2026-11-30T19:48:01.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://www.crowdgpt.net/
+Comments URL: https://news.ycombinator.com/item?id=50705136
+Points: 587
+# Comments: 238]]></summary>
+        <author>
+            <name>Vxtzq</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Philip Emanuel Weidmann has died]]></title>
+        <id>https://news.ycombinator.com/item?id=50704546</id>
+        <link href="https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/"/>
+        <updated>2026-11-30T19:15:22.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/
+Comments URL: https://news.ycombinator.com/item?id=50704546
+Points: 581
+# Comments: 254]]></summary>
+        <author>
+            <name>theanonymousone</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[India’s Game of Thrones! | How the Delimitation Bill Could Change Who Rules India]]></title>
         <id>https://www.youtube.com/watch?v=XtvtzFF7-Ac</id>
         <link href="https://www.youtube.com/watch?v=XtvtzFF7-Ac"/>
         <updated>2026-11-30T16:10:21.000Z</updated>
         <author>
             <name>Think School</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cryptanalytic result from Anthropic: paper title leaked]]></title>
+        <id>https://news.ycombinator.com/item?id=50701252</id>
+        <link href="https://scottaaronson.blog/?p=10405"/>
+        <updated>2026-11-30T15:41:36.000Z</updated>
+        <summary type="html"><![CDATA[See also
+https://twitter.com/justalexoki/status/2127397764250456277
+https://www.theguardian.com/technology/2026/nov/30/anthropic...
+Comments URL: https://news.ycombinator.com/item?id=50701252
+Points: 556
+# Comments: 772]]></summary>
+        <author>
+            <name>aklein</name>
         </author>
     </entry>
     <entry>
@@ -41,6 +177,19 @@ Points: 540
 # Comments: 737]]></summary>
         <author>
             <name>aklein</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[We Must Pace the Frontier, Part 2]]></title>
+        <id>https://news.ycombinator.com/item?id=50699609</id>
+        <link href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2"/>
+        <updated>2026-11-30T13:35:52.000Z</updated>
+        <summary type="html"><![CDATA[https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-model...
+Comments URL: https://news.ycombinator.com/item?id=50699609
+Points: 546
+# Comments: 1177]]></summary>
+        <author>
+            <name>denysvitali</name>
         </author>
     </entry>
     <entry>
@@ -3312,83 +3461,6 @@ Points: 773
 # Comments: 308]]></summary>
         <author>
             <name>xx_ns</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[WTF Ubuntu?]]></title>
-        <id>https://news.ycombinator.com/item?id=50337608</id>
-        <link href="https://chalmovsky.com/posts/wtf-ubuntu"/>
-        <updated>2026-11-02T14:52:00.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://chalmovsky.com/posts/wtf-ubuntu
-Comments URL: https://news.ycombinator.com/item?id=50337608
-Points: 725
-# Comments: 364]]></summary>
-        <author>
-            <name>chalmovsky</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Fujifilm to boost tape production 5x as AI fuels archiving demand]]></title>
-        <id>https://news.ycombinator.com/item?id=50336918</id>
-        <link href="https://arstechnica.com/gadgets/2026/10/fujifilm-to-boost-tape-production-5x-as-ai-fuels-archiving-demand/"/>
-        <updated>2026-11-02T14:02:42.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://arstechnica.com/gadgets/2026/10/fujifilm-to-boost-tape-production-5x-as-ai-fuels-archiving-demand/
-Comments URL: https://news.ycombinator.com/item?id=50336918
-Points: 520
-# Comments: 223]]></summary>
-        <author>
-            <name>bookofjoe</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[If you love a website, back it up]]></title>
-        <id>https://news.ycombinator.com/item?id=50336518</id>
-        <link href="https://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/"/>
-        <updated>2026-11-02T13:25:35.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/
-Comments URL: https://news.ycombinator.com/item?id=50336518
-Points: 504
-# Comments: 110]]></summary>
-        <author>
-            <name>ingve</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to build a ₹100 crore brand in India!]]></title>
-        <id>https://www.youtube.com/shorts/rmBNnDlJrYk</id>
-        <link href="https://www.youtube.com/shorts/rmBNnDlJrYk"/>
-        <updated>2026-11-02T08:00:01.000Z</updated>
-        <summary type="html"><![CDATA[Starting a brand in India is easy. Scaling one is almost impossible. Deepak Shahdadpuri, Managing Director of DSG Consumer Partners and the investor behind V...]]></summary>
-        <author>
-            <name>Think School</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OccupySaaS]]></title>
-        <id>https://news.ycombinator.com/item?id=50331402</id>
-        <link href="https://occupysaas.com/"/>
-        <updated>2026-11-02T00:17:27.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://occupysaas.com/
-Comments URL: https://news.ycombinator.com/item?id=50331402
-Points: 502
-# Comments: 311]]></summary>
-        <author>
-            <name>misswaterfairy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ask HN: Which TV do you recommend for privacy?]]></title>
-        <id>https://news.ycombinator.com/item?id=50328896</id>
-        <link href="https://news.ycombinator.com/item?id=50328896"/>
-        <updated>2026-11-01T19:35:27.000Z</updated>
-        <summary type="html"><![CDATA[I haven’t owned a TV in years and would like one that respects my privacy. Are there any TV’s which do this well? I am looking for something in the 60”to 80”range and would like a 4k display with at least 60hz display. I don’t mind paying a premium.
-I have heard good things about Apple TV as a better alternative to most smart TV native apps. Would some TV’s pair better with this than others for privacy? I don’t want the TV doing anything other than being the display for Apple TV.
-I am curious what success others have had.
-Comments URL: https://news.ycombinator.com/item?id=50328896
-Points: 631
-# Comments: 750]]></summary>
-        <author>
-            <name>LecroJS</name>
         </author>
     </entry>
     <entry>
