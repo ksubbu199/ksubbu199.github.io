@@ -6,6 +6,26 @@
       "siteUrl": "https://news.ycombinator.com/newest",
       "articles": [
         {
+          "id": "https://news.ycombinator.com/item?id=50755448",
+          "author": "Philpax",
+          "description": "https://artificialanalysis.ai/models/qwen4-35b-a3b\nComments URL: https://news.ycombinator.com/item?id=50755448\nPoints: 808\n# Comments: 190",
+          "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "publishedOn": "2026-12-04T02:12:12.000Z",
+          "wordCount": 2758,
+          "title": "Qwen4-35B-A3B",
+          "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50754860",
+          "author": "James_Stryker_D",
+          "description": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking.\nAcross 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsoleted most of my 5-month, 89-step stateless pipeline, letting me refactor down to 15 steps and delete ~100k LOC while making the engine stronger across new domains.\nHappy to answer technical questions on preventing architectural drift across 1,000+ agent sessions, solver/LLM boundaries, or the 89→15 step rebuild.\nComments URL: https://news.ycombinator.com/item?id=50754860\nPoints: 694\n# Comments: 347",
+          "link": "https://drawsolve.com/blog/building-with-ai",
+          "publishedOn": "2026-12-04T00:55:48.000Z",
+          "wordCount": 1848,
+          "title": "I quit big tech to build with AI",
+          "imageUrl": "https://drawsolve.com/static/platform/blog-building-with-ai-cover.png"
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=50749376",
           "author": "magru",
           "description": "Article URL: https://openeurollm.eu/blog/prelude-announcement\nComments URL: https://news.ycombinator.com/item?id=50749376\nPoints: 839\n# Comments: 211",
@@ -34,6 +54,16 @@
           "wordCount": 959,
           "title": "How far behind are open-weight models?",
           "imageUrl": "https://sebastianraschka.com/images/blog/2026/how-far-behind-are-open-weight-models/open-weight-model-lag.webp"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50747624",
+          "author": "cmrdporcupine",
+          "description": "Article URL: https://github.com/MiniMax-AI/MiniMax-M4\nComments URL: https://news.ycombinator.com/item?id=50747624\nPoints: 528\n# Comments: 177",
+          "link": "https://github.com/MiniMax-AI/MiniMax-M4",
+          "publishedOn": "2026-12-03T15:52:34.000Z",
+          "wordCount": 1173,
+          "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+          "imageUrl": "https://opengraph.githubassets.com/5b93726e8124c1ef65d135226ee865f1987466a5825f64dbe98e3c745e1c93ae/MiniMax-AI/MiniMax-M4"
         },
         {
           "id": "https://news.ycombinator.com/item?id=50746447",
@@ -2293,16 +2323,6 @@
           "publishedOn": "2026-11-05T12:19:02.000Z",
           "wordCount": 1204,
           "title": "sshole",
-          "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50371246",
-          "author": "Rasbora",
-          "description": "Article URL: https://layer3intel.com/blog/residential-proxies-white-house-network\nComments URL: https://news.ycombinator.com/item?id=50371246\nPoints: 718\n# Comments: 229",
-          "link": "https://layer3intel.com/blog/residential-proxies-white-house-network",
-          "publishedOn": "2026-11-04T20:45:18.000Z",
-          "wordCount": null,
-          "title": "Residential proxies detected on White House network",
           "imageUrl": null
         }
       ]
