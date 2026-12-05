@@ -6,6 +6,66 @@
       "siteUrl": "https://news.ycombinator.com/newest",
       "articles": [
         {
+          "id": "https://news.ycombinator.com/item?id=50775641",
+          "author": "aghuang",
+          "description": "https://openai.com/index/joint-statement-recent-advances-cry...\nComments URL: https://news.ycombinator.com/item?id=50775641\nPoints: 571\n# Comments: 470",
+          "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "publishedOn": "2026-12-05T17:22:31.000Z",
+          "wordCount": 2037,
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "imageUrl": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50772169",
+          "author": "tornikeo",
+          "description": "Article URL: https://tornikeo.com/your-attention-costs-100k/\nComments URL: https://news.ycombinator.com/item?id=50772169\nPoints: 930\n# Comments: 411",
+          "link": "https://tornikeo.com/your-attention-costs-100k/",
+          "publishedOn": "2026-12-05T10:41:53.000Z",
+          "wordCount": 777,
+          "title": "Your Attention Costs $100k",
+          "imageUrl": "https://tornikeo.com/assets/media/your-attention-costs-100k/share-card.png"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50771319",
+          "author": "DeepLogin",
+          "description": "Article URL: https://calmatters.digitaldemocracy.org/bills/b-29278\nComments URL: https://news.ycombinator.com/item?id=50771319\nPoints: 597\n# Comments: 352",
+          "link": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+          "publishedOn": "2026-12-05T08:00:58.000Z",
+          "wordCount": null,
+          "title": "California to require businesses to provide customers with human support",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50770970",
+          "author": "DeepLogin",
+          "description": "Article URL: https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems\nComments URL: https://news.ycombinator.com/item?id=50770970\nPoints: 724\n# Comments: 363",
+          "link": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+          "publishedOn": "2026-12-05T06:44:19.000Z",
+          "wordCount": 1844,
+          "title": "Google Play Integrity locks out alternative operating systems",
+          "imageUrl": "https://consumerrights.wiki/images/logo/new_fixed_logo.png"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50768834",
+          "author": "maplet",
+          "description": "Article URL: https://echo.ls/dots-cwc/\nComments URL: https://news.ycombinator.com/item?id=50768834\nPoints: 788\n# Comments: 405",
+          "link": "https://echo.ls/dots-cwc/",
+          "publishedOn": "2026-12-05T00:32:42.000Z",
+          "wordCount": 529,
+          "title": "My OpenAI Dot made a discovery without me asking",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50764235",
+          "author": "rachelshu",
+          "description": "Article URL: https://blesswrong.com\nComments URL: https://news.ycombinator.com/item?id=50764235\nPoints: 575\n# Comments: 437",
+          "link": "https://blesswrong.com/",
+          "publishedOn": "2026-12-04T17:48:54.000Z",
+          "wordCount": 7037,
+          "title": "Into which trinitarian heresy hath ye fallen?",
+          "imageUrl": "https://heresy.rachelshu.com/og.jpg"
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=50762585",
           "author": "cbeuw",
           "description": "Article URL: https://an.dywa.ng/ecc.html\nComments URL: https://news.ycombinator.com/item?id=50762585\nPoints: 610\n# Comments: 422",
@@ -14,6 +74,16 @@
           "wordCount": 1225,
           "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
           "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50762368",
+          "author": "kls0e",
+          "description": "Article URL: https://cleanyour.tv\nComments URL: https://news.ycombinator.com/item?id=50762368\nPoints: 585\n# Comments: 200",
+          "link": "https://cleanyour.tv/",
+          "publishedOn": "2026-12-04T15:44:29.000Z",
+          "wordCount": 7465,
+          "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+          "imageUrl": "https://cleanyour.tv/docs/og.png"
         },
         {
           "id": "https://news.ycombinator.com/item?id=50761388",
@@ -2284,86 +2354,6 @@
           "wordCount": 7047,
           "title": "Dutch 'idealist' bank ASN blocks non-Google Android, including GrapheneOS",
           "imageUrl": "https://opengraph.githubassets.com/bde954f69e7d5b7f813e071ee8162134dfe901df1856b27e43c6803d1e9300da/PrivSec-dev/banking-apps-compat-report/issues/105"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50389333",
-          "author": "ppmpreetham",
-          "description": "Article URL: https://github.com/ppmpreetham/BUI\nComments URL: https://news.ycombinator.com/item?id=50389333\nPoints: 636\n# Comments: 260",
-          "link": "https://github.com/ppmpreetham/BUI",
-          "publishedOn": "2026-11-06T07:40:35.000Z",
-          "wordCount": 37384,
-          "title": "Blender's UI and Runtime: Much Faster Than GPUI",
-          "imageUrl": "https://opengraph.githubassets.com/888cc558c87f28b4a958dc0ef991ef6e02becf29107bc6e535467101391aef79/ppmpreetham/BUI"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50389222",
-          "author": "1659447091",
-          "description": "Article URL: https://www.reuters.com/business/world-at-work/britain-make-salary-disclosure-job-ads-mandatory-2026-11-05/\nComments URL: https://news.ycombinator.com/item?id=50389222\nPoints: 537\n# Comments: 416",
-          "link": "https://www.reuters.com/business/world-at-work/britain-make-salary-disclosure-job-ads-mandatory-2026-11-05/",
-          "publishedOn": "2026-11-06T07:22:04.000Z",
-          "wordCount": null,
-          "title": "Britain to make salary disclosure in job ads mandatory",
-          "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50385870",
-          "author": "randycupertino",
-          "description": "Article URL: https://finance.yahoo.com/technology/ai/articles/mark-cuban-says-facebook-knowingly-213000020.html\nComments URL: https://news.ycombinator.com/item?id=50385870\nPoints: 506\n# Comments: 224",
-          "link": "https://finance.yahoo.com/technology/ai/articles/mark-cuban-says-facebook-knowingly-213000020.html",
-          "publishedOn": "2026-11-05T23:09:57.000Z",
-          "wordCount": 7750,
-          "title": "Cuban: Facebook knowingly runs AI deepfake scam ads; docs say $16B fraud revenue",
-          "imageUrl": "https://s.yimg.com/lo/mysterio/api/c7b9e208fd6dff01b9115dea6cf00d560e269c36a6987f309be6e79d843e306b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmoneywise_327%2F892777675c4b84ce45a666a8bfe1fb93.jpg"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50385272",
-          "author": "motoroco",
-          "description": "Article URL: https://github.com/anthropics/claude-code/issues/107757\nComments URL: https://news.ycombinator.com/item?id=50385272\nPoints: 936\n# Comments: 309",
-          "link": "https://github.com/anthropics/claude-code/issues/107757",
-          "publishedOn": "2026-11-05T22:17:15.000Z",
-          "wordCount": 6706,
-          "title": "Claude Code sends your email address to websites",
-          "imageUrl": "https://opengraph.githubassets.com/63caeb8c270a61ee879805b399df8fd89e57303185112d9096eb88c0f2d7352b/anthropics/claude-code/issues/107757"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50384233",
-          "author": "kuberwastaken",
-          "description": "Article URL: https://www.cve.org/CVERecord?id=CVE-2026-83844\nComments URL: https://news.ycombinator.com/item?id=50384233\nPoints: 637\n# Comments: 243",
-          "link": "https://www.cve.org/CVERecord?id=CVE-2026-83844",
-          "publishedOn": "2026-11-05T20:43:42.000Z",
-          "wordCount": 24,
-          "title": "MS Paint Remote Code Execution Vulnerability",
-          "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50383740",
-          "author": "elashri",
-          "description": "Article URL: https://kagi.com/changelog#11820\nComments URL: https://news.ycombinator.com/item?id=50383740\nPoints: 648\n# Comments: 329",
-          "link": "https://kagi.com/changelog#11820",
-          "publishedOn": "2026-11-05T20:03:34.000Z",
-          "wordCount": 26257,
-          "title": "Search for everyone",
-          "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50383739",
-          "author": "mkeeter",
-          "description": "Article URL: https://www.salon.com/2026/11/05/goodbye-from-salon/\nComments URL: https://news.ycombinator.com/item?id=50383739\nPoints: 556\n# Comments: 211",
-          "link": "https://www.salon.com/2026/11/05/goodbye-from-salon/",
-          "publishedOn": "2026-11-05T20:03:29.000Z",
-          "wordCount": 1034,
-          "title": "Goodbye from Salon",
-          "imageUrl": "https://www.salon.com/app/uploads/2026/11/Salon-Logos-Background-2.jpg"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50380810",
-          "author": "monneyboi",
-          "description": "Article URL: https://motorolanews.com/motorola-signature-27-2/\nComments URL: https://news.ycombinator.com/item?id=50380810\nPoints: 544\n# Comments: 388",
-          "link": "https://motorolanews.com/motorola-signature-27-2/",
-          "publishedOn": "2026-11-05T16:01:34.000Z",
-          "wordCount": null,
-          "title": "Motorola Signature 27 with GrapheneOS support",
-          "imageUrl": null
         }
       ]
     },
@@ -2451,6 +2441,16 @@
       "feedUrl": "https://martinfowler.com/feed.atom",
       "siteUrl": "https://martinfowler.com/feed.atom",
       "articles": [
+        {
+          "id": "https://martinfowler.com/fragments/2026-12-05.html",
+          "author": null,
+          "description": "I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. While gazing at the colorful display of Japanese maples, I’ve monitored the growing saga about Jenson Huang and Nvidia and had some thoughts to share. However most of them were excellently expressed in this post from Henry Farrell\nHuang’s reinstatement marks the merging of the Trump administration’s lawlessness with Silicon Valley’s detestation for accountability, in a moment where there is massive popular resentment of how politicians and tech executives are putting themselves above the law. Silicon Valley may soon deeply regret its Pyrrhic victory.\nThe disdain that American entrepreneurs have for rules and norms is hardly new, just consider the story of Cornelius Vanderbilt. But such king…",
+          "link": "https://martinfowler.com/fragments/2026-12-05.html",
+          "publishedOn": "2026-12-05T14:40:00.000Z",
+          "wordCount": 1834,
+          "title": "Fragments: December  5",
+          "imageUrl": "https://martinfowler.com/fragments/fragments-thumb.png"
+        },
         {
           "id": "https://martinfowler.com/fragments/2026-11-20.html",
           "author": null,
@@ -2571,6 +2571,26 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKZozRVHRYsYHGEyNKuhhdA",
       "siteUrl": "https://www.youtube.com/channel/UCKZozRVHRYsYHGEyNKuhhdA",
       "articles": [
+        {
+          "id": "https://www.youtube.com/shorts/xOcxdHJoeLg",
+          "author": null,
+          "description": "Where are the next big business opportunities in AI?Keshav Reddy, founder of Equal AI, explores India's position in the global AI race, the reality of the AI...",
+          "link": "https://www.youtube.com/shorts/xOcxdHJoeLg",
+          "publishedOn": "2026-12-05T15:39:23.000Z",
+          "wordCount": 3732,
+          "title": "India's $100 Billion AI Opportunity | What Should Entrepreneurs Build Next?",
+          "imageUrl": "https://i.ytimg.com/vi/xOcxdHJoeLg/oardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLBRXtQMw1Pnt7zzEYhjcCjeJ7kYXw"
+        },
+        {
+          "id": "https://www.youtube.com/watch?v=zfTUBhA0L4M",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=zfTUBhA0L4M",
+          "publishedOn": "2026-12-05T15:17:41.000Z",
+          "wordCount": null,
+          "title": "India's $100 Billion AI Opportunity! | 5 AI Businesses You Can Start With Just ₹10 Lakh",
+          "imageUrl": null
+        },
         {
           "id": "https://www.youtube.com/watch?v=VJ8gmVEjCOU",
           "author": null,
