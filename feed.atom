@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://ksubbu199.github.io/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-06T02:59:01.521Z</updated>
+    <updated>2026-12-06T11:41:47.397Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://ksubbu199.github.io/index.html"/>
     <link rel="self" href="https://ksubbu199.github.io/feed.atom"/>
@@ -48,6 +48,20 @@ Huang’s reinstatement marks the merging of the Trump administration’s lawles
 The disdain that American entrepreneurs have for rules and norms is hardly new, just consider the story of Cornelius Vanderbilt. But such king…]]></summary>
         <author>
             <name>Martin Fowler</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OpenSSH: "switch default key type generated to ECDSA NISTP384"]]></title>
+        <id>https://news.ycombinator.com/item?id=50772977</id>
+        <link href="https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8"/>
+        <updated>2026-12-05T12:51:07.000Z</updated>
+        <summary type="html"><![CDATA[https://www.undeadly.org/cgi?action=article;sid=202612051219...
+https://web.archive.org/web/20261205154533/https://www.undea...
+Comments URL: https://news.ycombinator.com/item?id=50772977
+Points: 608
+# Comments: 307]]></summary>
+        <author>
+            <name>throw0101d</name>
         </author>
     </entry>
     <entry>
@@ -109,6 +123,19 @@ Points: 788
 # Comments: 405]]></summary>
         <author>
             <name>maplet</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I just heard from a reliable source that ECC P-256 was broken]]></title>
+        <id>https://news.ycombinator.com/item?id=50767100</id>
+        <link href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html"/>
+        <updated>2026-12-04T21:25:29.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html
+Comments URL: https://news.ycombinator.com/item?id=50767100
+Points: 511
+# Comments: 231]]></summary>
+        <author>
+            <name>arto</name>
         </author>
     </entry>
     <entry>
@@ -3451,58 +3478,6 @@ Points: 619
 # Comments: 180]]></summary>
         <author>
             <name>fluxusars</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Libghostty 1.0]]></title>
-        <id>https://news.ycombinator.com/item?id=50399933</id>
-        <link href="https://mitchellh.com/writing/libghostty-1-0"/>
-        <updated>2026-11-06T23:30:52.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://mitchellh.com/writing/libghostty-1-0
-Comments URL: https://news.ycombinator.com/item?id=50399933
-Points: 540
-# Comments: 91]]></summary>
-        <author>
-            <name>mfiguiere</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A Jev that can ask Opus for help gives Opus accuracy at 4x lower cost]]></title>
-        <id>https://news.ycombinator.com/item?id=50397429</id>
-        <link href="https://hightouch.com/blog/llm-judges-identity-resolution"/>
-        <updated>2026-11-06T19:48:51.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://hightouch.com/blog/llm-judges-identity-resolution
-Comments URL: https://news.ycombinator.com/item?id=50397429
-Points: 530
-# Comments: 126]]></summary>
-        <author>
-            <name>theanomaly</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Tesla to wind down Cybertruck production]]></title>
-        <id>https://news.ycombinator.com/item?id=50391456</id>
-        <link href="https://www.nbcnews.com/tech/tech-news/tesla-wind-cybertruck-production-years-poor-sales-markets-rcna607817"/>
-        <updated>2026-11-06T12:13:51.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://www.nbcnews.com/tech/tech-news/tesla-wind-cybertruck-production-years-poor-sales-markets-rcna607817
-Comments URL: https://news.ycombinator.com/item?id=50391456
-Points: 661
-# Comments: 1439]]></summary>
-        <author>
-            <name>PLenz</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Dutch 'idealist' bank ASN blocks non-Google Android, including GrapheneOS]]></title>
-        <id>https://news.ycombinator.com/item?id=50390124</id>
-        <link href="https://github.com/PrivSec-dev/banking-apps-compat-report/issues/105"/>
-        <updated>2026-11-06T09:27:12.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://github.com/PrivSec-dev/banking-apps-compat-report/issues/105
-Comments URL: https://news.ycombinator.com/item?id=50390124
-Points: 599
-# Comments: 390]]></summary>
-        <author>
-            <name>microtonal</name>
         </author>
     </entry>
     <entry>
