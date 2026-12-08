@@ -6,6 +6,86 @@
       "siteUrl": "https://news.ycombinator.com/newest",
       "articles": [
         {
+          "id": "https://news.ycombinator.com/item?id=50798828",
+          "author": "susam",
+          "description": "Six years ago, the HN comment https://news.ycombinator.com/item?id=22407624 inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom.  I had a full-time job and had been away from formal education for 15 years.  I took up the study of mathematics as a hobby, without any particular plans to complete a degree.\nOne module led to another and earlier this year I completed my Master's in Mathematics with Distinction.\nI've written a blog post about my experience over these six years, including a very high-level overview of the topics I studied:\nhttps://susam.net/msc-maths.html\nThank you, HN, and in particular @EliRivers, whose comment got me started on what turned out to be a very rewarding six-year hobby project!\nComments URL: https://news.ycombinator.com/item?id=50798828\nPoints: 636\n# Comments: 78",
+          "link": "https://news.ycombinator.com/item?id=50798828",
+          "publishedOn": "2026-12-07T18:46:09.000Z",
+          "wordCount": 5316,
+          "title": "Thank You HN: Six Years of Mathematics",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50795676",
+          "author": "harmoni-pet",
+          "description": "Article URL: https://www.materia-ui.com/\nComments URL: https://news.ycombinator.com/item?id=50795676\nPoints: 699\n# Comments: 145",
+          "link": "https://www.materia-ui.com/",
+          "publishedOn": "2026-12-07T14:32:15.000Z",
+          "wordCount": 74,
+          "title": "Materia-UI: A Final Fantasy VII UI component library",
+          "imageUrl": "https://materia-ui.com/og.png"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50795410",
+          "author": "jamesdwilson",
+          "description": "This morning, I received a notification from Have I Been Pwned that my personal information was exposed in the October 2026 DoorDash data breach.\nAccording to HIBP, the compromised data includes names, email addresses, phone numbers and physical addresses.\nWhat caught my attention was this statement regarding DoorDash's disclosure:\nDoorDash advised that they had shut down the unauthorised access and had \"directly notified affected users as required\".\nI've searched my email history and found no such notification from DoorDash.\nCurious how many others on HN received their first notification of this breach from HIBP rather than DoorDash itself.\nAlso curious how much legal latitude companies have in determining which affected users qualify for direct notification under the \"as required\" language.\nComments URL: https://news.ycombinator.com/item?id=50795410\nPoints: 517\n# Comments: 151",
+          "link": "https://news.ycombinator.com/item?id=50795410",
+          "publishedOn": "2026-12-07T14:06:55.000Z",
+          "wordCount": 7863,
+          "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50793983",
+          "author": "gaybees",
+          "description": "Article URL: https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/\nComments URL: https://news.ycombinator.com/item?id=50793983\nPoints: 519\n# Comments: 143",
+          "link": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+          "publishedOn": "2026-12-07T11:35:17.000Z",
+          "wordCount": 16480,
+          "title": "Critical Vulnerability Chain in TeamViewer Clients",
+          "imageUrl": "https://www.teamviewer.com/poster.png"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50790743",
+          "author": "FiderHi",
+          "description": "Article URL: https://chetaslua.github.io/pelican-ride/\nComments URL: https://news.ycombinator.com/item?id=50790743\nPoints: 691\n# Comments: 151",
+          "link": "https://chetaslua.github.io/pelican-ride/",
+          "publishedOn": "2026-12-07T03:41:28.000Z",
+          "wordCount": 3627,
+          "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50788769",
+          "author": "bennydog224",
+          "description": "Article URL: https://twitter.com/game00dev/status/2129709935953076495\nComments URL: https://news.ycombinator.com/item?id=50788769\nPoints: 577\n# Comments: 162",
+          "link": "https://twitter.com/game00dev/status/2129709935953076495",
+          "publishedOn": "2026-12-06T22:53:09.000Z",
+          "wordCount": 1929,
+          "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+          "imageUrl": "https://pbs.twimg.com/media/HY4_5paakAAVvlp?format=webp&name=large"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50787332",
+          "author": "cdrnsf",
+          "description": "Article URL: https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi\nComments URL: https://news.ycombinator.com/item?id=50787332\nPoints: 743\n# Comments: 417",
+          "link": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+          "publishedOn": "2026-12-06T20:21:36.000Z",
+          "wordCount": 7503,
+          "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+          "imageUrl": "https://images.newrepublic.com/d41ccae9fea0709fc6212e65283773322e0c3189.jpeg?w=1200&h=630&crop=faces&fit=crop&fm=jpg"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50785014",
+          "author": "thetrustworthy",
+          "description": "Article URL: https://www.dogatekin.com/blog/zurich-cryptogram/\nComments URL: https://news.ycombinator.com/item?id=50785014\nPoints: 615\n# Comments: 103",
+          "link": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+          "publishedOn": "2026-12-06T16:20:37.000Z",
+          "wordCount": 3806,
+          "title": "Cracking the cryptogram in a Zürich law firm's window",
+          "imageUrl": "https://www.dogatekin.com/_app/immutable/assets/og-cover.BzMODwWE.jpg"
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=50784883",
           "author": "iamjs",
           "description": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en\nComments URL: https://news.ycombinator.com/item?id=50784883\nPoints: 561\n# Comments: 206",
@@ -2324,56 +2404,6 @@
           "wordCount": 16075,
           "title": "Goldman Sachs is pulling Claude Code from its bankers and traders",
           "imageUrl": "https://www.thestateofai.com/media/uploads/33f913ce812c4074d207c01b6df1858a692e6bc3229dadbfcd4f56b61722a538.png"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50410107",
-          "author": "karagenit",
-          "description": "Article URL: https://caleb.software/posts/claude-to-pi.html\nComments URL: https://news.ycombinator.com/item?id=50410107\nPoints: 557\n# Comments: 350",
-          "link": "https://caleb.software/posts/claude-to-pi.html",
-          "publishedOn": "2026-11-08T03:11:48.000Z",
-          "wordCount": 1107,
-          "title": "Goodbye Claude, hello Pi",
-          "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50407882",
-          "author": "shmulc",
-          "description": "Article URL: https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again\nComments URL: https://news.ycombinator.com/item?id=50407882\nPoints: 504\n# Comments: 367",
-          "link": "https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again",
-          "publishedOn": "2026-11-07T20:45:32.000Z",
-          "wordCount": null,
-          "title": "Claude Code's \"Don't Ask Again\" exposes passwords in 1,122 public GitHub files",
-          "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50406670",
-          "author": "LaurensBER",
-          "description": "Article URL: https://blog.bosscher.ch/posts/openstick/\nComments URL: https://news.ycombinator.com/item?id=50406670\nPoints: 608\n# Comments: 114",
-          "link": "https://blog.bosscher.ch/posts/openstick/",
-          "publishedOn": "2026-11-07T18:12:12.000Z",
-          "wordCount": 4072,
-          "title": "What I run on my $10 USD OpenStick homelab",
-          "imageUrl": "https://blog.bosscher.ch/posts/openstick/index.png"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50406563",
-          "author": "srean",
-          "description": "https://archive.is/AaY5O\nhttps://businessexaminer.ca/victoria-articles/item/microsoft...\nComments URL: https://news.ycombinator.com/item?id=50406563\nPoints: 502\n# Comments: 309",
-          "link": "https://hunch.net/?p=13764006",
-          "publishedOn": "2026-11-07T18:02:17.000Z",
-          "wordCount": 3921,
-          "title": "The end of Microsoft Research's AI Frontiers group",
-          "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50406111",
-          "author": "user_7832",
-          "description": "Article URL: https://www.theguardian.com/technology/2026/nov/06/struggling-to-spell-male-chauvinist-pig-apple-grey-list-means-your-iphone-wont-help-you\nComments URL: https://news.ycombinator.com/item?id=50406111\nPoints: 509\n# Comments: 322",
-          "link": "https://www.theguardian.com/technology/2026/nov/06/struggling-to-spell-male-chauvinist-pig-apple-grey-list-means-your-iphone-wont-help-you",
-          "publishedOn": "2026-11-07T17:06:36.000Z",
-          "wordCount": 4555,
-          "title": "Apple’s grey list: Words and phrases your iPhone won’t help you spell",
-          "imageUrl": "https://i.guim.co.uk/img/media/28e97d03d0abcd9f1e2eb53b873f17079a1a7f82/998_270_3911_3129/master/3911.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ae2dd9194072b73ebb69c7269d955ba3"
         }
       ]
     },
@@ -2591,6 +2621,16 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKZozRVHRYsYHGEyNKuhhdA",
       "siteUrl": "https://www.youtube.com/channel/UCKZozRVHRYsYHGEyNKuhhdA",
       "articles": [
+        {
+          "id": "https://www.youtube.com/watch?v=XPi3rz6e7Tw",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=XPi3rz6e7Tw",
+          "publishedOn": "2026-12-07T15:32:41.000Z",
+          "wordCount": null,
+          "title": "Why Is Dyson So Crazy? | The Engineering Genius Behind a Billion-Dollar Brand",
+          "imageUrl": null
+        },
         {
           "id": "https://www.youtube.com/shorts/xOcxdHJoeLg",
           "author": null,
