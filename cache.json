@@ -6,6 +6,36 @@
       "siteUrl": "https://news.ycombinator.com/newest",
       "articles": [
         {
+          "id": "https://news.ycombinator.com/item?id=50872798",
+          "author": "joddystreet",
+          "description": "I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN.\nLink to the question on edge.org (https://www.edge.org/annual-question/what-are-you-optimistic-about)\nComments URL: https://news.ycombinator.com/item?id=50872798\nPoints: 575\n# Comments: 1107",
+          "link": "https://news.ycombinator.com/item?id=50872798",
+          "publishedOn": "2026-12-13T04:16:47.000Z",
+          "wordCount": 71049,
+          "title": "Ask HN: What are you optimistic about?",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50870018",
+          "author": "momentmaker",
+          "description": "Article URL: https://science.caseyhandmer.com/alzheimers/\nComments URL: https://news.ycombinator.com/item?id=50870018\nPoints: 705\n# Comments: 314",
+          "link": "https://science.caseyhandmer.com/alzheimers/",
+          "publishedOn": "2026-12-12T21:44:48.000Z",
+          "wordCount": 6386,
+          "title": "I found re-used images in Alzheimer's papers",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50869171",
+          "author": "cainxinth",
+          "description": "Article URL: https://pet-the-cat.pages.dev/\nComments URL: https://news.ycombinator.com/item?id=50869171\nPoints: 500\n# Comments: 147",
+          "link": "https://pet-the-cat.pages.dev/",
+          "publishedOn": "2026-12-12T20:19:27.000Z",
+          "wordCount": 8621,
+          "title": "Cat Petting Simulator",
+          "imageUrl": null
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=50867875",
           "author": "asdfologist",
           "description": "Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf\nComments URL: https://news.ycombinator.com/item?id=50867875\nPoints: 535\n# Comments: 497",
@@ -34,6 +64,16 @@
           "wordCount": 2963,
           "title": "How Diplomats See the World",
           "imageUrl": "https://asteriskmag.com/media/pages/issues/15/how-diplomats-see-the-world/f5dab104fb-1785769907/diplomats-abi-olvera-1600x900-crop-sharpen50.png"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50859662",
+          "author": "RachelF",
+          "description": "Article URL: https://moreisdifferent.blog/p/detecting-random-number-generator\nComments URL: https://news.ycombinator.com/item?id=50859662\nPoints: 514\n# Comments: 169",
+          "link": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+          "publishedOn": "2026-12-11T21:40:53.000Z",
+          "wordCount": 13082,
+          "title": "Detecting unreported random number generation in scientific papers",
+          "imageUrl": "https://substackcdn.com/image/fetch/$s_!wHcX!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F63d16086-0c72-4b9c-a0b3-50a18e07b538_2400x1260.png"
         },
         {
           "id": "https://news.ycombinator.com/item?id=50859578",
@@ -2484,36 +2524,6 @@
           "wordCount": 2506,
           "title": "Tech companies are trying to shift the concept of privacy again",
           "imageUrl": "https://www.eff.org/files/banner_library/mobile-privacy.png"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50493904",
-          "author": "maximilianburke",
-          "description": "Article URL: https://monkeyisland.pages.dev/\nComments URL: https://news.ycombinator.com/item?id=50493904\nPoints: 500\n# Comments: 156",
-          "link": "https://monkeyisland.pages.dev/",
-          "publishedOn": "2026-11-14T04:23:30.000Z",
-          "wordCount": 16593,
-          "title": "Monkey Island: all 13 versions side by side",
-          "imageUrl": "https://monkeyisland.pages.dev/og-image.jpg"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50493251",
-          "author": "speckx",
-          "description": "Article URL: https://www.techpowerup.com/354814/nvidia-allegedly-engineered-scarcity-by-funding-ai-startups-to-buy-its-gpus\nComments URL: https://news.ycombinator.com/item?id=50493251\nPoints: 809\n# Comments: 478",
-          "link": "https://www.techpowerup.com/354814/nvidia-allegedly-engineered-scarcity-by-funding-ai-startups-to-buy-its-gpus",
-          "publishedOn": "2026-11-14T02:52:59.000Z",
-          "wordCount": 3056,
-          "title": "Nvidia allegedly engineered scarcity by funding AI startups to buy its GPUs",
-          "imageUrl": "https://www.techpowerup.com/img/ooCln2q3jkKNGHen.jpg"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50489641",
-          "author": "zulln",
-          "description": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11132026&a...\nhttps://www.nytimes.com/live/2026/11/13/us/ground-stop-natio...\nComments URL: https://news.ycombinator.com/item?id=50489641\nPoints: 1101\n# Comments: 669",
-          "link": "https://www.nbcnews.com/news/us-news/faa-orders-nationwide-ground-stop-departing-flights-reasons-safety-rcna609247",
-          "publishedOn": "2026-11-13T21:05:53.000Z",
-          "wordCount": 14214,
-          "title": "FAA issues national ground stop",
-          "imageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-11/261113-ohare-airport-sjr-1605-99076a.jpg"
         }
       ]
     },
@@ -2939,16 +2949,6 @@
           "publishedOn": "2026-11-15T06:30:07.000Z",
           "wordCount": null,
           "title": "Dark Side of Anthropic's IPO | What Wall Street Isn't Telling You & How It Changes Everything!",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=hidRAm8JcFI",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=hidRAm8JcFI",
-          "publishedOn": "2026-11-13T13:33:35.000Z",
-          "wordCount": null,
-          "title": "Mastercard’s Invisible Empire | How One Tap Moves the World’s Money in Milliseconds",
           "imageUrl": null
         }
       ]
