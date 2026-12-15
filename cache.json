@@ -6,6 +6,146 @@
       "siteUrl": "https://news.ycombinator.com/newest",
       "articles": [
         {
+          "id": "https://news.ycombinator.com/item?id=50899404",
+          "author": "bigwheels",
+          "description": "Article URL: https://simonwillison.net/2026/Dec/13/astra-is-a-beast/\nComments URL: https://news.ycombinator.com/item?id=50899404\nPoints: 533\n# Comments: 229",
+          "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+          "publishedOn": "2026-12-15T00:41:50.000Z",
+          "wordCount": 2090,
+          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "imageUrl": "https://static.simonwillison.net/static/2026/triptych.jpg"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50895017",
+          "author": "amima",
+          "description": "Article URL: https://openai.com/index/meet-skydive/\nComments URL: https://news.ycombinator.com/item?id=50895017\nPoints: 1353\n# Comments: 1162",
+          "link": "https://openai.com/index/meet-skydive/",
+          "publishedOn": "2026-12-14T19:02:44.000Z",
+          "wordCount": 6443,
+          "title": "Skydive",
+          "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50894458",
+          "author": "tech234a",
+          "description": "Article URL: https://arm.jonpalmisc.com/?date=20261214\nComments URL: https://news.ycombinator.com/item?id=50894458\nPoints: 789\n# Comments: 91",
+          "link": "https://arm.jonpalmisc.com/?date=20261214",
+          "publishedOn": "2026-12-14T18:28:49.000Z",
+          "wordCount": 215,
+          "title": "Permission received from Arm to keep running this site",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50893169",
+          "author": "asdfologist",
+          "description": "Article URL: https://gemini.google/overview/agent/\nComments URL: https://news.ycombinator.com/item?id=50893169\nPoints: 512\n# Comments: 252",
+          "link": "https://gemini.google/overview/agent/",
+          "publishedOn": "2026-12-14T17:12:31.000Z",
+          "wordCount": 1196,
+          "title": "Gemini Agent",
+          "imageUrl": "https://lh3.googleusercontent.com/1E500rkSh8Gqkz2l12tkrKkMgsDmbQot0h3afeiRukXNficphb2zEE8o6J3dSKkiDGOOCcQ8WtRYzEYudgiYK9FkoQeYg_SP92-C=e365-pa-nu-w1200-rj"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50890747",
+          "author": "JacquesLRB",
+          "description": "The last couple of years have been exhausting for me as I've been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by omission etc), since the investments are too big to fail and there's a lot of incentive to farm interactions online with it, and feeling like there's an actual massive job apocalypse coming soon as models become much and much better.\nIt feels awful since I feel like there's nothing I can do about it.\nWhite collar jobs? Done. Blue collar and supposedly other \"safe\" ones? Overcrowded soon, apocalypse too since white collars won't be able to pay them and ultimately automated.\nI absolutely hate to be stuck in this dooming state but my rational side always brings it back, it's been severely affecting my mental health and motivation to do anything. It feels like nothing is worth doing anymore, aside from engaging with friends and family but that won't put food in the table long term. I've become an empty husk going to work while seeing the writing on the wall and it's terrible.\nComments URL: https://news.ycombinator.com/item?id=50890747\nPoints: 620\n# Comments: 704",
+          "link": "https://news.ycombinator.com/item?id=50890747",
+          "publishedOn": "2026-12-14T14:50:12.000Z",
+          "wordCount": 59042,
+          "title": "Ask HN: How do you deal with AI anxiety?",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50889233",
+          "author": "Atreiden",
+          "description": "Article URL: https://status.hashicorp.com\nComments URL: https://news.ycombinator.com/item?id=50889233\nPoints: 621\n# Comments: 385",
+          "link": "https://status.hashicorp.com/",
+          "publishedOn": "2026-12-14T12:58:59.000Z",
+          "wordCount": 15157,
+          "title": "HashiCorp HCP Terraform is still down after the weekend",
+          "imageUrl": "https://status.hashicorp.com/og-image.png"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50889013",
+          "author": "dares2573",
+          "description": "Article URL: https://api-docs.deepseek.com/zh-cn/updates/\nComments URL: https://news.ycombinator.com/item?id=50889013\nPoints: 2104\n# Comments: 890",
+          "link": "https://api-docs.deepseek.com/zh-cn/updates/",
+          "publishedOn": "2026-12-14T12:40:17.000Z",
+          "wordCount": 1055,
+          "title": "DeepSeek-v4.1-Flash-1214",
+          "imageUrl": "https://api-docs.deepseek.com/zh-cn/img/deepseek-social-card.jpeg"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50888574",
+          "author": "tadhglewis",
+          "description": "Article URL: https://tadhglewis.dev/github-sponsors-not-paid/\nComments URL: https://news.ycombinator.com/item?id=50888574\nPoints: 1706\n# Comments: 264",
+          "link": "https://tadhglewis.dev/github-sponsors-not-paid/",
+          "publishedOn": "2026-12-14T11:52:31.000Z",
+          "wordCount": 1440,
+          "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50888073",
+          "author": "paulgdp",
+          "description": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1641\nComments URL: https://news.ycombinator.com/item?id=50888073\nPoints: 528\n# Comments: 215",
+          "link": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+          "publishedOn": "2026-12-14T10:40:24.000Z",
+          "wordCount": 20371,
+          "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+          "imageUrl": "https://opengraph.githubassets.com/33ddebe084e35b342a038a39fbc666e2cc48180ce94fbeccf3d958eddd301570/google-antigravity/antigravity-cli/issues/1641"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50883914",
+          "author": "randycupertino",
+          "description": "Article URL: https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/\nComments URL: https://news.ycombinator.com/item?id=50883914\nPoints: 574\n# Comments: 791",
+          "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+          "publishedOn": "2026-12-14T01:37:28.000Z",
+          "wordCount": null,
+          "title": "Young viewers are losing interest in AI-made content",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50882876",
+          "author": "lumpa",
+          "description": "Article URL: https://vurt.org/articles/leaving-canonical/\nComments URL: https://news.ycombinator.com/item?id=50882876\nPoints: 602\n# Comments: 163",
+          "link": "https://vurt.org/articles/leaving-canonical/",
+          "publishedOn": "2026-12-13T23:31:19.000Z",
+          "wordCount": null,
+          "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50880229",
+          "author": "ADevWithAnIdea",
+          "description": "Article URL: https://gravitylinux.org/blog/m4-release/\nComments URL: https://news.ycombinator.com/item?id=50880229\nPoints: 658\n# Comments: 345",
+          "link": "https://gravitylinux.org/blog/m4-release/",
+          "publishedOn": "2026-12-13T19:39:58.000Z",
+          "wordCount": 1501,
+          "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50876802",
+          "author": "dalvrosa",
+          "description": "Article URL: https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/\nComments URL: https://news.ycombinator.com/item?id=50876802\nPoints: 626\n# Comments: 301",
+          "link": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+          "publishedOn": "2026-12-13T14:28:14.000Z",
+          "wordCount": 1330,
+          "title": "First steps on a new server",
+          "imageUrl": "https://david.alvarezrosa.com/images/home-illustration.png"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50875995",
+          "author": "aghuang",
+          "description": "Article URL: https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/\nComments URL: https://news.ycombinator.com/item?id=50875995\nPoints: 504\n# Comments: 725",
+          "link": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+          "publishedOn": "2026-12-13T13:10:05.000Z",
+          "wordCount": null,
+          "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
+          "imageUrl": null
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=50872798",
           "author": "joddystreet",
           "description": "I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN.\nLink to the question on edge.org (https://www.edge.org/annual-question/what-are-you-optimistic-about)\nComments URL: https://news.ycombinator.com/item?id=50872798\nPoints: 575\n# Comments: 1107",
@@ -23,6 +163,16 @@
           "publishedOn": "2026-12-12T21:44:48.000Z",
           "wordCount": 6386,
           "title": "I found re-used images in Alzheimer's papers",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50869724",
+          "author": "xnx",
+          "description": "Article URL: https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/\nComments URL: https://news.ycombinator.com/item?id=50869724\nPoints: 698\n# Comments: 257",
+          "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+          "publishedOn": "2026-12-12T21:18:38.000Z",
+          "wordCount": null,
+          "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
           "imageUrl": null
         },
         {
@@ -2434,96 +2584,6 @@
           "wordCount": 1664,
           "title": "Universal XSS in uBlock Origin from website-driven element picker",
           "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50509411",
-          "author": "DeepLogin",
-          "description": "Article URL: https://www1.wdr.de/nrw/rheinland/rhein-erft-kreis/technischer-defekt-chlor-phantasialand-100.html\nComments URL: https://news.ycombinator.com/item?id=50509411\nPoints: 584\n# Comments: 251",
-          "link": "https://www1.wdr.de/nrw/rheinland/rhein-erft-kreis/technischer-defekt-chlor-phantasialand-100.html",
-          "publishedOn": "2026-11-15T18:36:10.000Z",
-          "wordCount": 1858,
-          "title": "Microsoft 365 outage leads to chlorine gas poisoning of 15 hotel guests",
-          "imageUrl": "https://www1.wdr.de/nrw/koeln/phantasialand-134~_v-gseagaleriexl.jpg"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50507303",
-          "author": "jcubic",
-          "description": "Article URL: https://jakub.jankiewicz.org/blog/ai-code-open-source/\nComments URL: https://news.ycombinator.com/item?id=50507303\nPoints: 726\n# Comments: 388",
-          "link": "https://jakub.jankiewicz.org/blog/ai-code-open-source/",
-          "publishedOn": "2026-11-15T14:46:58.000Z",
-          "wordCount": 1037,
-          "title": "All AI-generated code should be Open Source",
-          "imageUrl": "https://jakub.jankiewicz.org/img/en/ai-code-open-source.png"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50506719",
-          "author": "MacAnorak",
-          "description": "Article URL: https://macanorak.com/the-macbook-pros-oled-pwm-problem-when-a-better-display-becomes-worse-to-use/\nComments URL: https://news.ycombinator.com/item?id=50506719\nPoints: 502\n# Comments: 282",
-          "link": "https://macanorak.com/the-macbook-pros-oled-pwm-problem-when-a-better-display-becomes-worse-to-use/",
-          "publishedOn": "2026-11-15T13:15:22.000Z",
-          "wordCount": null,
-          "title": "The MacBook Pro's OLED PWM problem",
-          "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50506180",
-          "author": "JumpCrisscross",
-          "description": "https://wallhop.io/https://www.nytimes.com/2026/11/15/us/pol...\nComments URL: https://news.ycombinator.com/item?id=50506180\nPoints: 506\n# Comments: 242",
-          "link": "https://www.nytimes.com/2026/11/15/us/politics/lutnick-pushed-to-weaken-chip-rules-that-overlap-with-his-family-business.html",
-          "publishedOn": "2026-11-15T11:40:51.000Z",
-          "wordCount": 8885,
-          "title": "Lutnick Pushed to Weaken Chip Rules That Overlap with His Family Business",
-          "imageUrl": "https://static01.nyt.com/images/2026/11/14/multimedia/14dc-lutnick-commerce-01-bqtl/14dc-lutnick-commerce-01-bqtl-facebookJumbo.jpg"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50502988",
-          "author": "ybathaee",
-          "description": "Article URL: https://litnews.ai/articles/garciaguirre-samsung-sk-hynix-micron-dram-conspiracy-suit-survives-dismissal\nComments URL: https://news.ycombinator.com/item?id=50502988\nPoints: 500\n# Comments: 219",
-          "link": "https://litnews.ai/articles/garciaguirre-samsung-sk-hynix-micron-dram-conspiracy-suit-survives-dismissal",
-          "publishedOn": "2026-11-15T01:18:36.000Z",
-          "wordCount": 2603,
-          "title": "Court denies motion to dismiss DRAM price fixing case",
-          "imageUrl": "https://litnews.ai/og/default.png"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50500963",
-          "author": "ls612",
-          "description": "https://x.com/SpaceX/status/2121316300702056595\nhttps://youtu.be/jHlpfNSpBmw?t=3233\nComments URL: https://news.ycombinator.com/item?id=50500963\nPoints: 927\n# Comments: 633",
-          "link": "https://www.spacex.com/launches/starship-flight-15",
-          "publishedOn": "2026-11-14T21:22:24.000Z",
-          "wordCount": 64,
-          "title": "SpaceX catches the Starship to end Flight 15",
-          "imageUrl": "https://www.spacex.com/assets/images/share.jpg"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50499017",
-          "author": "armcat",
-          "description": "Article URL: https://www.crissyfield.de/research/lovable-en/\nComments URL: https://news.ycombinator.com/item?id=50499017\nPoints: 715\n# Comments: 292",
-          "link": "https://www.crissyfield.de/research/lovable-en/",
-          "publishedOn": "2026-11-14T17:43:10.000Z",
-          "wordCount": 1058,
-          "title": "Lovable apps expose passport details and more than 200K private messages",
-          "imageUrl": "https://www.crissyfield.de/images/research-lovable-opengraph.jpg"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50496976",
-          "author": "mrkn1",
-          "description": "Article URL: https://tube.kockatoo.org/w/fFinNHfanLT7aBEb2B8y4c\nComments URL: https://news.ycombinator.com/item?id=50496976\nPoints: 503\n# Comments: 111",
-          "link": "https://tube.kockatoo.org/w/fFinNHfanLT7aBEb2B8y4c",
-          "publishedOn": "2026-11-14T13:43:28.000Z",
-          "wordCount": 570,
-          "title": "KDE: The documentary [video]",
-          "imageUrl": "https://tube.kockatoo.org/lazy-static/thumbnails/02935b80-28d9-4fd7-bc33-9d0cb76f2e80.webp"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50496602",
-          "author": "gslin",
-          "description": "Article URL: https://www.eff.org/deeplinks/2026/11/tech-companies-are-trying-shift-entire-concept-privacy-again\nComments URL: https://news.ycombinator.com/item?id=50496602\nPoints: 512\n# Comments: 182",
-          "link": "https://www.eff.org/deeplinks/2026/11/tech-companies-are-trying-shift-entire-concept-privacy-again",
-          "publishedOn": "2026-11-14T12:45:45.000Z",
-          "wordCount": 2506,
-          "title": "Tech companies are trying to shift the concept of privacy again",
-          "imageUrl": "https://www.eff.org/files/banner_library/mobile-privacy.png"
         }
       ]
     },
@@ -2701,6 +2761,16 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKZozRVHRYsYHGEyNKuhhdA",
       "siteUrl": "https://www.youtube.com/channel/UCKZozRVHRYsYHGEyNKuhhdA",
       "articles": [
+        {
+          "id": "https://www.youtube.com/watch?v=kWLt9hJJmlM",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=kWLt9hJJmlM",
+          "publishedOn": "2026-12-14T16:09:15.000Z",
+          "wordCount": null,
+          "title": "ELON LOST THE DEAL OF THE CENTURY | Why the $3.5 Trillion Musk Merger Collapsed",
+          "imageUrl": null
+        },
         {
           "id": "https://www.youtube.com/shorts/pDYp0UyaAK4",
           "author": null,
@@ -2939,16 +3009,6 @@
           "publishedOn": "2026-11-18T15:27:03.000Z",
           "wordCount": null,
           "title": "Disturbing Fall of Cybertruck: Why Tesla KILLED its own $75 Billion Truck?",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=kT6Yq0PevPI",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=kT6Yq0PevPI",
-          "publishedOn": "2026-11-15T06:30:07.000Z",
-          "wordCount": null,
-          "title": "Dark Side of Anthropic's IPO | What Wall Street Isn't Telling You & How It Changes Everything!",
           "imageUrl": null
         }
       ]
