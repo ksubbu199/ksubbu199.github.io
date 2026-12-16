@@ -6,6 +6,36 @@
       "siteUrl": "https://news.ycombinator.com/newest",
       "articles": [
         {
+          "id": "https://news.ycombinator.com/item?id=50924202",
+          "author": "jarboot",
+          "description": "Article URL: https://annas-archive.gl/\nComments URL: https://news.ycombinator.com/item?id=50924202\nPoints: 1767\n# Comments: 393",
+          "link": "https://annas-archive.gl/",
+          "publishedOn": "2026-12-16T18:58:40.000Z",
+          "wordCount": 312,
+          "title": "The end of Anna's Archive",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50921547",
+          "author": "acossta",
+          "description": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/\nComments URL: https://news.ycombinator.com/item?id=50921547\nPoints: 598\n# Comments: 287",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "publishedOn": "2026-12-16T16:03:28.000Z",
+          "wordCount": 7599,
+          "title": "Gemini Titanium",
+          "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50921426",
+          "author": "malshe",
+          "description": "Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/\nComments URL: https://news.ycombinator.com/item?id=50921426\nPoints: 523\n# Comments: 210",
+          "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+          "publishedOn": "2026-12-16T15:54:59.000Z",
+          "wordCount": null,
+          "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+          "imageUrl": null
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=50917761",
           "author": "mbekhit",
           "description": "Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/\nComments URL: https://news.ycombinator.com/item?id=50917761\nPoints: 536\n# Comments: 317",
@@ -83,6 +113,16 @@
           "publishedOn": "2026-12-15T15:26:14.000Z",
           "wordCount": 36966,
           "title": "Ask HN: How do I stop getting dumber",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50905666",
+          "author": "technics256",
+          "description": "Article URL: https://go.dev/blog/llm-era\nComments URL: https://news.ycombinator.com/item?id=50905666\nPoints: 513\n# Comments: 198",
+          "link": "https://go.dev/blog/llm-era",
+          "publishedOn": "2026-12-15T14:53:47.000Z",
+          "wordCount": 1891,
+          "title": "Go Contributions in the LLM Era",
           "imageUrl": null
         },
         {
