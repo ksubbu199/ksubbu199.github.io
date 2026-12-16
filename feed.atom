@@ -2,10 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://ksubbu199.github.io/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-15T08:18:17.587Z</updated>
+    <updated>2026-12-16T04:07:37.609Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://ksubbu199.github.io/index.html"/>
     <link rel="self" href="https://ksubbu199.github.io/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Fragments: December 15]]></title>
+        <id>https://martinfowler.com/fragments/2026-12-15.html</id>
+        <link href="https://martinfowler.com/fragments/2026-12-15.html"/>
+        <updated>2026-12-15T14:29:00.000Z</updated>
+        <summary type="html"><![CDATA[Last week, we held another Thoughtworks Future of Software Development Retreat 
+event, this time in Rishikesh, India. I was particularly happy to attend an event like this in India, since I haven’t heard enough Indian perspectives on the rise of agentic engineering. India is a major center of enterprise software development, so their perspective is important. As usual, I could only attend a few of the open-space sessions, but here are some of my notes on what we discussed. The session was held under the Chatham House Rule, so I won’t attribute any comments (but if you want to be attributed, let me know).
+ ❄                ❄
+We talk about the power of agents, but what ROI have folks seen so far? There were several examples about gathering information from unstructured data - such as Bayer g…]]></summary>
+        <author>
+            <name>Martin Fowler</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[GPT-6.3 Astra is a beast at video creation and 3D modeling]]></title>
         <id>https://news.ycombinator.com/item?id=50899404</id>
