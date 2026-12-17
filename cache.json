@@ -6,6 +6,66 @@
       "siteUrl": "https://news.ycombinator.com/newest",
       "articles": [
         {
+          "id": "https://news.ycombinator.com/item?id=50940325",
+          "author": "terramex",
+          "description": "Article URL: https://mistral.ai/news/mistral-5/\nComments URL: https://news.ycombinator.com/item?id=50940325\nPoints: 576\n# Comments: 186",
+          "link": "https://mistral.ai/news/mistral-5/",
+          "publishedOn": "2026-12-17T18:33:57.000Z",
+          "wordCount": 3102,
+          "title": "Mistral 5 Nano and Flash",
+          "imageUrl": "https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50936753",
+          "author": "wondersky",
+          "description": "Article URL: https://opencode.ai/changelog/v2.6.0\nComments URL: https://news.ycombinator.com/item?id=50936753\nPoints: 710\n# Comments: 394",
+          "link": "https://opencode.ai/changelog/v2.6.0",
+          "publishedOn": "2026-12-17T15:01:06.000Z",
+          "wordCount": 3131,
+          "title": "Goodbye Electron: Native desktop and web on Rune",
+          "imageUrl": "https://opencode.ai/og/changelog-release-f93d336273.png"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50936183",
+          "author": "laurex",
+          "description": "See also https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-s...\nRelated ongoing threads:\nTell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving - https://news.ycombinator.com/item?id=50927980\nWindscribe Is Leaving Canada - https://news.ycombinator.com/item?id=50926931\nComments URL: https://news.ycombinator.com/item?id=50936183\nPoints: 1072\n# Comments: 289",
+          "link": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+          "publishedOn": "2026-12-17T14:24:52.000Z",
+          "wordCount": 839,
+          "title": "Bill C-22's passage is a generational mistake",
+          "imageUrl": "https://openmedia.org/images/jcogs_img/cache/1200x630_pressreleaseogimage_openmedia_-_28de80_-_140842e447488cfd9106ffdd9899088888b0e7ea.png"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50936177",
+          "author": "natezwe",
+          "description": "Hey,\nLong time lurker here.\nI simply don't know where to ask for advice.\nMy company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS loop so I can't appeal. Called google one from my recovery email and it didn't work. Already filed a BBB complaint but they give me copy paste answers to use the recovery tool.\nI cannot access multiple accounts that I accessed through oauth (foolish, I know, but I never expected a ban), can't cancel some very expensive subscription and can't receive any bills per mail.\nThis account was subscribed to Gemini (google one or whatever they call it).\nWords can't describe in how difficult of a spot I'm now in. There are multiple accounts I can't reach, with subscriptions that keep charging me, etc.\nDoes anyone have any advice? I'm honestly baffled that this is even possible and that this is still happening even after the recent high profile case on X\nIs google taking any measures to prevent this from happening to people? Why is it linked to Gemini accounts?\nEdit: before you ask me why I used a standart account for business; I was broke when I started this. I have workspace accounts for everything else now, but kept this out of handyness\nComments URL: https://news.ycombinator.com/item?id=50936177\nPoints: 551\n# Comments: 217",
+          "link": "https://news.ycombinator.com/item?id=50936177",
+          "publishedOn": "2026-12-17T14:24:41.000Z",
+          "wordCount": 11809,
+          "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50933107",
+          "author": "busssard",
+          "description": "My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already available.\"\nit flagged due to \"Frontier AI\" and sent me to opus5\nComments URL: https://news.ycombinator.com/item?id=50933107\nPoints: 653\n# Comments: 308",
+          "link": "https://news.ycombinator.com/item?id=50933107",
+          "publishedOn": "2026-12-17T09:18:12.000Z",
+          "wordCount": 17888,
+          "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50928210",
+          "author": "MarcScott",
+          "description": "https://agus.red/DirtyWrap\nComments URL: https://news.ycombinator.com/item?id=50928210\nPoints: 628\n# Comments: 270",
+          "link": "https://seclists.org/oss-sec/2026/q4/1214",
+          "publishedOn": "2026-12-17T00:04:32.000Z",
+          "wordCount": 808,
+          "title": "Linux privilege escalation on every kernel from v4.20",
+          "imageUrl": "https://seclists.org/images/oss-sec-img.png"
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=50927980",
           "author": "slopinthebag",
           "description": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track every single person’s location, who they interacted with, and what apps they use, and keep it all for up to 6 months. No judicial authorization is required, and these obligations can be imposed in secret.\nThis comes on the same day the government advises citizens to keep cash and supplies on hand in case AI-driven cyberattacks infiltrate and take out critical businesses and infrastructure. As a response, Canadian VPN provider Windscribe announced they are not complying and pulling out of Canada.\nThe bill was opposed by all opposing parties in Canada’s legislature.\nhttps://ccla.org/take-action/civil-liberties-alerts/bill-c-2...\nhttps://windscribe.com/blog/windscribe-is-leaving-canada/\nComments URL: https://news.ycombinator.com/item?id=50927980\nPoints: 1632\n# Comments: 627",
@@ -26,6 +86,16 @@
           "imageUrl": null
         },
         {
+          "id": "https://news.ycombinator.com/item?id=50926931",
+          "author": "sdko",
+          "description": "Article URL: https://windscribe.com/blog/windscribe-is-leaving-canada/\nComments URL: https://news.ycombinator.com/item?id=50926931\nPoints: 839\n# Comments: 176",
+          "link": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+          "publishedOn": "2026-12-16T22:05:48.000Z",
+          "wordCount": 3558,
+          "title": "Windscribe Is Leaving Canada",
+          "imageUrl": "https://windscribe.com/blog/content/images/size/w1200/2026/12/Thumbs-Up-Robot-with-Toronto-Skyline.png"
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=50925154",
           "author": "todsacerdoti",
           "description": "Article URL: https://www.ownyourphone.org/\nComments URL: https://news.ycombinator.com/item?id=50925154\nPoints: 743\n# Comments: 237",
@@ -34,6 +104,16 @@
           "wordCount": 819,
           "title": "Own Your Phone",
           "imageUrl": "https://www.ownyourphone.org/hero-phone.png"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50924548",
+          "author": "MrFinch",
+          "description": "Article URL: https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/\nComments URL: https://news.ycombinator.com/item?id=50924548\nPoints: 566\n# Comments: 160",
+          "link": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+          "publishedOn": "2026-12-16T19:19:40.000Z",
+          "wordCount": null,
+          "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+          "imageUrl": null
         },
         {
           "id": "https://news.ycombinator.com/item?id=50924202",
@@ -104,6 +184,16 @@
           "wordCount": 12384,
           "title": "Opensky – Open-source alternative to OpenAI Skydive",
           "imageUrl": "https://repository-images.githubusercontent.com/1496974666/a57abadc-d078-43dd-9564-5ab773b13112"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50920167",
+          "author": "frizlab",
+          "description": "Article URL: https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/\nComments URL: https://news.ycombinator.com/item?id=50920167\nPoints: 516\n# Comments: 254",
+          "link": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+          "publishedOn": "2026-12-16T14:29:14.000Z",
+          "wordCount": 3917,
+          "title": "Micron and Apple expand partnership with American-made memory",
+          "imageUrl": "https://www.apple.com/newsroom/images/default/apple-logo-og.jpg?202612171501"
         },
         {
           "id": "https://news.ycombinator.com/item?id=50917761",
@@ -2614,46 +2704,6 @@
           "wordCount": 3663,
           "title": "DNS resolvers are the wrong place to fight piracy",
           "imageUrl": "https://techstackups.com/img/articles/quad9-leaves-france/cover.jpg"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50542705",
-          "author": "grey-area",
-          "description": "Article URL: https://nicolasbouliane.com/blog/death-by-ai\nComments URL: https://news.ycombinator.com/item?id=50542705\nPoints: 663\n# Comments: 606",
-          "link": "https://nicolasbouliane.com/blog/death-by-ai",
-          "publishedOn": "2026-11-18T06:47:26.000Z",
-          "wordCount": 1149,
-          "title": "AI is killing All About Berlin",
-          "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50542135",
-          "author": "throwawaysleep",
-          "description": "Article URL: https://reddit.com/r/recruitinghell/comments/1xyr6ml/interviewed_at_a_yc_startup_spent_30_hours/\nComments URL: https://news.ycombinator.com/item?id=50542135\nPoints: 503\n# Comments: 126",
-          "link": "https://reddit.com/r/recruitinghell/comments/1xyr6ml/interviewed_at_a_yc_startup_spent_30_hours/",
-          "publishedOn": "2026-11-18T05:11:30.000Z",
-          "wordCount": null,
-          "title": "Interviewed at a YC startup, found out they used my LinkedIn without permission",
-          "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50540437",
-          "author": "DeepLogin",
-          "description": "Article URL: https://consumerrights.wiki/w/ID.me_terms_required_for_IRS_sign-in\nComments URL: https://news.ycombinator.com/item?id=50540437\nPoints: 502\n# Comments: 263",
-          "link": "https://consumerrights.wiki/w/ID.me_terms_required_for_IRS_sign-in",
-          "publishedOn": "2026-11-18T00:51:45.000Z",
-          "wordCount": 3808,
-          "title": "ID.me terms required for IRS sign-in",
-          "imageUrl": "https://consumerrights.wiki/images/logo/new_fixed_logo.png"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50540178",
-          "author": "slashdev",
-          "description": "Article URL: https://revscope.co/blog/search-seo-geo-2026/\nComments URL: https://news.ycombinator.com/item?id=50540178\nPoints: 625\n# Comments: 473",
-          "link": "https://revscope.co/blog/search-seo-geo-2026/",
-          "publishedOn": "2026-11-18T00:17:58.000Z",
-          "wordCount": 4585,
-          "title": "Google's AI answers reducing search traffic by 40%",
-          "imageUrl": null
         }
       ]
     },
@@ -2804,6 +2854,16 @@
       "feedUrl": "https://blog.pragmaticengineer.com/rss/",
       "siteUrl": "https://blog.pragmaticengineer.com/",
       "articles": [
+        {
+          "id": "6b238d0929d8dc0001858bcd",
+          "author": "Ivan Klaric",
+          "description": "Open models pose a threat to the business models of leading closed AI companies, which are now lobbying for tough regulation. An important first bill, TRACE, has been drafted in the US.",
+          "link": "https://blog.pragmaticengineer.com/the-pulse-anthropic-microsoft-teaming-up-to-stop-capable-open-models/",
+          "publishedOn": "2026-12-17T18:28:36.000Z",
+          "wordCount": 2525,
+          "title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
+          "imageUrl": null
+        },
         {
           "id": "6b1a7db77cbe4e00011455ca",
           "author": "Ivan Klaric",
@@ -3123,7 +3183,18 @@
       "title": "Lea Verou’s blog",
       "feedUrl": "https://lea.verou.me/feed.xml",
       "siteUrl": "https://lea.verou.me/feed.xml",
-      "articles": []
+      "articles": [
+        {
+          "id": "https://lea.verou.me/blog/2026/nudeps/",
+          "author": null,
+          "description": "The goal is light-build, not no-build\nYou npm install a package (e.g. vue), you write import { createApp } from \"vue\", and it works — as long as there is a bundler in between.\nWithout one, the browser has no idea what \"vue\" is: it only understands URLs, and node_modules/ was never meant to be deployed.\nSo even the simplest project ends up needing a bundler, only so it can use dependencies instead of reinventing the wheel.\nBut bundlers add a significant tax. They process every single file, introduce several layers of abstraction between source and deployment, and these abstractions often leak:\nthings that work fine in the browser can break in the build.\nEarlier this year, I published Web dependencies are broken: Can we fix them? that discusses this from a platform architecture perspective.\n…",
+          "link": "https://lea.verou.me/blog/2026/nudeps/",
+          "publishedOn": "2026-11-19T00:00:00.000Z",
+          "wordCount": 2168,
+          "title": "Nudeps: bundler-like imports, none of the baggage",
+          "imageUrl": "https://lea.verou.me/blog/2026/nudeps/images/image.png"
+        }
+      ]
     },
     {
       "title": "Ben Hoyt's technical writing",

@@ -2,10 +2,46 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://ksubbu199.github.io/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-17T17:04:43.432Z</updated>
+    <updated>2026-12-17T21:49:22.804Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://ksubbu199.github.io/index.html"/>
     <link rel="self" href="https://ksubbu199.github.io/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Mistral 5 Nano and Flash]]></title>
+        <id>https://news.ycombinator.com/item?id=50940325</id>
+        <link href="https://mistral.ai/news/mistral-5/"/>
+        <updated>2026-12-17T18:33:57.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://mistral.ai/news/mistral-5/
+Comments URL: https://news.ycombinator.com/item?id=50940325
+Points: 576
+# Comments: 186]]></summary>
+        <author>
+            <name>terramex</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Pulse: Anthropic & Microsoft teaming up to stop capable open models?]]></title>
+        <id>6b238d0929d8dc0001858bcd</id>
+        <link href="https://blog.pragmaticengineer.com/the-pulse-anthropic-microsoft-teaming-up-to-stop-capable-open-models/"/>
+        <updated>2026-12-17T18:28:36.000Z</updated>
+        <summary type="html"><![CDATA[Open models pose a threat to the business models of leading closed AI companies, which are now lobbying for tough regulation. An important first bill, TRACE, has been drafted in the US.]]></summary>
+        <author>
+            <name>Ivan Klaric</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Goodbye Electron: Native desktop and web on Rune]]></title>
+        <id>https://news.ycombinator.com/item?id=50936753</id>
+        <link href="https://opencode.ai/changelog/v2.6.0"/>
+        <updated>2026-12-17T15:01:06.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://opencode.ai/changelog/v2.6.0
+Comments URL: https://news.ycombinator.com/item?id=50936753
+Points: 710
+# Comments: 394]]></summary>
+        <author>
+            <name>wondersky</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Owning the story and outsourcing visuals to AI]]></title>
         <id>https://martinfowler.com/articles/never-send-slides/owning-the-story.html</id>
@@ -24,12 +60,77 @@ more…]]></summary>
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Bill C-22's passage is a generational mistake]]></title>
+        <id>https://news.ycombinator.com/item?id=50936183</id>
+        <link href="https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake"/>
+        <updated>2026-12-17T14:24:52.000Z</updated>
+        <summary type="html"><![CDATA[See also https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-s...
+Related ongoing threads:
+Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving - https://news.ycombinator.com/item?id=50927980
+Windscribe Is Leaving Canada - https://news.ycombinator.com/item?id=50926931
+Comments URL: https://news.ycombinator.com/item?id=50936183
+Points: 1072
+# Comments: 289]]></summary>
+        <author>
+            <name>laurex</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ask HN: Google disabled my company's billing mail out of the blue]]></title>
+        <id>https://news.ycombinator.com/item?id=50936177</id>
+        <link href="https://news.ycombinator.com/item?id=50936177"/>
+        <updated>2026-12-17T14:24:41.000Z</updated>
+        <summary type="html"><![CDATA[Hey,
+Long time lurker here.
+I simply don't know where to ask for advice.
+My company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS loop so I can't appeal. Called google one from my recovery email and it didn't work. Already filed a BBB complaint but they give me copy paste answers to use the recovery tool.
+I cannot access multiple accounts that I accessed through oauth (foolish, I know, but I never expected a ban), can't cancel some very expensive subscription and can't receive any bills per mail.
+This account was subscribed to Gemini (google one or whatever they call it).
+Words can't describe in how difficult of a spot I'm now in. There are multiple accounts I can't reach, with subscriptions that keep charging me, etc.
+Does anyone have any advice? I'm honestly baffled that this is even possible and that this is still happening even after the recent high profile case on X
+Is google taking any measures to prevent this from happening to people? Why is it linked to Gemini accounts?
+Edit: before you ask me why I used a standart account for business; I was broke when I started this. I have workspace accounts for everything else now, but kept this out of handyness
+Comments URL: https://news.ycombinator.com/item?id=50936177
+Points: 551
+# Comments: 217]]></summary>
+        <author>
+            <name>natezwe</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[How To Raise ₹100 Crore Without a VC! | Ex-Wall Street Trader Reveals the Customer Funding Secret]]></title>
         <id>https://www.youtube.com/watch?v=0hPSmYEwIRU</id>
         <link href="https://www.youtube.com/watch?v=0hPSmYEwIRU"/>
         <updated>2026-12-17T14:16:20.000Z</updated>
         <author>
             <name>Think School</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models]]></title>
+        <id>https://news.ycombinator.com/item?id=50933107</id>
+        <link href="https://news.ycombinator.com/item?id=50933107"/>
+        <updated>2026-12-17T09:18:12.000Z</updated>
+        <summary type="html"><![CDATA[My prompt "Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already available."
+it flagged due to "Frontier AI" and sent me to opus5
+Comments URL: https://news.ycombinator.com/item?id=50933107
+Points: 653
+# Comments: 308]]></summary>
+        <author>
+            <name>busssard</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Linux privilege escalation on every kernel from v4.20]]></title>
+        <id>https://news.ycombinator.com/item?id=50928210</id>
+        <link href="https://seclists.org/oss-sec/2026/q4/1214"/>
+        <updated>2026-12-17T00:04:32.000Z</updated>
+        <summary type="html"><![CDATA[https://agus.red/DirtyWrap
+Comments URL: https://news.ycombinator.com/item?id=50928210
+Points: 628
+# Comments: 270]]></summary>
+        <author>
+            <name>MarcScott</name>
         </author>
     </entry>
     <entry>
@@ -67,6 +168,19 @@ Points: 1014
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Windscribe Is Leaving Canada]]></title>
+        <id>https://news.ycombinator.com/item?id=50926931</id>
+        <link href="https://windscribe.com/blog/windscribe-is-leaving-canada/"/>
+        <updated>2026-12-16T22:05:48.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://windscribe.com/blog/windscribe-is-leaving-canada/
+Comments URL: https://news.ycombinator.com/item?id=50926931
+Points: 839
+# Comments: 176]]></summary>
+        <author>
+            <name>sdko</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Own Your Phone]]></title>
         <id>https://news.ycombinator.com/item?id=50925154</id>
         <link href="https://www.ownyourphone.org/"/>
@@ -77,6 +191,19 @@ Points: 743
 # Comments: 237]]></summary>
         <author>
             <name>todsacerdoti</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Tapping Don't Allow did not stop an app from accessing camera in iOS]]></title>
+        <id>https://news.ycombinator.com/item?id=50924548</id>
+        <link href="https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/"/>
+        <updated>2026-12-16T19:19:40.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/
+Comments URL: https://news.ycombinator.com/item?id=50924548
+Points: 566
+# Comments: 160]]></summary>
+        <author>
+            <name>MrFinch</name>
         </author>
     </entry>
     <entry>
@@ -177,6 +304,19 @@ Points: 525
         <updated>2026-12-16T15:18:16.000Z</updated>
         <author>
             <name>Think School</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Micron and Apple expand partnership with American-made memory]]></title>
+        <id>https://news.ycombinator.com/item?id=50920167</id>
+        <link href="https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"/>
+        <updated>2026-12-16T14:29:14.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/
+Comments URL: https://news.ycombinator.com/item?id=50920167
+Points: 516
+# Comments: 254]]></summary>
+        <author>
+            <name>frizlab</name>
         </author>
     </entry>
     <entry>
@@ -3727,6 +3867,23 @@ Points: 639
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Nudeps: bundler-like imports, none of the baggage]]></title>
+        <id>https://lea.verou.me/blog/2026/nudeps/</id>
+        <link href="https://lea.verou.me/blog/2026/nudeps/"/>
+        <updated>2026-11-19T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[The goal is light-build, not no-build
+You npm install a package (e.g. vue), you write import { createApp } from "vue", and it works — as long as there is a bundler in between.
+Without one, the browser has no idea what "vue" is: it only understands URLs, and node_modules/ was never meant to be deployed.
+So even the simplest project ends up needing a bundler, only so it can use dependencies instead of reinventing the wheel.
+But bundlers add a significant tax. They process every single file, introduce several layers of abstraction between source and deployment, and these abstractions often leak:
+things that work fine in the browser can break in the build.
+Earlier this year, I published Web dependencies are broken: Can we fix them? that discusses this from a platform architecture perspective.
+…]]></summary>
+        <author>
+            <name>Lea Verou’s blog</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[We need smart people who give a shit]]></title>
         <id>https://news.ycombinator.com/item?id=50554045</id>
         <link href="https://violetpixel.com/blog/2026-11-17-we-need-smart-people-who-give-a-shit/"/>
@@ -3831,58 +3988,6 @@ Points: 551
 # Comments: 201]]></summary>
         <author>
             <name>ritzaco</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI is killing All About Berlin]]></title>
-        <id>https://news.ycombinator.com/item?id=50542705</id>
-        <link href="https://nicolasbouliane.com/blog/death-by-ai"/>
-        <updated>2026-11-18T06:47:26.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://nicolasbouliane.com/blog/death-by-ai
-Comments URL: https://news.ycombinator.com/item?id=50542705
-Points: 663
-# Comments: 606]]></summary>
-        <author>
-            <name>grey-area</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Interviewed at a YC startup, found out they used my LinkedIn without permission]]></title>
-        <id>https://news.ycombinator.com/item?id=50542135</id>
-        <link href="https://reddit.com/r/recruitinghell/comments/1xyr6ml/interviewed_at_a_yc_startup_spent_30_hours/"/>
-        <updated>2026-11-18T05:11:30.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://reddit.com/r/recruitinghell/comments/1xyr6ml/interviewed_at_a_yc_startup_spent_30_hours/
-Comments URL: https://news.ycombinator.com/item?id=50542135
-Points: 503
-# Comments: 126]]></summary>
-        <author>
-            <name>throwawaysleep</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ID.me terms required for IRS sign-in]]></title>
-        <id>https://news.ycombinator.com/item?id=50540437</id>
-        <link href="https://consumerrights.wiki/w/ID.me_terms_required_for_IRS_sign-in"/>
-        <updated>2026-11-18T00:51:45.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://consumerrights.wiki/w/ID.me_terms_required_for_IRS_sign-in
-Comments URL: https://news.ycombinator.com/item?id=50540437
-Points: 502
-# Comments: 263]]></summary>
-        <author>
-            <name>DeepLogin</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Google's AI answers reducing search traffic by 40%]]></title>
-        <id>https://news.ycombinator.com/item?id=50540178</id>
-        <link href="https://revscope.co/blog/search-seo-geo-2026/"/>
-        <updated>2026-11-18T00:17:58.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://revscope.co/blog/search-seo-geo-2026/
-Comments URL: https://news.ycombinator.com/item?id=50540178
-Points: 625
-# Comments: 473]]></summary>
-        <author>
-            <name>slashdev</name>
         </author>
     </entry>
     <entry>
