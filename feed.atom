@@ -2,10 +2,36 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://ksubbu199.github.io/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-17T10:47:22.097Z</updated>
+    <updated>2026-12-17T17:04:43.432Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://ksubbu199.github.io/index.html"/>
     <link rel="self" href="https://ksubbu199.github.io/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Owning the story and outsourcing visuals to AI]]></title>
+        <id>https://martinfowler.com/articles/never-send-slides/owning-the-story.html</id>
+        <link href="https://martinfowler.com/articles/never-send-slides/owning-the-story.html"/>
+        <updated>2026-12-17T14:36:00.000Z</updated>
+        <summary type="html"><![CDATA[AI can generate your slides and videos, but it does best after you've
+      nailed your narrative. Writing your narrative as a speech or script gives
+      AI a tight specification to design against — the same way a voiceover or
+      piece-to-camera constrains AI-generated motion graphics. One-shotting the
+      whole process without that discipline produces generic, wordy slides and
+      plausible-sounding slop. Sumeet Gayathri Moghe urges us
+      to own the narrative, and let AI handle the visuals.
+more…]]></summary>
+        <author>
+            <name>Martin Fowler</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How To Raise ₹100 Crore Without a VC! | Ex-Wall Street Trader Reveals the Customer Funding Secret]]></title>
+        <id>https://www.youtube.com/watch?v=0hPSmYEwIRU</id>
+        <link href="https://www.youtube.com/watch?v=0hPSmYEwIRU"/>
+        <updated>2026-12-17T14:16:20.000Z</updated>
+        <author>
+            <name>Think School</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving]]></title>
         <id>https://news.ycombinator.com/item?id=50927980</id>
@@ -3857,23 +3883,6 @@ Points: 625
 # Comments: 473]]></summary>
         <author>
             <name>slashdev</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Nudeps: bundler-like imports, none of the baggage]]></title>
-        <id>https://lea.verou.me/blog/2026/nudeps/</id>
-        <link href="https://lea.verou.me/blog/2026/nudeps/"/>
-        <updated>2026-11-18T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[The goal is light-build, not no-build
-You npm install a package (e.g. vue), you write import { createApp } from "vue", and it works — as long as there is a bundler in between.
-Without one, the browser has no idea what "vue" is: it only understands URLs, and node_modules/ was never meant to be deployed.
-So even the simplest project ends up needing a bundler, only so it can use dependencies instead of reinventing the wheel.
-But bundlers add a significant tax. They process every single file, introduce several layers of abstraction between source and deployment, and these abstractions often leak:
-things that work fine in the browser can break in the build.
-Earlier this year, I published Web dependencies are broken: Can we fix them? that discusses this from a platform architecture perspective.
-…]]></summary>
-        <author>
-            <name>Lea Verou’s blog</name>
         </author>
     </entry>
     <entry>

@@ -2742,6 +2742,16 @@
       "siteUrl": "https://martinfowler.com/feed.atom",
       "articles": [
         {
+          "id": "https://martinfowler.com/articles/never-send-slides/owning-the-story.html",
+          "author": null,
+          "description": "AI can generate your slides and videos, but it does best after you've\n      nailed your narrative. Writing your narrative as a speech or script gives\n      AI a tight specification to design against — the same way a voiceover or\n      piece-to-camera constrains AI-generated motion graphics. One-shotting the\n      whole process without that discipline produces generic, wordy slides and\n      plausible-sounding slop. Sumeet Gayathri Moghe urges us\n      to own the narrative, and let AI handle the visuals.\nmore…",
+          "link": "https://martinfowler.com/articles/never-send-slides/owning-the-story.html",
+          "publishedOn": "2026-12-17T14:36:00.000Z",
+          "wordCount": 1879,
+          "title": "Owning the story and outsourcing visuals to AI",
+          "imageUrl": "https://martinfowler.com/articles/never-send-slides/index/card.png"
+        },
+        {
           "id": "https://martinfowler.com/fragments/2026-12-15.html",
           "author": null,
           "description": "Last week, we held another Thoughtworks Future of Software Development Retreat \nevent, this time in Rishikesh, India. I was particularly happy to attend an event like this in India, since I haven’t heard enough Indian perspectives on the rise of agentic engineering. India is a major center of enterprise software development, so their perspective is important. As usual, I could only attend a few of the open-space sessions, but here are some of my notes on what we discussed. The session was held under the Chatham House Rule, so I won’t attribute any comments (but if you want to be attributed, let me know).\n ❄                ❄\nWe talk about the power of agents, but what ROI have folks seen so far? There were several examples about gathering information from unstructured data - such as Bayer g…",
@@ -2831,6 +2841,16 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKZozRVHRYsYHGEyNKuhhdA",
       "siteUrl": "https://www.youtube.com/channel/UCKZozRVHRYsYHGEyNKuhhdA",
       "articles": [
+        {
+          "id": "https://www.youtube.com/watch?v=0hPSmYEwIRU",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=0hPSmYEwIRU",
+          "publishedOn": "2026-12-17T14:16:20.000Z",
+          "wordCount": null,
+          "title": "How To Raise ₹100 Crore Without a VC! | Ex-Wall Street Trader Reveals the Customer Funding Secret",
+          "imageUrl": null
+        },
         {
           "id": "https://www.youtube.com/watch?v=NNl2SzmeKpQ",
           "author": null,
@@ -3103,18 +3123,7 @@
       "title": "Lea Verou’s blog",
       "feedUrl": "https://lea.verou.me/feed.xml",
       "siteUrl": "https://lea.verou.me/feed.xml",
-      "articles": [
-        {
-          "id": "https://lea.verou.me/blog/2026/nudeps/",
-          "author": null,
-          "description": "The goal is light-build, not no-build\nYou npm install a package (e.g. vue), you write import { createApp } from \"vue\", and it works — as long as there is a bundler in between.\nWithout one, the browser has no idea what \"vue\" is: it only understands URLs, and node_modules/ was never meant to be deployed.\nSo even the simplest project ends up needing a bundler, only so it can use dependencies instead of reinventing the wheel.\nBut bundlers add a significant tax. They process every single file, introduce several layers of abstraction between source and deployment, and these abstractions often leak:\nthings that work fine in the browser can break in the build.\nEarlier this year, I published Web dependencies are broken: Can we fix them? that discusses this from a platform architecture perspective.\n…",
-          "link": "https://lea.verou.me/blog/2026/nudeps/",
-          "publishedOn": "2026-11-18T00:00:00.000Z",
-          "wordCount": 2151,
-          "title": "Nudeps: bundler-like imports, none of the baggage",
-          "imageUrl": "https://lea.verou.me/blog/2026/nudeps/images/image.png"
-        }
-      ]
+      "articles": []
     },
     {
       "title": "Ben Hoyt's technical writing",
