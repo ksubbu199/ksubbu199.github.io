@@ -2,10 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://ksubbu199.github.io/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-17T03:01:20.969Z</updated>
+    <updated>2026-12-17T10:47:22.097Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://ksubbu199.github.io/index.html"/>
     <link rel="self" href="https://ksubbu199.github.io/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving]]></title>
+        <id>https://news.ycombinator.com/item?id=50927980</id>
+        <link href="https://news.ycombinator.com/item?id=50927980"/>
+        <updated>2026-12-16T23:44:46.000Z</updated>
+        <summary type="html"><![CDATA[According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track every single person’s location, who they interacted with, and what apps they use, and keep it all for up to 6 months. No judicial authorization is required, and these obligations can be imposed in secret.
+This comes on the same day the government advises citizens to keep cash and supplies on hand in case AI-driven cyberattacks infiltrate and take out critical businesses and infrastructure. As a response, Canadian VPN provider Windscribe announced they are not complying and pulling out of Canada.
+The bill was opposed by all opposing parties in Canada’s legislature.
+https://ccla.org/take-action/civil-liberties-alerts/bill-c-2...
+https://windscribe.com/blog/windscribe-is-leaving-canada/
+Comments URL: https://news.ycombinator.com/item?id=50927980
+Points: 1632
+# Comments: 627]]></summary>
+        <author>
+            <name>slopinthebag</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[I don't want your goddamn Claude output]]></title>
         <id>https://news.ycombinator.com/item?id=50927814</id>
@@ -50,6 +67,45 @@ Points: 1767
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Internet Friends]]></title>
+        <id>https://news.ycombinator.com/item?id=50924121</id>
+        <link href="https://xkcd.com/3338/"/>
+        <updated>2026-12-16T18:53:47.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://xkcd.com/3338/
+Comments URL: https://news.ycombinator.com/item?id=50924121
+Points: 594
+# Comments: 126]]></summary>
+        <author>
+            <name>bergie</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI undermines decades of research on effective problem solving]]></title>
+        <id>https://news.ycombinator.com/item?id=50921804</id>
+        <link href="https://www.fast.ai/posts/2026-12-09-problem-finding/"/>
+        <updated>2026-12-16T16:23:17.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/
+Comments URL: https://news.ycombinator.com/item?id=50921804
+Points: 524
+# Comments: 216]]></summary>
+        <author>
+            <name>eigenBasis</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Allstate has been attacked almost continuously by AI tools]]></title>
+        <id>https://news.ycombinator.com/item?id=50921788</id>
+        <link href="https://www.allstate.com/serviceupdate"/>
+        <updated>2026-12-16T16:22:03.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://www.allstate.com/serviceupdate
+Comments URL: https://news.ycombinator.com/item?id=50921788
+Points: 504
+# Comments: 374]]></summary>
+        <author>
+            <name>deroe</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Gemini Titanium]]></title>
         <id>https://news.ycombinator.com/item?id=50921547</id>
         <link href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"/>
@@ -73,6 +129,19 @@ Points: 523
 # Comments: 210]]></summary>
         <author>
             <name>malshe</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Opensky – Open-source alternative to OpenAI Skydive]]></title>
+        <id>https://news.ycombinator.com/item?id=50920909</id>
+        <link href="https://github.com/saadkamal/opensky"/>
+        <updated>2026-12-16T15:19:06.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://github.com/saadkamal/opensky
+Comments URL: https://news.ycombinator.com/item?id=50920909
+Points: 525
+# Comments: 136]]></summary>
+        <author>
+            <name>alfanick</name>
         </author>
     </entry>
     <entry>
@@ -3805,84 +3874,6 @@ Earlier this year, I published Web dependencies are broken: Can we fix them? tha
 …]]></summary>
         <author>
             <name>Lea Verou’s blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Quad9's withdrawal from France: A canary in the coal mine]]></title>
-        <id>https://news.ycombinator.com/item?id=50538994</id>
-        <link href="https://blog.cloudflare.com/quad9-withdrawal-from-france/"/>
-        <updated>2026-11-17T22:13:34.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://blog.cloudflare.com/quad9-withdrawal-from-france/
-Comments URL: https://news.ycombinator.com/item?id=50538994
-Points: 836
-# Comments: 389]]></summary>
-        <author>
-            <name>subset</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Java4Shell: RCE in OpenJDK when processing Base64]]></title>
-        <id>https://news.ycombinator.com/item?id=50538240</id>
-        <link href="https://calif.io/java4shell/"/>
-        <updated>2026-11-17T21:11:28.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://calif.io/java4shell/
-Comments URL: https://news.ycombinator.com/item?id=50538240
-Points: 724
-# Comments: 193]]></summary>
-        <author>
-            <name>werrett</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Apple Services Down]]></title>
-        <id>https://news.ycombinator.com/item?id=50535238</id>
-        <link href="https://developer.apple.com/system-status/"/>
-        <updated>2026-11-17T17:47:14.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://developer.apple.com/system-status/
-Comments URL: https://news.ycombinator.com/item?id=50535238
-Points: 602
-# Comments: 323]]></summary>
-        <author>
-            <name>willy_k</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[GPT‑6.2 Astra and Sol]]></title>
-        <id>https://news.ycombinator.com/item?id=50535230</id>
-        <link href="https://openai.com/index/introducing-gpt-6-2-astra-sol/"/>
-        <updated>2026-11-17T17:46:43.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://openai.com/index/introducing-gpt-6-2-astra-sol/
-Comments URL: https://news.ycombinator.com/item?id=50535230
-Points: 1014
-# Comments: 628]]></summary>
-        <author>
-            <name>jasondavies</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Nvidia stopped disclosing Singapore sales as revenues hit $104B]]></title>
-        <id>https://news.ycombinator.com/item?id=50534631</id>
-        <link href="https://www.ft.com/content/dbde7a30-548c-4f9d-a4be-7898a0c24dcf"/>
-        <updated>2026-11-17T17:12:06.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://www.ft.com/content/dbde7a30-548c-4f9d-a4be-7898a0c24dcf
-Comments URL: https://news.ycombinator.com/item?id=50534631
-Points: 641
-# Comments: 286]]></summary>
-        <author>
-            <name>louiereederson</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Highly classified US national security communications network goes down]]></title>
-        <id>https://news.ycombinator.com/item?id=50532849</id>
-        <link href="https://www.cnn.com/2026/11/17/politics/highly-classified-national-security-communications-network-goes-down"/>
-        <updated>2026-11-17T15:38:28.000Z</updated>
-        <summary type="html"><![CDATA[https://www.reuters.com/technology/highly-classified-us-nati...
-Comments URL: https://news.ycombinator.com/item?id=50532849
-Points: 541
-# Comments: 620]]></summary>
-        <author>
-            <name>monkeydust</name>
         </author>
     </entry>
     <entry>
