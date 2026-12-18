@@ -6,6 +6,16 @@
       "siteUrl": "https://news.ycombinator.com/newest",
       "articles": [
         {
+          "id": "https://news.ycombinator.com/item?id=50947153",
+          "author": "so-cal-schemer",
+          "description": "Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments)\nComments URL: https://news.ycombinator.com/item?id=50947153\nPoints: 585\n# Comments: 214",
+          "link": "https://meet.hn/",
+          "publishedOn": "2026-12-18T04:55:30.000Z",
+          "wordCount": 340,
+          "title": "The Hacker News community in your city",
+          "imageUrl": "https://meet.hn/og-800-600.png"
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=50940325",
           "author": "terramex",
           "description": "Article URL: https://mistral.ai/news/mistral-5/\nComments URL: https://news.ycombinator.com/item?id=50940325\nPoints: 576\n# Comments: 186",
@@ -14,6 +24,16 @@
           "wordCount": 3102,
           "title": "Mistral 5 Nano and Flash",
           "imageUrl": "https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50939439",
+          "author": "mkmk",
+          "description": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak\nComments URL: https://news.ycombinator.com/item?id=50939439\nPoints: 519\n# Comments: 249",
+          "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+          "publishedOn": "2026-12-17T17:43:42.000Z",
+          "wordCount": 3124,
+          "title": "1Password autofill leaked name, email and partial card numbers",
+          "imageUrl": "https://cdn.prod.website-files.com/69ae0fbab3042e626006d4c5/6ac637c1d7ec90ffc148695f_Rocks%201.png"
         },
         {
           "id": "https://news.ycombinator.com/item?id=50938868",
@@ -84,6 +104,16 @@
           "wordCount": 2343,
           "title": "Unshredding the Epstein Files",
           "imageUrl": "https://thijs.net/_next/static/media/unshredding-card.b1c8d487.png"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50928360",
+          "author": "ihuman",
+          "description": "Article URL: https://www.seroundtable.com/google-search-login-30-results-42783.html\nComments URL: https://news.ycombinator.com/item?id=50928360\nPoints: 530\n# Comments: 298",
+          "link": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+          "publishedOn": "2026-12-17T00:17:40.000Z",
+          "wordCount": null,
+          "title": "Google Search now forcing login after 30 results",
+          "imageUrl": null
         },
         {
           "id": "https://news.ycombinator.com/item?id=50928210",
@@ -2674,26 +2704,6 @@
           "wordCount": 6624,
           "title": "How the European Commission rolled out Matrix to more than 40k staff",
           "imageUrl": "https://element.io/assets-32bb636196f91ed59d7a49190e26b42c/5ef25c0d30ee3108da4c25e9/6adb731e199252ab9c9e4dd5_matrix-conference-opengraph.jpg"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50554045",
-          "author": "ExMachina73",
-          "description": "Article URL: https://violetpixel.com/blog/2026-11-17-we-need-smart-people-who-give-a-shit/\nComments URL: https://news.ycombinator.com/item?id=50554045\nPoints: 724\n# Comments: 356",
-          "link": "https://violetpixel.com/blog/2026-11-17-we-need-smart-people-who-give-a-shit/",
-          "publishedOn": "2026-11-18T23:53:49.000Z",
-          "wordCount": 1327,
-          "title": "We need smart people who give a shit",
-          "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50552424",
-          "author": "yigitdemirag",
-          "description": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/\nComments URL: https://news.ycombinator.com/item?id=50552424\nPoints: 653\n# Comments: 563",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-          "publishedOn": "2026-11-18T21:34:07.000Z",
-          "wordCount": 5836,
-          "title": "Gemini 4 Neon",
-          "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-neon__blog-header__sm.width-1300.png"
         }
       ]
     },
@@ -3153,18 +3163,7 @@
       "title": "Lea Verou’s blog",
       "feedUrl": "https://lea.verou.me/feed.xml",
       "siteUrl": "https://lea.verou.me/feed.xml",
-      "articles": [
-        {
-          "id": "https://lea.verou.me/blog/2026/nudeps/",
-          "author": null,
-          "description": "The goal is light-build, not no-build\nYou npm install a package (e.g. vue), you write import { createApp } from \"vue\", and it works — as long as there is a bundler in between.\nWithout one, the browser has no idea what \"vue\" is: it only understands URLs, and node_modules/ was never meant to be deployed.\nSo even the simplest project ends up needing a bundler, only so it can use dependencies instead of reinventing the wheel.\nBut bundlers add a significant tax. They process every single file, introduce several layers of abstraction between source and deployment, and these abstractions often leak:\nthings that work fine in the browser can break in the build.\nEarlier this year, I published Web dependencies are broken: Can we fix them? that discusses this from a platform architecture perspective.\n…",
-          "link": "https://lea.verou.me/blog/2026/nudeps/",
-          "publishedOn": "2026-11-19T00:00:00.000Z",
-          "wordCount": 2168,
-          "title": "Nudeps: bundler-like imports, none of the baggage",
-          "imageUrl": "https://lea.verou.me/blog/2026/nudeps/images/image.png"
-        }
-      ]
+      "articles": []
     },
     {
       "title": "Ben Hoyt's technical writing",
