@@ -6,6 +6,36 @@
       "siteUrl": "https://news.ycombinator.com/newest",
       "articles": [
         {
+          "id": "https://news.ycombinator.com/item?id=50951237",
+          "author": "illo",
+          "description": "Article URL: https://murugappan.com/long-live-annas-archive/\nComments URL: https://news.ycombinator.com/item?id=50951237\nPoints: 954\n# Comments: 257",
+          "link": "https://murugappan.com/long-live-annas-archive/",
+          "publishedOn": "2026-12-18T13:33:32.000Z",
+          "wordCount": 2048,
+          "title": "Long Live Anna's Archive",
+          "imageUrl": "https://bear-images.sfo2.cdn.digitaloceanspaces.com/afewgoodpens/muru-headshot.webp"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50950460",
+          "author": "pengly",
+          "description": "Article URL: https://enshittification.peng.ly/\nComments URL: https://news.ycombinator.com/item?id=50950460\nPoints: 775\n# Comments: 445",
+          "link": "https://enshittification.peng.ly/",
+          "publishedOn": "2026-12-18T12:24:05.000Z",
+          "wordCount": 944,
+          "title": "Everything Is Shit Now",
+          "imageUrl": "https://enshittification.peng.ly/og/index.png"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50947421",
+          "author": "goodburb",
+          "description": "Article URL: https://github.com/jonathanmuller/NoModem\nComments URL: https://news.ycombinator.com/item?id=50947421\nPoints: 579\n# Comments: 156",
+          "link": "https://github.com/jonathanmuller/NoModem",
+          "publishedOn": "2026-12-18T05:40:48.000Z",
+          "wordCount": 7539,
+          "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+          "imageUrl": "https://opengraph.githubassets.com/beae0e716fe1e5e22f7c2c1d20bd7609514f71ddbb6fd190dd54d704b93e49a0/jonathanmuller/NoModem"
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=50947153",
           "author": "so-cal-schemer",
           "description": "Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments)\nComments URL: https://news.ycombinator.com/item?id=50947153\nPoints: 585\n# Comments: 214",
@@ -2891,6 +2921,16 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKZozRVHRYsYHGEyNKuhhdA",
       "siteUrl": "https://www.youtube.com/channel/UCKZozRVHRYsYHGEyNKuhhdA",
       "articles": [
+        {
+          "id": "https://www.youtube.com/watch?v=sRrRYdHVOlk",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=sRrRYdHVOlk",
+          "publishedOn": "2026-12-18T14:52:50.000Z",
+          "wordCount": null,
+          "title": "Modi’s Historic Gamble | Why the EU Trade Deal Could Be India's Biggest Win or Biggest Mistake",
+          "imageUrl": null
+        },
         {
           "id": "https://www.youtube.com/watch?v=0hPSmYEwIRU",
           "author": null,
