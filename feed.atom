@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://ksubbu199.github.io/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-18T01:13:57.208Z</updated>
+    <updated>2026-12-18T07:47:18.182Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://ksubbu199.github.io/index.html"/>
     <link rel="self" href="https://ksubbu199.github.io/feed.atom"/>
@@ -27,6 +27,19 @@ Points: 576
         <summary type="html"><![CDATA[Open models pose a threat to the business models of leading closed AI companies, which are now lobbying for tough regulation. An important first bill, TRACE, has been drafted in the US.]]></summary>
         <author>
             <name>Ivan Klaric</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Claude Conjectures]]></title>
+        <id>https://news.ycombinator.com/item?id=50938868</id>
+        <link href="https://www.anthropic.com/conjectures"/>
+        <updated>2026-12-17T17:05:34.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://www.anthropic.com/conjectures
+Comments URL: https://news.ycombinator.com/item?id=50938868
+Points: 565
+# Comments: 333]]></summary>
+        <author>
+            <name>acossta</name>
         </author>
     </entry>
     <entry>
@@ -118,6 +131,32 @@ Points: 653
 # Comments: 308]]></summary>
         <author>
             <name>busssard</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Reflections on xkcd's “Internet Friends”]]></title>
+        <id>https://news.ycombinator.com/item?id=50931374</id>
+        <link href="https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/"/>
+        <updated>2026-12-17T05:55:27.000Z</updated>
+        <summary type="html"><![CDATA[Related: Internet Friends - https://news.ycombinator.com/item?id=50924121
+Comments URL: https://news.ycombinator.com/item?id=50931374
+Points: 517
+# Comments: 352]]></summary>
+        <author>
+            <name>standingpad</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Unshredding the Epstein Files]]></title>
+        <id>https://news.ycombinator.com/item?id=50930817</id>
+        <link href="https://thijs.net/posts/epstein-files-unshredded"/>
+        <updated>2026-12-17T04:44:07.000Z</updated>
+        <summary type="html"><![CDATA[https://jmail.world/jshred
+Comments URL: https://news.ycombinator.com/item?id=50930817
+Points: 601
+# Comments: 226]]></summary>
+        <author>
+            <name>dvrp</name>
         </author>
     </entry>
     <entry>
@@ -3907,87 +3946,6 @@ Points: 653
 # Comments: 563]]></summary>
         <author>
             <name>yigitdemirag</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Seven new models at scalable price-performance]]></title>
-        <id>https://news.ycombinator.com/item?id=50548021</id>
-        <link href="https://microsoft.ai/news/microsoft-ignite-2026/"/>
-        <updated>2026-11-18T16:08:24.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://microsoft.ai/news/microsoft-ignite-2026/
-Comments URL: https://news.ycombinator.com/item?id=50548021
-Points: 584
-# Comments: 365]]></summary>
-        <author>
-            <name>gmays</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Inside Deutsche Bank]]></title>
-        <id>https://news.ycombinator.com/item?id=50547620</id>
-        <link href="https://www.inside-db.com/"/>
-        <updated>2026-11-18T15:38:33.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://www.inside-db.com/
-Comments URL: https://news.ycombinator.com/item?id=50547620
-Points: 501
-# Comments: 180]]></summary>
-        <author>
-            <name>gyre007</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Disturbing Fall of Cybertruck: Why Tesla KILLED its own $75 Billion Truck?]]></title>
-        <id>https://www.youtube.com/watch?v=UJwddV0BCt8</id>
-        <link href="https://www.youtube.com/watch?v=UJwddV0BCt8"/>
-        <updated>2026-11-18T15:27:03.000Z</updated>
-        <author>
-            <name>Think School</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Unauthenticated remote code execution in Nginx]]></title>
-        <id>https://news.ycombinator.com/item?id=50547374</id>
-        <link href="https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities"/>
-        <updated>2026-11-18T15:19:55.000Z</updated>
-        <summary type="html"><![CDATA[https://www.cve.org/CVERecord?id=CVE-2026-123633
-https://www.cve.org/CVERecord?id=CVE-2026-123007
-Comments URL: https://news.ycombinator.com/item?id=50547374
-Points: 1001
-# Comments: 462]]></summary>
-        <author>
-            <name>speedping</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Data Contracts]]></title>
-        <id>https://martinfowler.com/articles/data-contracts.html</id>
-        <link href="https://martinfowler.com/articles/data-contracts.html"/>
-        <updated>2026-11-18T14:02:00.000Z</updated>
-        <summary type="html"><![CDATA[Data contracts are a way to describe the contents and guarantees of
-     datasets. Simon Harrer and Arif Wider
-     describe in detail what they are and how to use them. They apply practices
-     from API design to data by treating them as data-providing services - such
-     as data products - whose interfaces we want to define as clearly as
-     possible. This approach significantly increases the robustness of
-     large-scale data landscapes, and gives both people and AI agents the
-     explicit, trustworthy metadata they need to work with data autonomously,
-     which is why more and more enterprises are adopting them.
-more…]]></summary>
-        <author>
-            <name>Martin Fowler</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[DNS resolvers are the wrong place to fight piracy]]></title>
-        <id>https://news.ycombinator.com/item?id=50545958</id>
-        <link href="https://techstackups.com/articles/quad9-leaves-france-dns-blocking/"/>
-        <updated>2026-11-18T13:18:02.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://techstackups.com/articles/quad9-leaves-france-dns-blocking/
-Comments URL: https://news.ycombinator.com/item?id=50545958
-Points: 551
-# Comments: 201]]></summary>
-        <author>
-            <name>ritzaco</name>
         </author>
     </entry>
     <entry>

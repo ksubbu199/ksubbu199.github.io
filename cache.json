@@ -16,6 +16,16 @@
           "imageUrl": "https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg"
         },
         {
+          "id": "https://news.ycombinator.com/item?id=50938868",
+          "author": "acossta",
+          "description": "Article URL: https://www.anthropic.com/conjectures\nComments URL: https://news.ycombinator.com/item?id=50938868\nPoints: 565\n# Comments: 333",
+          "link": "https://www.anthropic.com/conjectures",
+          "publishedOn": "2026-12-17T17:05:34.000Z",
+          "wordCount": 7909,
+          "title": "Claude Conjectures",
+          "imageUrl": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg"
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=50936753",
           "author": "wondersky",
           "description": "Article URL: https://opencode.ai/changelog/v2.6.0\nComments URL: https://news.ycombinator.com/item?id=50936753\nPoints: 710\n# Comments: 394",
@@ -54,6 +64,26 @@
           "wordCount": 17888,
           "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
           "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50931374",
+          "author": "standingpad",
+          "description": "Related: Internet Friends - https://news.ycombinator.com/item?id=50924121\nComments URL: https://news.ycombinator.com/item?id=50931374\nPoints: 517\n# Comments: 352",
+          "link": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+          "publishedOn": "2026-12-17T05:55:27.000Z",
+          "wordCount": 1203,
+          "title": "Reflections on xkcd's “Internet Friends”",
+          "imageUrl": "https://www.standingpad.org/static/1200x630.png"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50930817",
+          "author": "dvrp",
+          "description": "https://jmail.world/jshred\nComments URL: https://news.ycombinator.com/item?id=50930817\nPoints: 601\n# Comments: 226",
+          "link": "https://thijs.net/posts/epstein-files-unshredded",
+          "publishedOn": "2026-12-17T04:44:07.000Z",
+          "wordCount": 2343,
+          "title": "Unshredding the Epstein Files",
+          "imageUrl": "https://thijs.net/_next/static/media/unshredding-card.b1c8d487.png"
         },
         {
           "id": "https://news.ycombinator.com/item?id=50928210",
@@ -2664,46 +2694,6 @@
           "wordCount": 5836,
           "title": "Gemini 4 Neon",
           "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-neon__blog-header__sm.width-1300.png"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50548021",
-          "author": "gmays",
-          "description": "Article URL: https://microsoft.ai/news/microsoft-ignite-2026/\nComments URL: https://news.ycombinator.com/item?id=50548021\nPoints: 584\n# Comments: 365",
-          "link": "https://microsoft.ai/news/microsoft-ignite-2026/",
-          "publishedOn": "2026-11-18T16:08:24.000Z",
-          "wordCount": 2669,
-          "title": "Seven new models at scalable price-performance",
-          "imageUrl": "https://microsoft.ai/wp-content/uploads/2026/11/All-Up-Blog.jpg"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50547620",
-          "author": "gyre007",
-          "description": "Article URL: https://www.inside-db.com/\nComments URL: https://news.ycombinator.com/item?id=50547620\nPoints: 501\n# Comments: 180",
-          "link": "https://www.inside-db.com/",
-          "publishedOn": "2026-11-18T15:38:33.000Z",
-          "wordCount": 764,
-          "title": "Inside Deutsche Bank",
-          "imageUrl": "https://www.inside-db.com/content/images/size/w1200/2026/09/_DSF9639.jpg"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50547374",
-          "author": "speedping",
-          "description": "https://www.cve.org/CVERecord?id=CVE-2026-123633\nhttps://www.cve.org/CVERecord?id=CVE-2026-123007\nComments URL: https://news.ycombinator.com/item?id=50547374\nPoints: 1001\n# Comments: 462",
-          "link": "https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities",
-          "publishedOn": "2026-11-18T15:19:55.000Z",
-          "wordCount": 29507,
-          "title": "Unauthenticated remote code execution in Nginx",
-          "imageUrl": "https://www.datocms-assets.com/75231/1794936719-img_7875.png?fm=webp"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50545958",
-          "author": "ritzaco",
-          "description": "Article URL: https://techstackups.com/articles/quad9-leaves-france-dns-blocking/\nComments URL: https://news.ycombinator.com/item?id=50545958\nPoints: 551\n# Comments: 201",
-          "link": "https://techstackups.com/articles/quad9-leaves-france-dns-blocking/",
-          "publishedOn": "2026-11-18T13:18:02.000Z",
-          "wordCount": 3663,
-          "title": "DNS resolvers are the wrong place to fight piracy",
-          "imageUrl": "https://techstackups.com/img/articles/quad9-leaves-france/cover.jpg"
         }
       ]
     },
@@ -2830,16 +2820,6 @@
           "wordCount": 1646,
           "title": "Fragments: November 20",
           "imageUrl": "https://martinfowler.com/fragments/fragments-thumb.png"
-        },
-        {
-          "id": "https://martinfowler.com/articles/data-contracts.html",
-          "author": null,
-          "description": "Data contracts are a way to describe the contents and guarantees of\n     datasets. Simon Harrer and Arif Wider\n     describe in detail what they are and how to use them. They apply practices\n     from API design to data by treating them as data-providing services - such\n     as data products - whose interfaces we want to define as clearly as\n     possible. This approach significantly increases the robustness of\n     large-scale data landscapes, and gives both people and AI agents the\n     explicit, trustworthy metadata they need to work with data autonomously,\n     which is why more and more enterprises are adopting them.\nmore…",
-          "link": "https://martinfowler.com/articles/data-contracts.html",
-          "publishedOn": "2026-11-18T14:02:00.000Z",
-          "wordCount": 8293,
-          "title": "Data Contracts",
-          "imageUrl": "https://martinfowler.com/articles/data-contracts/social-card.png"
         }
       ]
     },
@@ -3159,16 +3139,6 @@
           "publishedOn": "2026-11-22T08:32:55.000Z",
           "wordCount": null,
           "title": "Dirty Business Behind GTA VI | How Rockstar turned crime, chaos and controversy into billions!",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=UJwddV0BCt8",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=UJwddV0BCt8",
-          "publishedOn": "2026-11-18T15:27:03.000Z",
-          "wordCount": null,
-          "title": "Disturbing Fall of Cybertruck: Why Tesla KILLED its own $75 Billion Truck?",
           "imageUrl": null
         }
       ]
