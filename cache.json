@@ -6,6 +6,36 @@
       "siteUrl": "https://news.ycombinator.com/newest",
       "articles": [
         {
+          "id": "https://news.ycombinator.com/item?id=50955002",
+          "author": "rendx",
+          "description": "Article URL: https://project-elyx.github.io/ATor/\nComments URL: https://news.ycombinator.com/item?id=50955002\nPoints: 769\n# Comments: 240",
+          "link": "https://project-elyx.github.io/ATor/",
+          "publishedOn": "2026-12-18T18:06:01.000Z",
+          "wordCount": 255,
+          "title": "Anna's Archive Torrent Swarm Triage",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50953587",
+          "author": "_hmj",
+          "description": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\nComments URL: https://news.ycombinator.com/item?id=50953587\nPoints: 553\n# Comments: 457",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "publishedOn": "2026-12-18T16:33:12.000Z",
+          "wordCount": 7289,
+          "title": "Gemini Helium",
+          "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50953345",
+          "author": "guybedo",
+          "description": "Article URL: https://github.com/anthropics/rattle\nComments URL: https://news.ycombinator.com/item?id=50953345\nPoints: 515\n# Comments: 335",
+          "link": "https://github.com/anthropics/rattle",
+          "publishedOn": "2026-12-18T16:15:01.000Z",
+          "wordCount": 4924,
+          "title": "Anthropic's Rattle Language",
+          "imageUrl": "https://opengraph.githubassets.com/d0b27e1556644b073fcbc6c0ba6c653a5b543c988cfea7551740bdbe2a8819c0/anthropics/rattle"
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=50951237",
           "author": "illo",
           "description": "Article URL: https://murugappan.com/long-live-annas-archive/\nComments URL: https://news.ycombinator.com/item?id=50951237\nPoints: 954\n# Comments: 257",
@@ -44,6 +74,16 @@
           "wordCount": 340,
           "title": "The Hacker News community in your city",
           "imageUrl": "https://meet.hn/og-800-600.png"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50942178",
+          "author": "toomuchtodo",
+          "description": "Article URL: https://blog.magnolia-ca.eu/hello/\nComments URL: https://news.ycombinator.com/item?id=50942178\nPoints: 525\n# Comments: 76",
+          "link": "https://blog.magnolia-ca.eu/hello/",
+          "publishedOn": "2026-12-17T20:30:57.000Z",
+          "wordCount": 1745,
+          "title": "Magnolia, a free post-quantum CA operated in Europe",
+          "imageUrl": "https://blog.magnolia-ca.eu/images/magnolia_hello.png"
         },
         {
           "id": "https://news.ycombinator.com/item?id=50940325",
@@ -2724,16 +2764,6 @@
           "wordCount": null,
           "title": "UK government forced to admit it issued Apple a secret encryption order",
           "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50558533",
-          "author": "liotier",
-          "description": "Article URL: https://element.io/blog/how-the-european-commission-rolled-out-matrix-to-more-than-40-000-staff/\nComments URL: https://news.ycombinator.com/item?id=50558533\nPoints: 639\n# Comments: 308",
-          "link": "https://element.io/blog/how-the-european-commission-rolled-out-matrix-to-more-than-40-000-staff/",
-          "publishedOn": "2026-11-19T10:58:29.000Z",
-          "wordCount": 6624,
-          "title": "How the European Commission rolled out Matrix to more than 40k staff",
-          "imageUrl": "https://element.io/assets-32bb636196f91ed59d7a49190e26b42c/5ef25c0d30ee3108da4c25e9/6adb731e199252ab9c9e4dd5_matrix-conference-opengraph.jpg"
         }
       ]
     },
