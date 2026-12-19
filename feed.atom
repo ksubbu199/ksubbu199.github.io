@@ -2,10 +2,30 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://ksubbu199.github.io/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-19T19:31:13.078Z</updated>
+    <updated>2026-12-19T22:47:45.172Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://ksubbu199.github.io/index.html"/>
     <link rel="self" href="https://ksubbu199.github.io/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code]]></title>
+        <id>https://news.ycombinator.com/item?id=50968353</id>
+        <link href="https://news.ycombinator.com/item?id=50968353"/>
+        <updated>2026-12-19T18:29:30.000Z</updated>
+        <summary type="html"><![CDATA[I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.
+I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well.
+The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and:
+> Details: [bio]
+There's no reason to flag the work from the biosafety perspective, of course. I'm simply analyzing steady-state data from healthy donors. I've also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool.
+What's surprising is that Fable 5.2 continues to work (for now).
+There's no moral of the story, I've got zero loyalty to any of the AI providers and know they can stop working at any time.
+tl;dr Opus 5.5 refuses to work on any of my "machine learning for biology" code.
+Comments URL: https://news.ycombinator.com/item?id=50968353
+Points: 841
+# Comments: 289]]></summary>
+        <author>
+            <name>f6v</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[MIT + NO CLAUDE License (MITNC-1.0)]]></title>
         <id>https://news.ycombinator.com/item?id=50966598</id>
@@ -4021,58 +4041,6 @@ Points: 509
 # Comments: 891]]></summary>
         <author>
             <name>cdrnsf</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Frostbite: A new CPU architecture discovered, designed and verified by AI]]></title>
-        <id>https://news.ycombinator.com/item?id=50572503</id>
-        <link href="https://architectlabs.com/blog/frostbite"/>
-        <updated>2026-11-20T10:01:41.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://architectlabs.com/blog/frostbite
-Comments URL: https://news.ycombinator.com/item?id=50572503
-Points: 578
-# Comments: 307]]></summary>
-        <author>
-            <name>shioyama</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[If you can't explain something in simple terms, you don't understand it (2017)]]></title>
-        <id>https://news.ycombinator.com/item?id=50572355</id>
-        <link href="https://kottke.org/17/06/if-you-cant-explain-something-in-simple-terms-you-dont-understand-it"/>
-        <updated>2026-11-20T09:43:19.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://kottke.org/17/06/if-you-cant-explain-something-in-simple-terms-you-dont-understand-it
-Comments URL: https://news.ycombinator.com/item?id=50572355
-Points: 575
-# Comments: 277]]></summary>
-        <author>
-            <name>sammatilda</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Restricting AI agents in mobile operating systems platforms from capturing data]]></title>
-        <id>https://news.ycombinator.com/item?id=50572348</id>
-        <link href="https://signal.org/blog/protecting-your-privacy/"/>
-        <updated>2026-11-20T09:42:16.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://signal.org/blog/protecting-your-privacy/
-Comments URL: https://news.ycombinator.com/item?id=50572348
-Points: 525
-# Comments: 310]]></summary>
-        <author>
-            <name>dotcoma</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Carnival Cruises emits ten times more sulphur oxide than all of Europe's cars (2019)]]></title>
-        <id>https://news.ycombinator.com/item?id=50572116</id>
-        <link href="https://ecohustler.com/article/one-corporation-to-pollute-them-all/"/>
-        <updated>2026-11-20T09:13:09.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://ecohustler.com/article/one-corporation-to-pollute-them-all/
-Comments URL: https://news.ycombinator.com/item?id=50572116
-Points: 510
-# Comments: 318]]></summary>
-        <author>
-            <name>sammatilda</name>
         </author>
     </entry>
     <entry>

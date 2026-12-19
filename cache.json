@@ -6,6 +6,16 @@
       "siteUrl": "https://news.ycombinator.com/newest",
       "articles": [
         {
+          "id": "https://news.ycombinator.com/item?id=50968353",
+          "author": "f6v",
+          "description": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.\nI've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well.\nThe quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and:\n> Details: [bio]\nThere's no reason to flag the work from the biosafety perspective, of course. I'm simply analyzing steady-state data from healthy donors. I've also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool.\nWhat's surprising is that Fable 5.2 continues to work (for now).\nThere's no moral of the story, I've got zero loyalty to any of the AI providers and know they can stop working at any time.\ntl;dr Opus 5.5 refuses to work on any of my \"machine learning for biology\" code.\nComments URL: https://news.ycombinator.com/item?id=50968353\nPoints: 841\n# Comments: 289",
+          "link": "https://news.ycombinator.com/item?id=50968353",
+          "publishedOn": "2026-12-19T18:29:30.000Z",
+          "wordCount": 18418,
+          "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+          "imageUrl": null
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=50966598",
           "author": "grej",
           "description": "Article URL: https://github.com/the-shop/mitnc\nComments URL: https://news.ycombinator.com/item?id=50966598\nPoints: 919\n# Comments: 268",
@@ -2764,46 +2774,6 @@
           "wordCount": 5067,
           "title": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day",
           "imageUrl": "https://i.guim.co.uk/img/media/578833ee207aab76c1b6a542f17226703dbd735b/686_0_5336_4269/master/5336.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a36857abb7bd0660d819105186f898a0"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50572503",
-          "author": "shioyama",
-          "description": "Article URL: https://architectlabs.com/blog/frostbite\nComments URL: https://news.ycombinator.com/item?id=50572503\nPoints: 578\n# Comments: 307",
-          "link": "https://architectlabs.com/blog/frostbite",
-          "publishedOn": "2026-11-20T10:01:41.000Z",
-          "wordCount": 8209,
-          "title": "Frostbite: A new CPU architecture discovered, designed and verified by AI",
-          "imageUrl": "https://main--gleeful-begonia-6bb5f3.netlify.app/_next/static/media/frostbite-cover.3n9ytugnquhlr.jpg"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50572355",
-          "author": "sammatilda",
-          "description": "Article URL: https://kottke.org/17/06/if-you-cant-explain-something-in-simple-terms-you-dont-understand-it\nComments URL: https://news.ycombinator.com/item?id=50572355\nPoints: 575\n# Comments: 277",
-          "link": "https://kottke.org/17/06/if-you-cant-explain-something-in-simple-terms-you-dont-understand-it",
-          "publishedOn": "2026-11-20T09:43:19.000Z",
-          "wordCount": 997,
-          "title": "If you can't explain something in simple terms, you don't understand it (2017)",
-          "imageUrl": "http://kottke.org/plus/misc/images/feynman-blackboard.jpg"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50572348",
-          "author": "dotcoma",
-          "description": "Article URL: https://signal.org/blog/protecting-your-privacy/\nComments URL: https://news.ycombinator.com/item?id=50572348\nPoints: 525\n# Comments: 310",
-          "link": "https://signal.org/blog/protecting-your-privacy/",
-          "publishedOn": "2026-11-20T09:42:16.000Z",
-          "wordCount": 1815,
-          "title": "Restricting AI agents in mobile operating systems platforms from capturing data",
-          "imageUrl": "https://signal.org/blog/images/protecting-your-privacy-opengraph.png"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50572116",
-          "author": "sammatilda",
-          "description": "Article URL: https://ecohustler.com/article/one-corporation-to-pollute-them-all/\nComments URL: https://news.ycombinator.com/item?id=50572116\nPoints: 510\n# Comments: 318",
-          "link": "https://ecohustler.com/article/one-corporation-to-pollute-them-all/",
-          "publishedOn": "2026-11-20T09:13:09.000Z",
-          "wordCount": 32672,
-          "title": "Carnival Cruises emits ten times more sulphur oxide than all of Europe's cars (2019)",
-          "imageUrl": "https://ecohustler.com/img/asset/bWFpbi9vbmUtY29ycG9yYXRpb24tdG8tcG9sbHV0ZS10aGVtLWFsbC5wbmc/one-corporation-to-pollute-them-all.png?p=og&s=6d596b09b5a7b3028cc8993239fa3d38"
         }
       ]
     },
