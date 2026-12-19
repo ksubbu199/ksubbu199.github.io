@@ -6,6 +6,26 @@
       "siteUrl": "https://news.ycombinator.com/newest",
       "articles": [
         {
+          "id": "https://news.ycombinator.com/item?id=50966598",
+          "author": "grej",
+          "description": "Article URL: https://github.com/the-shop/mitnc\nComments URL: https://news.ycombinator.com/item?id=50966598\nPoints: 919\n# Comments: 268",
+          "link": "https://github.com/the-shop/mitnc",
+          "publishedOn": "2026-12-19T16:14:51.000Z",
+          "wordCount": 2835,
+          "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+          "imageUrl": "https://opengraph.githubassets.com/8e31fdfe1d48e786dc057550df3d713cbdf06d8ad5b0b2d307556022714f2452/the-shop/mitnc"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50965083",
+          "author": "fauigerzigerk",
+          "description": "Article URL: https://twitter.com/mark_k/status/2134189805395120497\nComments URL: https://news.ycombinator.com/item?id=50965083\nPoints: 1186\n# Comments: 477",
+          "link": "https://twitter.com/mark_k/status/2134189805395120497",
+          "publishedOn": "2026-12-19T14:06:24.000Z",
+          "wordCount": 263,
+          "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "imageUrl": null
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=50962809",
           "author": "0-day",
           "description": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and refused to provide a secure KYC upload link. After I submitted the ID and bank card photos - matching the exact legal name of the Registered Name Holder (RNH) and domain administrator - Wix still refused to unlock the account or provide the Auth Code (EPP code).\nI filed an ICANN complaint, but responses arrive only once every two-three weeks and repeatedly request additional evidence that the Auth Code was requested from Wix.\n_Wix is now stating that because the transaction was refunded, the domain is no longer my property and belongs to Wix._\nHas anyone resolved a similar registrar lockout issue?\nComments URL: https://news.ycombinator.com/item?id=50962809\nPoints: 611\n# Comments: 180",
@@ -54,6 +74,16 @@
           "wordCount": 24550,
           "title": "Muse Glimmer 1.5",
           "imageUrl": "https://dev.meta.ai/social/og-build-with-muse.png"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50955223",
+          "author": "dp-hackernews",
+          "description": "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims\nComments URL: https://news.ycombinator.com/item?id=50955223\nPoints: 506\n# Comments: 95",
+          "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+          "publishedOn": "2026-12-18T18:20:59.000Z",
+          "wordCount": 3029,
+          "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+          "imageUrl": "https://cms.therecord.media/uploads/hm_treasury_uk_8ea4a50221.jpg"
         },
         {
           "id": "https://news.ycombinator.com/item?id=50955002",
@@ -2774,16 +2804,6 @@
           "wordCount": 32672,
           "title": "Carnival Cruises emits ten times more sulphur oxide than all of Europe's cars (2019)",
           "imageUrl": "https://ecohustler.com/img/asset/bWFpbi9vbmUtY29ycG9yYXRpb24tdG8tcG9sbHV0ZS10aGVtLWFsbC5wbmc/one-corporation-to-pollute-them-all.png?p=og&s=6d596b09b5a7b3028cc8993239fa3d38"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50570479",
-          "author": "mraniki",
-          "description": "Article URL: https://grapheneos.social/@GrapheneOS/117645038299496084\nComments URL: https://news.ycombinator.com/item?id=50570479\nPoints: 501\n# Comments: 204",
-          "link": "https://grapheneos.social/@GrapheneOS/117645038299496084",
-          "publishedOn": "2026-11-20T05:21:02.000Z",
-          "wordCount": 268,
-          "title": "Google is pushing OEMs against GrapheneOS and bootloader unlocking",
-          "imageUrl": null
         }
       ]
     },
