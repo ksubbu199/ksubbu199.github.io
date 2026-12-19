@@ -6,6 +6,26 @@
       "siteUrl": "https://news.ycombinator.com/newest",
       "articles": [
         {
+          "id": "https://news.ycombinator.com/item?id=50960304",
+          "author": "surprisetalk",
+          "description": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research\nComments URL: https://news.ycombinator.com/item?id=50960304\nPoints: 516\n# Comments: 536",
+          "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "publishedOn": "2026-12-19T01:45:19.000Z",
+          "wordCount": 4769,
+          "title": "Expanding our safeguards on AI research",
+          "imageUrl": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50957517",
+          "author": "giancarlostoro",
+          "description": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B\nComments URL: https://news.ycombinator.com/item?id=50957517\nPoints: 531\n# Comments: 167",
+          "link": "https://dev.meta.ai/models/muse-glimmer",
+          "publishedOn": "2026-12-18T21:24:54.000Z",
+          "wordCount": 24550,
+          "title": "Muse Glimmer 1.5",
+          "imageUrl": "https://dev.meta.ai/social/og-build-with-muse.png"
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=50955002",
           "author": "rendx",
           "description": "Article URL: https://project-elyx.github.io/ATor/\nComments URL: https://news.ycombinator.com/item?id=50955002\nPoints: 769\n# Comments: 240",
@@ -163,6 +183,16 @@
           "publishedOn": "2026-12-17T09:18:12.000Z",
           "wordCount": 17888,
           "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50931799",
+          "author": "nreece",
+          "description": "Article URL: https://support.google.com/mail/answer/17101213?hl=en\nComments URL: https://news.ycombinator.com/item?id=50931799\nPoints: 503\n# Comments: 199",
+          "link": "https://support.google.com/mail/answer/17101213?hl=en",
+          "publishedOn": "2026-12-17T06:42:36.000Z",
+          "wordCount": 54791,
+          "title": "Gmail \"Send as\" for third-party accounts is staying",
           "imageUrl": null
         },
         {
@@ -2724,56 +2754,6 @@
           "wordCount": 268,
           "title": "Google is pushing OEMs against GrapheneOS and bootloader unlocking",
           "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50563148",
-          "author": "cybermango",
-          "description": "Article URL: https://www.anthropic.com/research/claude-black-hole-physics\nComments URL: https://news.ycombinator.com/item?id=50563148\nPoints: 519\n# Comments: 247",
-          "link": "https://www.anthropic.com/research/claude-black-hole-physics",
-          "publishedOn": "2026-11-19T17:30:44.000Z",
-          "wordCount": 11244,
-          "title": "Claude solves two open problems in the physics of black holes",
-          "imageUrl": "https://assets.claude.com/57a443b51d13727573b7c1290130d09c5f434b2c.jpg"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50563066",
-          "author": "cybermango",
-          "description": "https://archive.ph/2Et0x\nhttps://clinicaltrials.gov/study/NCT06693986\nComments URL: https://news.ycombinator.com/item?id=50563066\nPoints: 701\n# Comments: 109",
-          "link": "https://www.newscientist.com/article/2528235-pancreatic-cancer-halted-by-virus-injection-in-three-patients/",
-          "publishedOn": "2026-11-19T17:25:33.000Z",
-          "wordCount": 4155,
-          "title": "Pancreatic cancer halted by virus injection in three patients",
-          "imageUrl": "https://www.newscientist.com/wp-content/uploads/2026/05/28111438/SEI_299218241.jpg"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50562754",
-          "author": "wslh",
-          "description": "Article URL: https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19/\nComments URL: https://news.ycombinator.com/item?id=50562754\nPoints: 791\n# Comments: 1490",
-          "link": "https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19/",
-          "publishedOn": "2026-11-19T17:02:40.000Z",
-          "wordCount": null,
-          "title": "Anthropic’s Nasdaq debut",
-          "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50562262",
-          "author": "speckx",
-          "description": "Article URL: https://ounapuu.ee/posts/2026/11/19/unsafeguards/\nComments URL: https://news.ycombinator.com/item?id=50562262\nPoints: 513\n# Comments: 206",
-          "link": "https://ounapuu.ee/posts/2026/11/19/unsafeguards/",
-          "publishedOn": "2026-11-19T16:30:18.000Z",
-          "wordCount": 739,
-          "title": "Fuck Your AI Safeguards",
-          "imageUrl": "https://ounapuu.ee/posts/2026/11/19/unsafeguards/media/cover_hu_5a6285e4518135fc.jpg"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50562113",
-          "author": "Terretta",
-          "description": "Article URL: https://macanorak.com/uk-government-forced-to-admit-it-issued-apple-a-secret-encryption-order/\nComments URL: https://news.ycombinator.com/item?id=50562113\nPoints: 586\n# Comments: 264",
-          "link": "https://macanorak.com/uk-government-forced-to-admit-it-issued-apple-a-secret-encryption-order/",
-          "publishedOn": "2026-11-19T16:21:03.000Z",
-          "wordCount": null,
-          "title": "UK government forced to admit it issued Apple a secret encryption order",
-          "imageUrl": null
         }
       ]
     },
@@ -2942,16 +2922,6 @@
           "publishedOn": "2026-12-03T17:49:30.000Z",
           "wordCount": 1859,
           "title": "The Pulse: Is Amazon’s writing culture collapsing because of AI?",
-          "imageUrl": null
-        },
-        {
-          "id": "6afeb55033a81c00019023ec",
-          "author": "Ivan Klaric",
-          "description": "Cloud platform Railway published a detailed postmortem about their recent hack in which the attacker likely used no-safeguards AI models. Railway hardened its systems as a result.",
-          "link": "https://blog.pragmaticengineer.com/the-pulse-what-can-we-learn-from-the-railway-hack/",
-          "publishedOn": "2026-11-19T18:53:58.000Z",
-          "wordCount": 2887,
-          "title": "The Pulse: What can we learn from the Railway hack?",
           "imageUrl": null
         }
       ]
