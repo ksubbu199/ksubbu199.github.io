@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://ksubbu199.github.io/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-19T09:57:24.609Z</updated>
+    <updated>2026-12-19T15:24:54.424Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://ksubbu199.github.io/index.html"/>
     <link rel="self" href="https://ksubbu199.github.io/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Wix refunded my com domain transfer, locked my account, and now claims ownership]]></title>
+        <id>https://news.ycombinator.com/item?id=50962809</id>
+        <link href="https://news.ycombinator.com/item?id=50962809"/>
+        <updated>2026-12-19T08:04:59.000Z</updated>
+        <summary type="html"><![CDATA[I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and refused to provide a secure KYC upload link. After I submitted the ID and bank card photos - matching the exact legal name of the Registered Name Holder (RNH) and domain administrator - Wix still refused to unlock the account or provide the Auth Code (EPP code).
+I filed an ICANN complaint, but responses arrive only once every two-three weeks and repeatedly request additional evidence that the Auth Code was requested from Wix.
+_Wix is now stating that because the transaction was refunded, the domain is no longer my property and belongs to Wix._
+Has anyone resolved a similar registrar lockout issue?
+Comments URL: https://news.ycombinator.com/item?id=50962809
+Points: 611
+# Comments: 180]]></summary>
+        <author>
+            <name>0-day</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Expanding our safeguards on AI research]]></title>
         <id>https://news.ycombinator.com/item?id=50960304</id>
@@ -17,6 +33,32 @@ Points: 516
 # Comments: 536]]></summary>
         <author>
             <name>surprisetalk</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Three bugs in Anthropic's verified Rattle parser]]></title>
+        <id>https://news.ycombinator.com/item?id=50958822</id>
+        <link href="https://modulovalue.com/blog/bugs-in-a-verified-parser/"/>
+        <updated>2026-12-18T23:17:24.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/
+Comments URL: https://news.ycombinator.com/item?id=50958822
+Points: 520
+# Comments: 136]]></summary>
+        <author>
+            <name>modulovalue</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GTA VI Now Playable at 30 FPS on Linux]]></title>
+        <id>https://news.ycombinator.com/item?id=50957790</id>
+        <link href="https://portwatch-vi.xyz/"/>
+        <updated>2026-12-18T21:47:17.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://portwatch-vi.xyz/
+Comments URL: https://news.ycombinator.com/item?id=50957790
+Points: 594
+# Comments: 509]]></summary>
+        <author>
+            <name>notfried</name>
         </author>
     </entry>
     <entry>
