@@ -2,10 +2,35 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://ksubbu199.github.io/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-20T01:41:31.889Z</updated>
+    <updated>2026-12-20T07:38:38.789Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://ksubbu199.github.io/index.html"/>
     <link rel="self" href="https://ksubbu199.github.io/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Don't pay Claude API rates]]></title>
+        <id>https://news.ycombinator.com/item?id=50971112</id>
+        <link href="https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"/>
+        <updated>2026-12-19T22:47:07.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html
+Comments URL: https://news.ycombinator.com/item?id=50971112
+Points: 684
+# Comments: 314]]></summary>
+        <author>
+            <name>lukasschwab</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Tell HN: LinkedIn is resorting to fraud to sell premium]]></title>
+        <id>https://news.ycombinator.com/item?id=50968901</id>
+        <link href="https://news.ycombinator.com/item?id=50968901"/>
+        <updated>2026-12-19T19:18:21.000Z</updated>
+        <summary type="html"><![CDATA[I offer "services" - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbitrary. You can have multiple service offerings. And for each of these, people can "request" services. This goes into a request queue that you can view.
+Previously, you could see who requested which service in this queue. Recently, LinkedIn made this list available for only premium users. However, you still get notifications with the name of the person and what service they requested from you. Once this person sends a request for a service, you no longer can contact them directly and need a premium subscription to do so. All this makes sense from their POV to prevent people from bypassing a premium subscription.
+Ho…]]></summary>
+        <author>
+            <name>neya</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code]]></title>
         <id>https://news.ycombinator.com/item?id=50968353</id>
@@ -3921,126 +3946,6 @@ Points: 766
 # Comments: 129]]></summary>
         <author>
             <name>jasondavies</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Fragments: November 20]]></title>
-        <id>https://martinfowler.com/fragments/2026-11-20.html</id>
-        <link href="https://martinfowler.com/fragments/2026-11-20.html"/>
-        <updated>2026-11-20T18:38:00.000Z</updated>
-        <summary type="html"><![CDATA[Marcus Borg recounts an experiment to investigate if healthy code was cheaper for agents to review.
-Between a typical unhealthy pull request (CodeHealth 2.8) and a typical healthy one (9.7), that adds up to 22 to 35%.
-The measures of health come from CodeScene. The experiment looked at three LLMs, 465 pull requests on 246 open source repositories. Each pull request was put through a review and fix pipeline involving five agents. They also looked at which code smells led to increased costs: they highlighted Complex Method and Complex Conditional from the smells identified by CodeScene.
-Another drop of evidence that good quality code matters in agentic engineering.
- ❄                ❄                ❄                ❄                ❄
-Gergely Orosz:
-One usage for AI: for these 100-page-long …]]></summary>
-        <author>
-            <name>Martin Fowler</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Hurried Announcement: Alessandro Masullo GRH]]></title>
-        <id>https://news.ycombinator.com/item?id=50579568</id>
-        <link href="https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/"/>
-        <updated>2026-11-20T18:33:14.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/
-Comments URL: https://news.ycombinator.com/item?id=50579568
-Points: 1087
-# Comments: 511]]></summary>
-        <author>
-            <name>jasondavies</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[We promoted developers into architects without informing them]]></title>
-        <id>https://news.ycombinator.com/item?id=50579331</id>
-        <link href="https://manidoraisamy.com/developer-to-architect.html"/>
-        <updated>2026-11-20T18:17:51.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://manidoraisamy.com/developer-to-architect.html
-Comments URL: https://news.ycombinator.com/item?id=50579331
-Points: 549
-# Comments: 299]]></summary>
-        <author>
-            <name>QueensGambit</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Unforced Navier-Stokes Singularity and the Generalized Riemann Hypothesis]]></title>
-        <id>https://news.ycombinator.com/item?id=50578358</id>
-        <link href="https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/"/>
-        <updated>2026-11-20T17:21:36.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/
-Comments URL: https://news.ycombinator.com/item?id=50578358
-Points: 518
-# Comments: 225]]></summary>
-        <author>
-            <name>archon1410</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I'll never buy Framework hardware again]]></title>
-        <id>https://news.ycombinator.com/item?id=50576855</id>
-        <link href="https://poolp.org/posts/2026-11-20/ill-never-buy-framework-hardware-again/"/>
-        <updated>2026-11-20T16:06:30.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://poolp.org/posts/2026-11-20/ill-never-buy-framework-hardware-again/
-Comments URL: https://news.ycombinator.com/item?id=50576855
-Points: 739
-# Comments: 512]]></summary>
-        <author>
-            <name>unchar1</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Slopstrap – Make your site look hastily vibecoded]]></title>
-        <id>https://news.ycombinator.com/item?id=50576012</id>
-        <link href="https://slopstrap.mikelacher.com/"/>
-        <updated>2026-11-20T15:24:11.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://slopstrap.mikelacher.com/
-Comments URL: https://news.ycombinator.com/item?id=50576012
-Points: 592
-# Comments: 114]]></summary>
-        <author>
-            <name>mlacher</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why there are still no non-WebKit browsers on iOS]]></title>
-        <id>https://news.ycombinator.com/item?id=50575644</id>
-        <link href="https://blog.mozilla.org/en/mozilla/internet-policy/apple-ios-browser-engine-rules/"/>
-        <updated>2026-11-20T15:03:31.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://blog.mozilla.org/en/mozilla/internet-policy/apple-ios-browser-engine-rules/
-Comments URL: https://news.ycombinator.com/item?id=50575644
-Points: 554
-# Comments: 291]]></summary>
-        <author>
-            <name>lapcat</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]]]></title>
-        <id>https://news.ycombinator.com/item?id=50574968</id>
-        <link href="https://alpo.ge/remark.pdf"/>
-        <updated>2026-11-20T14:16:21.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://alpo.ge/remark.pdf
-Comments URL: https://news.ycombinator.com/item?id=50574968
-Points: 2141
-# Comments: 1462]]></summary>
-        <author>
-            <name>iamronaldo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day]]></title>
-        <id>https://news.ycombinator.com/item?id=50574383</id>
-        <link href="https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off"/>
-        <updated>2026-11-20T13:29:59.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off
-Comments URL: https://news.ycombinator.com/item?id=50574383
-Points: 509
-# Comments: 891]]></summary>
-        <author>
-            <name>cdrnsf</name>
         </author>
     </entry>
     <entry>
