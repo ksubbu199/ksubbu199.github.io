@@ -6,6 +6,46 @@
       "siteUrl": "https://news.ycombinator.com/newest",
       "articles": [
         {
+          "id": "https://news.ycombinator.com/item?id=50978627",
+          "author": "aghuang",
+          "description": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html\nComments URL: https://news.ycombinator.com/item?id=50978627\nPoints: 652\n# Comments: 633",
+          "link": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+          "publishedOn": "2026-12-20T16:41:00.000Z",
+          "wordCount": 662,
+          "title": "It's already too late",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50976255",
+          "author": "ashbreaker",
+          "description": "Article URL: https://github.com/LEXUGE/robotic\nComments URL: https://news.ycombinator.com/item?id=50976255\nPoints: 1316\n# Comments: 565",
+          "link": "https://github.com/LEXUGE/robotic",
+          "publishedOn": "2026-12-20T12:37:23.000Z",
+          "wordCount": 324,
+          "title": "Block Anthropic traffic from your websites",
+          "imageUrl": "https://opengraph.githubassets.com/946f6098f050d07484331b7b95d1a9a0a949e41dd1c6698757f8a4a4af657204/LEXUGE/robotic"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50975635",
+          "author": "ferfumarma",
+          "description": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg\nComments URL: https://news.ycombinator.com/item?id=50975635\nPoints: 621\n# Comments: 316",
+          "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+          "publishedOn": "2026-12-20T11:13:15.000Z",
+          "wordCount": 2884,
+          "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50974454",
+          "author": "colinmcd",
+          "description": "Article URL: https://colinhacks.com/essays/typescript-content-mappers\nComments URL: https://news.ycombinator.com/item?id=50974454\nPoints: 520\n# Comments: 133",
+          "link": "https://colinhacks.com/essays/typescript-content-mappers",
+          "publishedOn": "2026-12-20T07:48:49.000Z",
+          "wordCount": 10382,
+          "title": "TypeScript's new Content Mapper API is a big deal",
+          "imageUrl": "https://colinhacks.com/content-mappers/prism.png"
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=50971112",
           "author": "lukasschwab",
           "description": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html\nComments URL: https://news.ycombinator.com/item?id=50971112\nPoints: 684\n# Comments: 314",
@@ -2674,16 +2714,6 @@
           "wordCount": null,
           "title": "Detonating a pile of lead azide",
           "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50587875",
-          "author": "soheilpro",
-          "description": "Article URL: https://blog.tymscar.com/posts/studiodisplayethernet/\nComments URL: https://news.ycombinator.com/item?id=50587875\nPoints: 558\n# Comments: 266",
-          "link": "https://blog.tymscar.com/posts/studiodisplayethernet/",
-          "publishedOn": "2026-11-21T10:36:32.000Z",
-          "wordCount": 1650,
-          "title": "My monitor was cutting my download speed by 75%",
-          "imageUrl": "https://blog.tymscar.com/studio-display-ethernet/og-card.png"
         }
       ]
     },
