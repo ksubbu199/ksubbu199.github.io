@@ -6,6 +6,26 @@
       "siteUrl": "https://news.ycombinator.com/newest",
       "articles": [
         {
+          "id": "https://news.ycombinator.com/item?id=50983207",
+          "author": "v_e_r_n_e",
+          "description": "Article URL: https://verne.sh/goodbye-anthropic/\nComments URL: https://news.ycombinator.com/item?id=50983207\nPoints: 507\n# Comments: 253",
+          "link": "https://verne.sh/goodbye-anthropic/",
+          "publishedOn": "2026-12-20T23:50:36.000Z",
+          "wordCount": 643,
+          "title": "Goodbye, Anthropic",
+          "imageUrl": "https://verne.sh/goodbye-anthropic/og.png"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50980867",
+          "author": "sdko",
+          "description": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles\nComments URL: https://news.ycombinator.com/item?id=50980867\nPoints: 557\n# Comments: 170",
+          "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+          "publishedOn": "2026-12-20T19:52:05.000Z",
+          "wordCount": 2511,
+          "title": "I got a live feed of everyone's Gemini chat titles",
+          "imageUrl": "https://paul.koeck.dev/og/gemini-chat-titles.png"
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=50978627",
           "author": "aghuang",
           "description": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html\nComments URL: https://news.ycombinator.com/item?id=50978627\nPoints: 652\n# Comments: 633",
@@ -84,6 +104,16 @@
           "wordCount": 2835,
           "title": "MIT + NO CLAUDE License (MITNC-1.0)",
           "imageUrl": "https://opengraph.githubassets.com/8e31fdfe1d48e786dc057550df3d713cbdf06d8ad5b0b2d307556022714f2452/the-shop/mitnc"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50965110",
+          "author": "mwcampbell",
+          "description": "Article URL: https://quin.fyi/posts/what-code-looks-like.html\nComments URL: https://news.ycombinator.com/item?id=50965110\nPoints: 503\n# Comments: 72",
+          "link": "https://quin.fyi/posts/what-code-looks-like.html",
+          "publishedOn": "2026-12-19T14:10:05.000Z",
+          "wordCount": 1578,
+          "title": "What code looks like when you're blind",
+          "imageUrl": null
         },
         {
           "id": "https://news.ycombinator.com/item?id=50965083",
@@ -2694,26 +2724,6 @@
           "wordCount": 9887,
           "title": "Inkling-2-Mini in 5.4 GB Memory",
           "imageUrl": "https://opengraph.githubassets.com/5e8acd7691fb495c2c0425969686d916c14706f71e5c265ee06e955dde0f9cc2/ShinMegamiBoson/lookatmyquant"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50589618",
-          "author": "g-b-r",
-          "description": "Article URL: https://leanprover-community.github.io/blog/posts/riemann-hypothesis/\nComments URL: https://news.ycombinator.com/item?id=50589618\nPoints: 552\n# Comments: 423",
-          "link": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
-          "publishedOn": "2026-11-21T14:36:45.000Z",
-          "wordCount": 435,
-          "title": "Lean verification of the Riemann Hypothesis",
-          "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50588982",
-          "author": "beginning_end",
-          "description": "Article URL: https://www.science.org/content/blog-post/detonating-huge-pile-lead-azide-really\nComments URL: https://news.ycombinator.com/item?id=50588982\nPoints: 597\n# Comments: 379",
-          "link": "https://www.science.org/content/blog-post/detonating-huge-pile-lead-azide-really",
-          "publishedOn": "2026-11-21T13:23:14.000Z",
-          "wordCount": null,
-          "title": "Detonating a pile of lead azide",
-          "imageUrl": null
         }
       ]
     },

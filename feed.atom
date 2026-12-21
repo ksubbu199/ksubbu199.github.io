@@ -2,10 +2,36 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://ksubbu199.github.io/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-20T23:05:21.314Z</updated>
+    <updated>2026-12-21T04:10:44.172Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://ksubbu199.github.io/index.html"/>
     <link rel="self" href="https://ksubbu199.github.io/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Goodbye, Anthropic]]></title>
+        <id>https://news.ycombinator.com/item?id=50983207</id>
+        <link href="https://verne.sh/goodbye-anthropic/"/>
+        <updated>2026-12-20T23:50:36.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://verne.sh/goodbye-anthropic/
+Comments URL: https://news.ycombinator.com/item?id=50983207
+Points: 507
+# Comments: 253]]></summary>
+        <author>
+            <name>v_e_r_n_e</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I got a live feed of everyone's Gemini chat titles]]></title>
+        <id>https://news.ycombinator.com/item?id=50980867</id>
+        <link href="https://paul.koeck.dev/writeups/gemini-chat-titles"/>
+        <updated>2026-12-20T19:52:05.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles
+Comments URL: https://news.ycombinator.com/item?id=50980867
+Points: 557
+# Comments: 170]]></summary>
+        <author>
+            <name>sdko</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[It's already too late]]></title>
         <id>https://news.ycombinator.com/item?id=50978627</id>
@@ -133,6 +159,19 @@ Points: 919
 # Comments: 268]]></summary>
         <author>
             <name>grej</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What code looks like when you're blind]]></title>
+        <id>https://news.ycombinator.com/item?id=50965110</id>
+        <link href="https://quin.fyi/posts/what-code-looks-like.html"/>
+        <updated>2026-12-19T14:10:05.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://quin.fyi/posts/what-code-looks-like.html
+Comments URL: https://news.ycombinator.com/item?id=50965110
+Points: 503
+# Comments: 72]]></summary>
+        <author>
+            <name>mwcampbell</name>
         </author>
     </entry>
     <entry>
@@ -3936,32 +3975,6 @@ Points: 517
 # Comments: 127]]></summary>
         <author>
             <name>k__</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Lean verification of the Riemann Hypothesis]]></title>
-        <id>https://news.ycombinator.com/item?id=50589618</id>
-        <link href="https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"/>
-        <updated>2026-11-21T14:36:45.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://leanprover-community.github.io/blog/posts/riemann-hypothesis/
-Comments URL: https://news.ycombinator.com/item?id=50589618
-Points: 552
-# Comments: 423]]></summary>
-        <author>
-            <name>g-b-r</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Detonating a pile of lead azide]]></title>
-        <id>https://news.ycombinator.com/item?id=50588982</id>
-        <link href="https://www.science.org/content/blog-post/detonating-huge-pile-lead-azide-really"/>
-        <updated>2026-11-21T13:23:14.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://www.science.org/content/blog-post/detonating-huge-pile-lead-azide-really
-Comments URL: https://news.ycombinator.com/item?id=50588982
-Points: 597
-# Comments: 379]]></summary>
-        <author>
-            <name>beginning_end</name>
         </author>
     </entry>
     <entry>
