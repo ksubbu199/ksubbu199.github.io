@@ -2,10 +2,87 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://ksubbu199.github.io/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-22T11:00:28.319Z</updated>
+    <updated>2026-12-22T18:48:18.986Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://ksubbu199.github.io/index.html"/>
     <link rel="self" href="https://ksubbu199.github.io/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Mistral Discovery: Frontier AI in the hands of scientists]]></title>
+        <id>https://news.ycombinator.com/item?id=51008586</id>
+        <link href="https://mistral.ai/news/mistral-discovery/"/>
+        <updated>2026-12-22T15:58:09.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://mistral.ai/news/mistral-discovery/
+Comments URL: https://news.ycombinator.com/item?id=51008586
+Points: 592
+# Comments: 118]]></summary>
+        <author>
+            <name>notfried</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Blinkit Can Make or Break You! | What Every D2C Founder Must Know About Quick Commerce]]></title>
+        <id>https://www.youtube.com/watch?v=WR9PUCWXT94</id>
+        <link href="https://www.youtube.com/watch?v=WR9PUCWXT94"/>
+        <updated>2026-12-22T14:25:00.000Z</updated>
+        <author>
+            <name>Think School</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Linux on Apple Silicon M1-M6]]></title>
+        <id>https://news.ycombinator.com/item?id=51006486</id>
+        <link href="https://aurorasilicon.org/"/>
+        <updated>2026-12-22T13:38:26.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://aurorasilicon.org/
+Comments URL: https://news.ycombinator.com/item?id=51006486
+Points: 517
+# Comments: 394]]></summary>
+        <author>
+            <name>jgoyvaerts</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ask HN: Any way we could have an additional, non-AI frontpage?]]></title>
+        <id>https://news.ycombinator.com/item?id=51004044</id>
+        <link href="https://news.ycombinator.com/item?id=51004044"/>
+        <updated>2026-12-22T09:36:14.000Z</updated>
+        <summary type="html"><![CDATA[Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site.
+Comments URL: https://news.ycombinator.com/item?id=51004044
+Points: 1133
+# Comments: 491]]></summary>
+        <author>
+            <name>pif</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I'm canceling my Anthropic Max subscription]]></title>
+        <id>https://news.ycombinator.com/item?id=51002983</id>
+        <link href="https://news.ycombinator.com/item?id=51002983"/>
+        <updated>2026-12-22T07:34:38.000Z</updated>
+        <summary type="html"><![CDATA[In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue.
+Comments URL: https://news.ycombinator.com/item?id=51002983
+Points: 1200
+# Comments: 334]]></summary>
+        <author>
+            <name>Can_K</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ask HN: Where did you move to from Claude Code]]></title>
+        <id>https://news.ycombinator.com/item?id=51002896</id>
+        <link href="https://news.ycombinator.com/item?id=51002896"/>
+        <updated>2026-12-22T07:21:28.000Z</updated>
+        <summary type="html"><![CDATA[For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results.
+With the recent guardrails changes, I no longer trust the model to write secure code.
+Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use?
+Thanks!
+Comments URL: https://news.ycombinator.com/item?id=51002896
+Points: 985
+# Comments: 432]]></summary>
+        <author>
+            <name>fnoef</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Claude won't finish an XSS audit on my own website without “Defense Access”]]></title>
         <id>https://news.ycombinator.com/item?id=51002442</id>
@@ -17,6 +94,20 @@ Points: 678
 # Comments: 175]]></summary>
         <author>
             <name>hoodied</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Anthropic and Opus 5.6 safeguards block researching your own family tree]]></title>
+        <id>https://news.ycombinator.com/item?id=51000903</id>
+        <link href="https://news.ycombinator.com/item?id=51000903"/>
+        <updated>2026-12-22T02:25:42.000Z</updated>
+        <summary type="html"><![CDATA[Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914
+"Opus 5.6's safeguards stopped the response above"
+Comments URL: https://news.ycombinator.com/item?id=51000903
+Points: 794
+# Comments: 123]]></summary>
+        <author>
+            <name>epsteingpt</name>
         </author>
     </entry>
     <entry>
@@ -43,6 +134,19 @@ Points: 636
 # Comments: 124]]></summary>
         <author>
             <name>tocariimaa</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you]]></title>
+        <id>https://news.ycombinator.com/item?id=50999634</id>
+        <link href="https://simonwillison.net/2026/Dec/21/claude-5-6/"/>
+        <updated>2026-12-22T00:09:39.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://simonwillison.net/2026/Dec/21/claude-5-6/
+Comments URL: https://news.ycombinator.com/item?id=50999634
+Points: 689
+# Comments: 105]]></summary>
+        <author>
+            <name>acossta</name>
         </author>
     </entry>
     <entry>
@@ -133,6 +237,19 @@ Points: 502
 # Comments: 271]]></summary>
         <author>
             <name>seizethecheese</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Google Antigravity on Android and iOS]]></title>
+        <id>https://news.ycombinator.com/item?id=50994007</id>
+        <link href="https://antigravity.google/blog/antigravity-mobile/"/>
+        <updated>2026-12-21T17:48:14.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://antigravity.google/blog/antigravity-mobile/
+Comments URL: https://news.ycombinator.com/item?id=50994007
+Points: 535
+# Comments: 174]]></summary>
+        <author>
+            <name>xnx</name>
         </author>
     </entry>
     <entry>
@@ -4107,32 +4224,6 @@ Points: 1013
 # Comments: 331]]></summary>
         <author>
             <name>foohis</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[XNU Linux: Full OS X GUI Userspace on Linux]]></title>
-        <id>https://news.ycombinator.com/item?id=50607261</id>
-        <link href="https://github.com/AFK-surf/xnulinux"/>
-        <updated>2026-11-23T03:49:24.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://github.com/AFK-surf/xnulinux
-Comments URL: https://news.ycombinator.com/item?id=50607261
-Points: 594
-# Comments: 243]]></summary>
-        <author>
-            <name>mmastrac</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Free alternative TV network built from the Internet Archive's forgotten videos]]></title>
-        <id>https://news.ycombinator.com/item?id=50606192</id>
-        <link href="https://spelunkr.tv/"/>
-        <updated>2026-11-23T01:13:51.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://spelunkr.tv
-Comments URL: https://news.ycombinator.com/item?id=50606192
-Points: 917
-# Comments: 159]]></summary>
-        <author>
-            <name>SockThief</name>
         </author>
     </entry>
     <entry>

@@ -6,6 +6,56 @@
       "siteUrl": "https://news.ycombinator.com/newest",
       "articles": [
         {
+          "id": "https://news.ycombinator.com/item?id=51008586",
+          "author": "notfried",
+          "description": "Article URL: https://mistral.ai/news/mistral-discovery/\nComments URL: https://news.ycombinator.com/item?id=51008586\nPoints: 592\n# Comments: 118",
+          "link": "https://mistral.ai/news/mistral-discovery/",
+          "publishedOn": "2026-12-22T15:58:09.000Z",
+          "wordCount": 2528,
+          "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+          "imageUrl": "https://mistral.ai/cms-media/api/media/file/Social%20post.png"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51006486",
+          "author": "jgoyvaerts",
+          "description": "Article URL: https://aurorasilicon.org/\nComments URL: https://news.ycombinator.com/item?id=51006486\nPoints: 517\n# Comments: 394",
+          "link": "https://aurorasilicon.org/",
+          "publishedOn": "2026-12-22T13:38:26.000Z",
+          "wordCount": 368,
+          "title": "Linux on Apple Silicon M1-M6",
+          "imageUrl": "https://aurorasilicon.org/og-image.png"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51004044",
+          "author": "pif",
+          "description": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site.\nComments URL: https://news.ycombinator.com/item?id=51004044\nPoints: 1133\n# Comments: 491",
+          "link": "https://news.ycombinator.com/item?id=51004044",
+          "publishedOn": "2026-12-22T09:36:14.000Z",
+          "wordCount": 26352,
+          "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51002983",
+          "author": "Can_K",
+          "description": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue.\nComments URL: https://news.ycombinator.com/item?id=51002983\nPoints: 1200\n# Comments: 334",
+          "link": "https://news.ycombinator.com/item?id=51002983",
+          "publishedOn": "2026-12-22T07:34:38.000Z",
+          "wordCount": 20865,
+          "title": "I'm canceling my Anthropic Max subscription",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51002896",
+          "author": "fnoef",
+          "description": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results.\nWith the recent guardrails changes, I no longer trust the model to write secure code.\nWhere did you move your agentic coding to? Do you pay subscription or per token? What harness do you use?\nThanks!\nComments URL: https://news.ycombinator.com/item?id=51002896\nPoints: 985\n# Comments: 432",
+          "link": "https://news.ycombinator.com/item?id=51002896",
+          "publishedOn": "2026-12-22T07:21:28.000Z",
+          "wordCount": 24910,
+          "title": "Ask HN: Where did you move to from Claude Code",
+          "imageUrl": null
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=51002442",
           "author": "hoodied",
           "description": "Article URL: https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27\nComments URL: https://news.ycombinator.com/item?id=51002442\nPoints: 678\n# Comments: 175",
@@ -14,6 +64,16 @@
           "wordCount": 585,
           "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
           "imageUrl": "https://cdn.comentr.com/0150CPNGZR000000000C0MENTR/media/content_image/v1/42b92f4df503695e83c2046ac09566a3631b23db4276c2da5c6fb2dbefc01442.0H5NSXXKV3874VHFJTTPR4B631/p1-s4012x736/w1080.webp"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51000903",
+          "author": "epsteingpt",
+          "description": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914\n\"Opus 5.6's safeguards stopped the response above\"\nComments URL: https://news.ycombinator.com/item?id=51000903\nPoints: 794\n# Comments: 123",
+          "link": "https://news.ycombinator.com/item?id=51000903",
+          "publishedOn": "2026-12-22T02:25:42.000Z",
+          "wordCount": 5591,
+          "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+          "imageUrl": null
         },
         {
           "id": "https://news.ycombinator.com/item?id=51000839",
@@ -34,6 +94,16 @@
           "wordCount": 4477,
           "title": "Kimi K3.2 Flash",
           "imageUrl": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/3ef3e780-1564-4652-bc42-698e775fc476.webp?x-tos-process=image%2Fresize%2Cm_fill%2Cw_1200%2Ch_630"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50999634",
+          "author": "acossta",
+          "description": "Article URL: https://simonwillison.net/2026/Dec/21/claude-5-6/\nComments URL: https://news.ycombinator.com/item?id=50999634\nPoints: 689\n# Comments: 105",
+          "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+          "publishedOn": "2026-12-22T00:09:39.000Z",
+          "wordCount": 1772,
+          "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+          "imageUrl": "https://static.simonwillison.net/static/2026/alex-pelican.jpeg"
         },
         {
           "id": "https://news.ycombinator.com/item?id=50999499",
@@ -94,6 +164,16 @@
           "wordCount": 263,
           "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
           "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=50994007",
+          "author": "xnx",
+          "description": "Article URL: https://antigravity.google/blog/antigravity-mobile/\nComments URL: https://news.ycombinator.com/item?id=50994007\nPoints: 535\n# Comments: 174",
+          "link": "https://antigravity.google/blog/antigravity-mobile/",
+          "publishedOn": "2026-12-21T17:48:14.000Z",
+          "wordCount": 4386,
+          "title": "Google Antigravity on Android and iOS",
+          "imageUrl": "https://antigravity.google/og/blog/antigravity-mobile.jpg?v=50ece920d7"
         },
         {
           "id": "https://news.ycombinator.com/item?id=50993391",
@@ -2794,26 +2874,6 @@
           "wordCount": 2,
           "title": "GLM-5.4: Toward generalized coding with our first loop transformer",
           "imageUrl": "https://z-ai-bj.oss-cn-beijing.aliyuncs.com/prompts-rich-media-resources/5.4-blog/20261123-173242.jpeg?w=1280&h=720&fit=fill"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50607261",
-          "author": "mmastrac",
-          "description": "Article URL: https://github.com/AFK-surf/xnulinux\nComments URL: https://news.ycombinator.com/item?id=50607261\nPoints: 594\n# Comments: 243",
-          "link": "https://github.com/AFK-surf/xnulinux",
-          "publishedOn": "2026-11-23T03:49:24.000Z",
-          "wordCount": 4048,
-          "title": "XNU Linux: Full OS X GUI Userspace on Linux",
-          "imageUrl": "https://opengraph.githubassets.com/1b24d2578927c5ca4e482268daa63d574389ae22c447e01b9a64eac245223e3f/AFK-surf/xnulinux"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50606192",
-          "author": "SockThief",
-          "description": "Article URL: https://spelunkr.tv\nComments URL: https://news.ycombinator.com/item?id=50606192\nPoints: 917\n# Comments: 159",
-          "link": "https://spelunkr.tv/",
-          "publishedOn": "2026-11-23T01:13:51.000Z",
-          "wordCount": 199,
-          "title": "Free alternative TV network built from the Internet Archive's forgotten videos",
-          "imageUrl": "https://spelunkr.tv/og-image.png"
         }
       ]
     },
@@ -2991,6 +3051,16 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKZozRVHRYsYHGEyNKuhhdA",
       "siteUrl": "https://www.youtube.com/channel/UCKZozRVHRYsYHGEyNKuhhdA",
       "articles": [
+        {
+          "id": "https://www.youtube.com/watch?v=WR9PUCWXT94",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=WR9PUCWXT94",
+          "publishedOn": "2026-12-22T14:25:00.000Z",
+          "wordCount": null,
+          "title": "Blinkit Can Make or Break You! | What Every D2C Founder Must Know About Quick Commerce",
+          "imageUrl": null
+        },
         {
           "id": "https://www.youtube.com/shorts/DscJoXeaNyg",
           "author": null,
