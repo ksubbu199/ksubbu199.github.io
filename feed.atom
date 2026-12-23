@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://ksubbu199.github.io/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-22T23:40:09.938Z</updated>
+    <updated>2026-12-23T04:56:03.198Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://ksubbu199.github.io/index.html"/>
     <link rel="self" href="https://ksubbu199.github.io/feed.atom"/>
@@ -35,6 +35,24 @@ Points: 608
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Tell HN: Upvote interesting stories on /newest]]></title>
+        <id>https://news.ycombinator.com/item?id=51008888</id>
+        <link href="https://news.ycombinator.com/item?id=51008888"/>
+        <updated>2026-12-22T16:16:01.000Z</updated>
+        <summary type="html"><![CDATA[Friendly reminder: You can influence what appears on the HN frontpage.
+Use the "upvote" triangle button next to any story to boost its points. The /newest page is the best place to catch stories early.
+[0] https://news.ycombinator.com/newest
+There are no "downvote" buttons on stories, but you can promote content that you personally prefer.
+If there are no interesting stories on /newest, consider sharing some on /submit.
+[1] https://news.ycombinator.com/submit
+Comments URL: https://news.ycombinator.com/item?id=51008888
+Points: 626
+# Comments: 73]]></summary>
+        <author>
+            <name>surprisetalk</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Mistral Discovery: Frontier AI in the hands of scientists]]></title>
         <id>https://news.ycombinator.com/item?id=51008586</id>
         <link href="https://mistral.ai/news/mistral-discovery/"/>
@@ -54,6 +72,19 @@ Points: 592
         <updated>2026-12-22T14:25:00.000Z</updated>
         <author>
             <name>Think School</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Endometriosis: A cancer-like phenomenon]]></title>
+        <id>https://news.ycombinator.com/item?id=51006911</id>
+        <link href="https://www.intechopen.com/chapters/1241764"/>
+        <updated>2026-12-22T14:08:25.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://www.intechopen.com/chapters/1241764
+Comments URL: https://news.ycombinator.com/item?id=51006911
+Points: 517
+# Comments: 169]]></summary>
+        <author>
+            <name>Topfi</name>
         </author>
     </entry>
     <entry>
@@ -4199,46 +4230,6 @@ Points: 931
 # Comments: 539]]></summary>
         <author>
             <name>MrBuddyCasino</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ladybird is now in alpha]]></title>
-        <id>https://news.ycombinator.com/item?id=50614249</id>
-        <link href="https://ladybird.org/posts/alpha/"/>
-        <updated>2026-11-23T16:13:12.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://ladybird.org/posts/alpha/
-Comments URL: https://news.ycombinator.com/item?id=50614249
-Points: 1249
-# Comments: 307]]></summary>
-        <author>
-            <name>janvdberg</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Jensen Huang Reinstated as Nvidia CEO]]></title>
-        <id>https://news.ycombinator.com/item?id=50611588</id>
-        <link href="https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"/>
-        <updated>2026-11-23T14:01:23.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director
-Comments URL: https://news.ycombinator.com/item?id=50611588
-Points: 1700
-# Comments: 4]]></summary>
-        <author>
-            <name>alanwong</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Nvidia Reinstates Jensen Huang as CEO]]></title>
-        <id>https://news.ycombinator.com/item?id=50611576</id>
-        <link href="https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html"/>
-        <updated>2026-11-23T14:00:18.000Z</updated>
-        <summary type="html"><![CDATA[https://nvidianews.nvidia.com/news/nvidia-board-reinstates-j...
-https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-congress...
-Comments URL: https://news.ycombinator.com/item?id=50611576
-Points: 1873
-# Comments: 2958]]></summary>
-        <author>
-            <name>jaz</name>
         </author>
     </entry>
     <entry>
