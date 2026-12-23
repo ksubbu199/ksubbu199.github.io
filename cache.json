@@ -6,6 +6,26 @@
       "siteUrl": "https://news.ycombinator.com/newest",
       "articles": [
         {
+          "id": "https://news.ycombinator.com/item?id=51022703",
+          "author": "cromka",
+          "description": "Article URL: https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html\nComments URL: https://news.ycombinator.com/item?id=51022703\nPoints: 551\n# Comments: 168",
+          "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+          "publishedOn": "2026-12-23T13:19:20.000Z",
+          "wordCount": 5427,
+          "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+          "imageUrl": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Claude-5.5-structured-output-guarantee-vs.-later-models-in-Anthropics-documentation.png"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51019938",
+          "author": "cik",
+          "description": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by the track. I'm annoyed enough to now explore open weight models, which I wasn't doing earlier.\nI have a protocol that I've developed. I have a board that I've developed. Claude will no longer allow me, as the developer of my protocol to fuzz my protocol, my board, across all models.\nThere's no reason that I should have to fight with tools to do basic things in nigh 2027. Share your frustrations, I need the cathartic release.\nComments URL: https://news.ycombinator.com/item?id=51019938\nPoints: 1530\n# Comments: 672",
+          "link": "https://news.ycombinator.com/item?id=51019938",
+          "publishedOn": "2026-12-23T08:07:08.000Z",
+          "wordCount": 40651,
+          "title": "Tell HN: Claude is stopping my everything",
+          "imageUrl": null
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=51017091",
           "author": "iamronaldo",
           "description": "Article URL: https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html\nComments URL: https://news.ycombinator.com/item?id=51017091\nPoints: 766\n# Comments: 165",
@@ -34,6 +54,16 @@
           "wordCount": 5159,
           "title": "The Blood programming language",
           "imageUrl": "https://opengraph.githubassets.com/0b906e31c5587183c6237f79451bfdd0057c490b3f86ecacf4571a813a470ca1/anomalyco/blood"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51012951",
+          "author": "Seattle3503",
+          "description": "Article URL: https://openrouter.ai/blog/announcements/verified-zdr/\nComments URL: https://news.ycombinator.com/item?id=51012951\nPoints: 518\n# Comments: 224",
+          "link": "https://openrouter.ai/blog/announcements/verified-zdr/",
+          "publishedOn": "2026-12-22T20:33:31.000Z",
+          "wordCount": 2718,
+          "title": "Verified ZDR",
+          "imageUrl": "https://openrouter.ai/blog/images/verified-zdr.png"
         },
         {
           "id": "https://news.ycombinator.com/item?id=51012156",
@@ -2854,26 +2884,6 @@
           "wordCount": 3885,
           "title": "LLM agents work for their parent companies, not for you",
           "imageUrl": "https://michaelharley.net/assets/images/open-graph-image.png"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50624497",
-          "author": "setheron",
-          "description": "Article URL: https://fzakaria.com/2026/11/23/2035-came-early\nComments URL: https://news.ycombinator.com/item?id=50624497\nPoints: 863\n# Comments: 322",
-          "link": "https://fzakaria.com/2026/11/23/2035-came-early",
-          "publishedOn": "2026-11-24T06:30:33.000Z",
-          "wordCount": 969,
-          "title": "2035 came early",
-          "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50622774",
-          "author": "DeepLogin",
-          "description": "Article URL: https://www.governor.ny.gov/news/money-your-pockets-governor-hochul-signs-bill-restricting-exploitative-vehicle-subscription\nComments URL: https://news.ycombinator.com/item?id=50622774\nPoints: 736\n# Comments: 381",
-          "link": "https://www.governor.ny.gov/news/money-your-pockets-governor-hochul-signs-bill-restricting-exploitative-vehicle-subscription",
-          "publishedOn": "2026-11-24T02:27:02.000Z",
-          "wordCount": 1006,
-          "title": "New York Bans Subscription and Post-Purchase Fees on Cars",
-          "imageUrl": "https://www.governor.ny.gov/sites/default/files/styles/cover_image_660x400_/public/thumbnails/image/cars.cr_.jpg?h=b5f6a62e&itok=FV7N-hBe"
         }
       ]
     },
