@@ -6,6 +6,16 @@
       "siteUrl": "https://news.ycombinator.com/newest",
       "articles": [
         {
+          "id": "https://news.ycombinator.com/item?id=51025885",
+          "author": "samwho",
+          "description": "Article URL: https://eieio.games/shellvetica/\nComments URL: https://news.ycombinator.com/item?id=51025885\nPoints: 876\n# Comments: 125",
+          "link": "https://eieio.games/shellvetica/",
+          "publishedOn": "2026-12-23T17:13:48.000Z",
+          "wordCount": 370,
+          "title": "Shellvetica",
+          "imageUrl": null
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=51022703",
           "author": "cromka",
           "description": "Article URL: https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html\nComments URL: https://news.ycombinator.com/item?id=51022703\nPoints: 551\n# Comments: 168",
@@ -14,6 +24,26 @@
           "wordCount": 5427,
           "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
           "imageUrl": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Claude-5.5-structured-output-guarantee-vs.-later-models-in-Anthropics-documentation.png"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51022690",
+          "author": "matheusmoreira",
+          "description": "Article URL: https://github.com/minimaxir/hacker-news-undocumented\nComments URL: https://news.ycombinator.com/item?id=51022690\nPoints: 529\n# Comments: 158",
+          "link": "https://github.com/minimaxir/hacker-news-undocumented",
+          "publishedOn": "2026-12-23T13:18:34.000Z",
+          "wordCount": 9345,
+          "title": "Undocumented Hacker News Features",
+          "imageUrl": "https://opengraph.githubassets.com/2f09fdba1e8dae0200902be3de0c4f324e65ab34c0bdf7a8aa49bfaf18793459/minimaxir/hacker-news-undocumented"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51020354",
+          "author": "fouc",
+          "description": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything.\nAI will become the OS, and the OS will become an AI model that speaks machine language on one side and human language on the other side.  It'll be more than just the everything app - there will no longer be any apps at all, let alone banking apps or chat apps. All your messages with your friends and family, and all your payments and banking, will be mediated through AI-as-the-interface.\nPretty exciting to think of most layers of abstraction in software melting away, replaced by a single intelligent software layer operating in pure machine language - just think of the pe…",
+          "link": "https://news.ycombinator.com/item?id=51020354",
+          "publishedOn": "2026-12-23T08:57:45.000Z",
+          "wordCount": 37229,
+          "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+          "imageUrl": null
         },
         {
           "id": "https://news.ycombinator.com/item?id=51019938",

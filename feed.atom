@@ -2,10 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://ksubbu199.github.io/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-23T19:27:38.125Z</updated>
+    <updated>2026-12-23T23:57:23.300Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://ksubbu199.github.io/index.html"/>
     <link rel="self" href="https://ksubbu199.github.io/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Shellvetica]]></title>
+        <id>https://news.ycombinator.com/item?id=51025885</id>
+        <link href="https://eieio.games/shellvetica/"/>
+        <updated>2026-12-23T17:13:48.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://eieio.games/shellvetica/
+Comments URL: https://news.ycombinator.com/item?id=51025885
+Points: 876
+# Comments: 125]]></summary>
+        <author>
+            <name>samwho</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Claude 5.6 kills guaranteed JSON outputs and bills you when it fails]]></title>
         <id>https://news.ycombinator.com/item?id=51022703</id>
@@ -17,6 +30,31 @@ Points: 551
 # Comments: 168]]></summary>
         <author>
             <name>cromka</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Undocumented Hacker News Features]]></title>
+        <id>https://news.ycombinator.com/item?id=51022690</id>
+        <link href="https://github.com/minimaxir/hacker-news-undocumented"/>
+        <updated>2026-12-23T13:18:34.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://github.com/minimaxir/hacker-news-undocumented
+Comments URL: https://news.ycombinator.com/item?id=51022690
+Points: 529
+# Comments: 158]]></summary>
+        <author>
+            <name>matheusmoreira</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?]]></title>
+        <id>https://news.ycombinator.com/item?id=51020354</id>
+        <link href="https://news.ycombinator.com/item?id=51020354"/>
+        <updated>2026-12-23T08:57:45.000Z</updated>
+        <summary type="html"><![CDATA[I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything.
+AI will become the OS, and the OS will become an AI model that speaks machine language on one side and human language on the other side.  It'll be more than just the everything app - there will no longer be any apps at all, let alone banking apps or chat apps. All your messages with your friends and family, and all your payments and banking, will be mediated through AI-as-the-interface.
+Pretty exciting to think of most layers of abstraction in software melting away, replaced by a single intelligent software layer operating in pure machine language - just think of the pe…]]></summary>
+        <author>
+            <name>fouc</name>
         </author>
     </entry>
     <entry>
