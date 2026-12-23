@@ -2,10 +2,54 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://ksubbu199.github.io/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-23T04:56:03.198Z</updated>
+    <updated>2026-12-23T12:00:31.504Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://ksubbu199.github.io/index.html"/>
     <link rel="self" href="https://ksubbu199.github.io/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Clint Eastwood has died]]></title>
+        <id>https://news.ycombinator.com/item?id=51017091</id>
+        <link href="https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"/>
+        <updated>2026-12-23T01:42:43.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html
+Comments URL: https://news.ycombinator.com/item?id=51017091
+Points: 766
+# Comments: 165]]></summary>
+        <author>
+            <name>iamronaldo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cloudflare's Responsible AI page stops saying they don't train LLMs on your data]]></title>
+        <id>https://news.ycombinator.com/item?id=51016411</id>
+        <link href="https://news.ycombinator.com/item?id=51016411"/>
+        <updated>2026-12-23T00:28:03.000Z</updated>
+        <summary type="html"><![CDATA[On December 8, the page said:
+> What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.
+https://web.archive.org/web/20261208220914/https://www.cloud...
+By December 15 (the next archive.org snapshot), that sentence had been removed.
+https://web.archive.org/web/20261215162727/https://www.cloud...
+Does anyone know what LLMs they're now training on customers' data?
+Comments URL: https://news.ycombinator.com/item?id=51016411
+Points: 579
+# Comments: 63]]></summary>
+        <author>
+            <name>brushfoot</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Blood programming language]]></title>
+        <id>https://news.ycombinator.com/item?id=51013015</id>
+        <link href="https://github.com/anomalyco/blood"/>
+        <updated>2026-12-22T20:37:35.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://github.com/anomalyco/blood
+Comments URL: https://news.ycombinator.com/item?id=51013015
+Points: 516
+# Comments: 260]]></summary>
+        <author>
+            <name>closetheloopdev</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Starship Caught]]></title>
         <id>https://news.ycombinator.com/item?id=51012156</id>
@@ -19,6 +63,21 @@ Points: 809
 # Comments: 459]]></summary>
         <author>
             <name>iamronaldo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ask HN: Are you going to stop using Claude at work?]]></title>
+        <id>https://news.ycombinator.com/item?id=51010756</id>
+        <link href="https://news.ycombinator.com/item?id=51010756"/>
+        <updated>2026-12-22T18:13:58.000Z</updated>
+        <summary type="html"><![CDATA[It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior.
+If more of Anthropic's revenue comes from Enterprise consumption by API, though, it seems like switching to use Neon or Astra at work could give nice leverage.
+If you've cancelled Claude for yourself, are you planning to try this out, too?
+Comments URL: https://news.ycombinator.com/item?id=51010756
+Points: 508
+# Comments: 515]]></summary>
+        <author>
+            <name>iamdamian</name>
         </author>
     </entry>
     <entry>
@@ -4178,58 +4237,6 @@ Points: 736
 # Comments: 381]]></summary>
         <author>
             <name>DeepLogin</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Stalwart is now a drop-in replacement for Microsoft Exchange]]></title>
-        <id>https://news.ycombinator.com/item?id=50620349</id>
-        <link href="https://stalw.art/blog/microsoft-exchange-replacement/"/>
-        <updated>2026-11-23T22:32:29.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://stalw.art/blog/microsoft-exchange-replacement/
-Comments URL: https://news.ycombinator.com/item?id=50620349
-Points: 673
-# Comments: 332]]></summary>
-        <author>
-            <name>shaunpud</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Per Arm's request, this site will be discontinued on 4 December 2026 :(]]></title>
-        <id>https://news.ycombinator.com/item?id=50617499</id>
-        <link href="https://arm.jonpalmisc.com/"/>
-        <updated>2026-11-23T19:17:55.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://arm.jonpalmisc.com/
-Comments URL: https://news.ycombinator.com/item?id=50617499
-Points: 740
-# Comments: 152]]></summary>
-        <author>
-            <name>tech234a</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Apple removed my open-source app from EU App Stores after 9 years]]></title>
-        <id>https://news.ycombinator.com/item?id=50616933</id>
-        <link href="https://github.com/glushchenko/fsnotes/discussions/2056"/>
-        <updated>2026-11-23T18:48:10.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://github.com/glushchenko/fsnotes/discussions/2056
-Comments URL: https://news.ycombinator.com/item?id=50616933
-Points: 567
-# Comments: 130]]></summary>
-        <author>
-            <name>fluder</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Dario is hyping the dangers so OSS models are illegal and he stays in control]]></title>
-        <id>https://news.ycombinator.com/item?id=50615308</id>
-        <link href="https://twitter.com/ylecun/status/2124550037912920090"/>
-        <updated>2026-11-23T17:07:26.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://twitter.com/ylecun/status/2124550037912920090
-Comments URL: https://news.ycombinator.com/item?id=50615308
-Points: 931
-# Comments: 539]]></summary>
-        <author>
-            <name>MrBuddyCasino</name>
         </author>
     </entry>
     <entry>
