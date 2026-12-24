@@ -2,10 +2,36 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://ksubbu199.github.io/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-24T19:46:59.270Z</updated>
+    <updated>2026-12-24T23:55:23.125Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://ksubbu199.github.io/index.html"/>
     <link rel="self" href="https://ksubbu199.github.io/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Tell HN: Merry Christmas]]></title>
+        <id>https://news.ycombinator.com/item?id=51039205</id>
+        <link href="https://news.ycombinator.com/item?id=51039205"/>
+        <updated>2026-12-24T15:58:26.000Z</updated>
+        <summary type="html"><![CDATA[Virtual UM66T -- melody ROM dump (reconstruction)
+  Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes'
+  Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half)
+
+  w00: 000100  START/loop code             
+  w01: 011100  E5  eighth                  Jingle Bells
+  w02: 011100  E5  eighth                  
+  w03: 011101  E5  quarter                 
+  w04: 011100  E5  eighth                  
+  w05: 011100  E5  eighth                  
+  w06: 011101  E5  quarter                 
+  w07: 011100  E5  eighth                  
+  w08: 100100  G5  eighth                  
+  w09: 010100  C5  eighth                  
+  w10: 011000  D5  eighth                  
+  w11: 011110  E5  half                    
+  w12: 100000  F5  eighth            …]]></summary>
+        <author>
+            <name>Bluestein</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[If You're in your 20's and Broke, WATCH THIS | 4 Founders on Making Your First ₹1 Crore!]]></title>
         <id>https://www.youtube.com/watch?v=LarhufNWGIc</id>
@@ -55,6 +81,19 @@ Points: 918
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Dutch court orders Meta to halt sales of smart glasses in the Netherlands]]></title>
+        <id>https://news.ycombinator.com/item?id=51036098</id>
+        <link href="https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"/>
+        <updated>2026-12-24T11:23:22.000Z</updated>
+        <summary type="html"><![CDATA[https://www.thefirewall.eu/en/articles/offlimits-en-the-fire...
+Comments URL: https://news.ycombinator.com/item?id=51036098
+Points: 621
+# Comments: 981]]></summary>
+        <author>
+            <name>jacquesm</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Neutrino-2: Frontier 26B Reasoning in 4.8 GB]]></title>
         <id>https://news.ycombinator.com/item?id=51033885</id>
         <link href="https://www.fermionresearch.com/research/neutrino-2/"/>
@@ -81,6 +120,19 @@ Points: 535
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Neon vs. Opus: we measured what benchmarks can't tell you]]></title>
+        <id>https://news.ycombinator.com/item?id=51030851</id>
+        <link href="https://devin.ai/blog/neon-vs-opus"/>
+        <updated>2026-12-23T23:51:07.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://devin.ai/blog/neon-vs-opus
+Comments URL: https://news.ycombinator.com/item?id=51030851
+Points: 527
+# Comments: 193]]></summary>
+        <author>
+            <name>gmays</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Tell HN: OpenAI is nerfing their models too, even with Daybreak]]></title>
         <id>https://news.ycombinator.com/item?id=51027707</id>
         <link href="https://news.ycombinator.com/item?id=51027707"/>
@@ -98,6 +150,19 @@ Points: 511
 # Comments: 201]]></summary>
         <author>
             <name>stackghost</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Open-source AI backers are organizing for a Washington fight]]></title>
+        <id>https://news.ycombinator.com/item?id=51027595</id>
+        <link href="https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"/>
+        <updated>2026-12-23T19:17:45.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight
+Comments URL: https://news.ycombinator.com/item?id=51027595
+Points: 837
+# Comments: 298]]></summary>
+        <author>
+            <name>jorispeeters</name>
         </author>
     </entry>
     <entry>

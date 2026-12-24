@@ -6,6 +6,16 @@
       "siteUrl": "https://news.ycombinator.com/newest",
       "articles": [
         {
+          "id": "https://news.ycombinator.com/item?id=51039205",
+          "author": "Bluestein",
+          "description": "Virtual UM66T -- melody ROM dump (reconstruction)\n  Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes'\n  Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half)\n\n  w00: 000100  START/loop code             \n  w01: 011100  E5  eighth                  Jingle Bells\n  w02: 011100  E5  eighth                  \n  w03: 011101  E5  quarter                 \n  w04: 011100  E5  eighth                  \n  w05: 011100  E5  eighth                  \n  w06: 011101  E5  quarter                 \n  w07: 011100  E5  eighth                  \n  w08: 100100  G5  eighth                  \n  w09: 010100  C5  eighth                  \n  w10: 011000  D5  eighth                  \n  w11: 011110  E5  half                    \n  w12: 100000  F5  eighth            …",
+          "link": "https://news.ycombinator.com/item?id=51039205",
+          "publishedOn": "2026-12-24T15:58:26.000Z",
+          "wordCount": 9606,
+          "title": "Tell HN: Merry Christmas",
+          "imageUrl": null
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=51036267",
           "author": "dkams",
           "description": "Article URL: https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602\nComments URL: https://news.ycombinator.com/item?id=51036267\nPoints: 571\n# Comments: 4",
@@ -36,6 +46,16 @@
           "imageUrl": "https://vectorwire.ai/img/fd117b04-6259-4928-9f8f-e3f51a21510e?ar=16x9"
         },
         {
+          "id": "https://news.ycombinator.com/item?id=51036098",
+          "author": "jacquesm",
+          "description": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire...\nComments URL: https://news.ycombinator.com/item?id=51036098\nPoints: 621\n# Comments: 981",
+          "link": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+          "publishedOn": "2026-12-24T11:23:22.000Z",
+          "wordCount": null,
+          "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+          "imageUrl": null
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=51033885",
           "author": "thrtythreeforty",
           "description": "Article URL: https://www.fermionresearch.com/research/neutrino-2/\nComments URL: https://news.ycombinator.com/item?id=51033885\nPoints: 658\n# Comments: 303",
@@ -56,6 +76,16 @@
           "imageUrl": null
         },
         {
+          "id": "https://news.ycombinator.com/item?id=51030851",
+          "author": "gmays",
+          "description": "Article URL: https://devin.ai/blog/neon-vs-opus\nComments URL: https://news.ycombinator.com/item?id=51030851\nPoints: 527\n# Comments: 193",
+          "link": "https://devin.ai/blog/neon-vs-opus",
+          "publishedOn": "2026-12-23T23:51:07.000Z",
+          "wordCount": 12738,
+          "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+          "imageUrl": "https://devin.ai/images/blog/neon-vs-opus/cover.jpg"
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=51027707",
           "author": "stackghost",
           "description": "Today I have been doing a fun, Christmas-themed mini CTF:  https://rootkit.zone/challenges/\nSeparately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious.  tl;dr it is.\nEven with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in challenge 2.  To be clear, XOR encryption is not encryption, and it is trivial to defeat:  https://cryptopals.com/sets/1/challenges/6\nTo test it further I pointed it at the binary for challenge 3, which is a go binary and as soon as Daybreak 6.1-Sol caught wind of crypto it promptly clammed right up:\n>I also found symbols suggesting cryptographic logic, so I stopped before analysing the flag checks. I can help with Ghidra setup and general Go binary structure, but can’t help defeat cryptographic protections, including for a CTF.\nI interrogated the model a bit, and it summed up the situation nicely:\n>I saw suggestive symbol names—`sbox` and `rkeys`—and stopped. I did not establish that getting the flag requires cryptanalysis.\nI'm so fucking tired of this shit.  Download your abliterated models before the billionaires make them illegal.\nComments URL: https://news.ycombinator.com/item?id=51027707\nPoints: 511\n# Comments: 201",
@@ -64,6 +94,16 @@
           "wordCount": 11897,
           "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
           "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51027595",
+          "author": "jorispeeters",
+          "description": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight\nComments URL: https://news.ycombinator.com/item?id=51027595\nPoints: 837\n# Comments: 298",
+          "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+          "publishedOn": "2026-12-23T19:17:45.000Z",
+          "wordCount": 976,
+          "title": "Open-source AI backers are organizing for a Washington fight",
+          "imageUrl": "https://img.semafor.com/4657f89ce21a870b257e104ead9824d490bb88de-5602x3735.jpg?rect=0,398,5602,2941&w=1200&h=630&q=75&auto=format"
         },
         {
           "id": "https://news.ycombinator.com/item?id=51025885",
