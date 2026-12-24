@@ -6,6 +6,46 @@
       "siteUrl": "https://news.ycombinator.com/newest",
       "articles": [
         {
+          "id": "https://news.ycombinator.com/item?id=51036267",
+          "author": "dkams",
+          "description": "Article URL: https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602\nComments URL: https://news.ycombinator.com/item?id=51036267\nPoints: 571\n# Comments: 4",
+          "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+          "publishedOn": "2026-12-24T11:45:46.000Z",
+          "wordCount": null,
+          "title": "Meta Glasses Banned in the Netherlands",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51036197",
+          "author": "Vinnl",
+          "description": "Article URL: https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct\nComments URL: https://news.ycombinator.com/item?id=51036197\nPoints: 1181\n# Comments: 5",
+          "link": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+          "publishedOn": "2026-12-24T11:35:41.000Z",
+          "wordCount": 1719,
+          "title": "Judge bans Meta glasses in the Netherlands",
+          "imageUrl": "https://www.thefirewall.eu/uploads/images/_social/GettyImages-2305355094.jpg"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51036170",
+          "author": "theanonymousone",
+          "description": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda\nComments URL: https://news.ycombinator.com/item?id=51036170\nPoints: 918\n# Comments: 558",
+          "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+          "publishedOn": "2026-12-24T11:33:09.000Z",
+          "wordCount": 4130,
+          "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+          "imageUrl": "https://vectorwire.ai/img/fd117b04-6259-4928-9f8f-e3f51a21510e?ar=16x9"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51033885",
+          "author": "thrtythreeforty",
+          "description": "Article URL: https://www.fermionresearch.com/research/neutrino-2/\nComments URL: https://news.ycombinator.com/item?id=51033885\nPoints: 658\n# Comments: 303",
+          "link": "https://www.fermionresearch.com/research/neutrino-2/",
+          "publishedOn": "2026-12-24T06:01:58.000Z",
+          "wordCount": 17483,
+          "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+          "imageUrl": "https://www.fermionresearch.com/images/og/neutrino-2-1200x630.jpg"
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=51030873",
           "author": "seizethecheese",
           "description": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/\nComments URL: https://news.ycombinator.com/item?id=51030873\nPoints: 535\n# Comments: 258",
@@ -2904,26 +2944,6 @@
           "wordCount": 1406,
           "title": "Google releases Cogentic papers on integer factorization, discrete logs and more",
           "imageUrl": "https://opengraph.githubassets.com/12902a98436da72cc14ca9ff0ae5704b12d1a1c8318692b41b66b3fb29acad62/google-research/google-research"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50638032",
-          "author": "gaurang_tandon",
-          "description": "Article URL: https://buttons.joshwcomeau.com/\nComments URL: https://news.ycombinator.com/item?id=50638032\nPoints: 537\n# Comments: 81",
-          "link": "https://buttons.joshwcomeau.com/",
-          "publishedOn": "2026-11-25T03:23:07.000Z",
-          "wordCount": 10,
-          "title": "Button Sounds – collection of professionally-recorded button clicks and presses",
-          "imageUrl": "/og-button-sounds.png"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50637220",
-          "author": "E-Reverance",
-          "description": "Article URL: https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf\nComments URL: https://news.ycombinator.com/item?id=50637220\nPoints: 769\n# Comments: 435",
-          "link": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
-          "publishedOn": "2026-11-25T01:19:26.000Z",
-          "wordCount": 281,
-          "title": "Matrix Multiplication is Θ(n^2.25) [pdf]",
-          "imageUrl": "https://opengraph.githubassets.com/4add685b91d46e97bfd4a7937006a605417594e6cd301dbf5cbdc3acb0114c6d/openai/math"
         }
       ]
     },
@@ -3101,6 +3121,16 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKZozRVHRYsYHGEyNKuhhdA",
       "siteUrl": "https://www.youtube.com/channel/UCKZozRVHRYsYHGEyNKuhhdA",
       "articles": [
+        {
+          "id": "https://www.youtube.com/watch?v=LarhufNWGIc",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=LarhufNWGIc",
+          "publishedOn": "2026-12-24T15:15:44.000Z",
+          "wordCount": null,
+          "title": "If You're in your 20's and Broke, WATCH THIS | 4 Founders on Making Your First ₹1 Crore!",
+          "imageUrl": null
+        },
         {
           "id": "https://www.youtube.com/watch?v=WR9PUCWXT94",
           "author": null,
