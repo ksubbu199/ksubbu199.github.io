@@ -2,10 +2,30 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://ksubbu199.github.io/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-23T23:57:23.300Z</updated>
+    <updated>2026-12-24T05:32:21.251Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://ksubbu199.github.io/index.html"/>
     <link rel="self" href="https://ksubbu199.github.io/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Tell HN: OpenAI is nerfing their models too, even with Daybreak]]></title>
+        <id>https://news.ycombinator.com/item?id=51027707</id>
+        <link href="https://news.ycombinator.com/item?id=51027707"/>
+        <updated>2026-12-23T19:26:21.000Z</updated>
+        <summary type="html"><![CDATA[Today I have been doing a fun, Christmas-themed mini CTF:  https://rootkit.zone/challenges/
+Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious.  tl;dr it is.
+Even with Daybreak enabled, 6.1-Sol refused to break the XOR "encryption" in challenge 2.  To be clear, XOR encryption is not encryption, and it is trivial to defeat:  https://cryptopals.com/sets/1/challenges/6
+To test it further I pointed it at the binary for challenge 3, which is a go binary and as soon as Daybreak 6.1-Sol caught wind of crypto it promptly clammed right up:
+>I also found symbols suggesting cryptographic logic, so I stopped before analysing the flag checks. I can help with Ghidra setup and general Go binary structure, but can’t help defeat cryptographic protections, including for a CTF.
+I interrogated the model a bit, and it summed up the situation nicely:
+>I saw suggestive symbol names—`sbox` and `rkeys`—and stopped. I did not establish that getting the flag requires cryptanalysis.
+I'm so fucking tired of this shit.  Download your abliterated models before the billionaires make them illegal.
+Comments URL: https://news.ycombinator.com/item?id=51027707
+Points: 511
+# Comments: 201]]></summary>
+        <author>
+            <name>stackghost</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Shellvetica]]></title>
         <id>https://news.ycombinator.com/item?id=51025885</id>
@@ -4264,32 +4284,6 @@ Points: 528
 # Comments: 176]]></summary>
         <author>
             <name>b0m</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[GTA 6 Running on Windows]]></title>
-        <id>https://news.ycombinator.com/item?id=50627783</id>
-        <link href="https://twitter.com/raul_bs3/status/2125213756238291075"/>
-        <updated>2026-11-24T13:19:31.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://twitter.com/raul_bs3/status/2125213756238291075
-Comments URL: https://news.ycombinator.com/item?id=50627783
-Points: 500
-# Comments: 587]]></summary>
-        <author>
-            <name>andrem</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[LLM agents work for their parent companies, not for you]]></title>
-        <id>https://news.ycombinator.com/item?id=50627340</id>
-        <link href="https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/"/>
-        <updated>2026-11-24T12:40:15.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/
-Comments URL: https://news.ycombinator.com/item?id=50627340
-Points: 757
-# Comments: 319]]></summary>
-        <author>
-            <name>surprisetalk</name>
         </author>
     </entry>
     <entry>

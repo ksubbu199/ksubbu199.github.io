@@ -6,6 +6,16 @@
       "siteUrl": "https://news.ycombinator.com/newest",
       "articles": [
         {
+          "id": "https://news.ycombinator.com/item?id=51027707",
+          "author": "stackghost",
+          "description": "Today I have been doing a fun, Christmas-themed mini CTF:  https://rootkit.zone/challenges/\nSeparately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious.  tl;dr it is.\nEven with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in challenge 2.  To be clear, XOR encryption is not encryption, and it is trivial to defeat:  https://cryptopals.com/sets/1/challenges/6\nTo test it further I pointed it at the binary for challenge 3, which is a go binary and as soon as Daybreak 6.1-Sol caught wind of crypto it promptly clammed right up:\n>I also found symbols suggesting cryptographic logic, so I stopped before analysing the flag checks. I can help with Ghidra setup and general Go binary structure, but can’t help defeat cryptographic protections, including for a CTF.\nI interrogated the model a bit, and it summed up the situation nicely:\n>I saw suggestive symbol names—`sbox` and `rkeys`—and stopped. I did not establish that getting the flag requires cryptanalysis.\nI'm so fucking tired of this shit.  Download your abliterated models before the billionaires make them illegal.\nComments URL: https://news.ycombinator.com/item?id=51027707\nPoints: 511\n# Comments: 201",
+          "link": "https://news.ycombinator.com/item?id=51027707",
+          "publishedOn": "2026-12-23T19:26:21.000Z",
+          "wordCount": 11897,
+          "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+          "imageUrl": null
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=51025885",
           "author": "samwho",
           "description": "Article URL: https://eieio.games/shellvetica/\nComments URL: https://news.ycombinator.com/item?id=51025885\nPoints: 876\n# Comments: 125",
@@ -2894,26 +2904,6 @@
           "wordCount": 2848,
           "title": "Ternary Bonsai 2.5 27B",
           "imageUrl": "https://cdn.prod.website-files.com/699604cc2b9dd89bdbda0608/6a6d0e0bc0d5f9a97a5164c0_69cc089669ab0df26e921aac_prism-og-img%2520(2).png"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50627783",
-          "author": "andrem",
-          "description": "Article URL: https://twitter.com/raul_bs3/status/2125213756238291075\nComments URL: https://news.ycombinator.com/item?id=50627783\nPoints: 500\n# Comments: 587",
-          "link": "https://twitter.com/raul_bs3/status/2125213756238291075",
-          "publishedOn": "2026-11-24T13:19:31.000Z",
-          "wordCount": 2138,
-          "title": "GTA 6 Running on Windows",
-          "imageUrl": "https://pbs.twimg.com/media/HX5GpSZXQAA12cb?format=webp&name=large"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50627340",
-          "author": "surprisetalk",
-          "description": "Article URL: https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/\nComments URL: https://news.ycombinator.com/item?id=50627340\nPoints: 757\n# Comments: 319",
-          "link": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
-          "publishedOn": "2026-11-24T12:40:15.000Z",
-          "wordCount": 3885,
-          "title": "LLM agents work for their parent companies, not for you",
-          "imageUrl": "https://michaelharley.net/assets/images/open-graph-image.png"
         }
       ]
     },
