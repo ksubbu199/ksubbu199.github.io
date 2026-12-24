@@ -6,6 +6,16 @@
       "siteUrl": "https://news.ycombinator.com/newest",
       "articles": [
         {
+          "id": "https://news.ycombinator.com/item?id=51030873",
+          "author": "seizethecheese",
+          "description": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/\nComments URL: https://news.ycombinator.com/item?id=51030873\nPoints: 535\n# Comments: 258",
+          "link": "https://micjm.com/blog/opus-5.6-most-condescending/",
+          "publishedOn": "2026-12-23T23:53:32.000Z",
+          "wordCount": 347,
+          "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+          "imageUrl": null
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=51027707",
           "author": "stackghost",
           "description": "Today I have been doing a fun, Christmas-themed mini CTF:  https://rootkit.zone/challenges/\nSeparately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious.  tl;dr it is.\nEven with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in challenge 2.  To be clear, XOR encryption is not encryption, and it is trivial to defeat:  https://cryptopals.com/sets/1/challenges/6\nTo test it further I pointed it at the binary for challenge 3, which is a go binary and as soon as Daybreak 6.1-Sol caught wind of crypto it promptly clammed right up:\n>I also found symbols suggesting cryptographic logic, so I stopped before analysing the flag checks. I can help with Ghidra setup and general Go binary structure, but can’t help defeat cryptographic protections, including for a CTF.\nI interrogated the model a bit, and it summed up the situation nicely:\n>I saw suggestive symbol names—`sbox` and `rkeys`—and stopped. I did not establish that getting the flag requires cryptanalysis.\nI'm so fucking tired of this shit.  Download your abliterated models before the billionaires make them illegal.\nComments URL: https://news.ycombinator.com/item?id=51027707\nPoints: 511\n# Comments: 201",
@@ -66,6 +76,16 @@
           "imageUrl": null
         },
         {
+          "id": "https://news.ycombinator.com/item?id=51019176",
+          "author": "ma2kx",
+          "description": "Article URL: https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart\nComments URL: https://news.ycombinator.com/item?id=51019176\nPoints: 522\n# Comments: 182",
+          "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+          "publishedOn": "2026-12-23T06:27:34.000Z",
+          "wordCount": 2364,
+          "title": "Moonshot Kimi 3.2 Flash",
+          "imageUrl": null
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=51017091",
           "author": "iamronaldo",
           "description": "Article URL: https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html\nComments URL: https://news.ycombinator.com/item?id=51017091\nPoints: 766\n# Comments: 165",
@@ -114,6 +134,16 @@
           "wordCount": 53377,
           "title": "Starship Caught",
           "imageUrl": "https://cdn.mos.cms.futurecdn.net/Jkcf4vREwVndatuiiyXndd-1920-80.png"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51011848",
+          "author": "colingauvin",
+          "description": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/\nComments URL: https://news.ycombinator.com/item?id=51011848\nPoints: 504\n# Comments: 260",
+          "link": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+          "publishedOn": "2026-12-22T19:28:08.000Z",
+          "wordCount": 2392,
+          "title": "I do not consent to be governed by AI corporations",
+          "imageUrl": "https://bearblog.dev/static/og-image.png"
         },
         {
           "id": "https://news.ycombinator.com/item?id=51010756",
@@ -2894,16 +2924,6 @@
           "wordCount": 281,
           "title": "Matrix Multiplication is Θ(n^2.25) [pdf]",
           "imageUrl": "https://opengraph.githubassets.com/4add685b91d46e97bfd4a7937006a605417594e6cd301dbf5cbdc3acb0114c6d/openai/math"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50633922",
-          "author": "b0m",
-          "description": "Article URL: https://prismml.com/news/bonsai-2-5-27b\nComments URL: https://news.ycombinator.com/item?id=50633922\nPoints: 528\n# Comments: 176",
-          "link": "https://prismml.com/news/bonsai-2-5-27b",
-          "publishedOn": "2026-11-24T20:08:03.000Z",
-          "wordCount": 2848,
-          "title": "Ternary Bonsai 2.5 27B",
-          "imageUrl": "https://cdn.prod.website-files.com/699604cc2b9dd89bdbda0608/6a6d0e0bc0d5f9a97a5164c0_69cc089669ab0df26e921aac_prism-og-img%2520(2).png"
         }
       ]
     },
