@@ -6,6 +6,26 @@
       "siteUrl": "https://news.ycombinator.com/newest",
       "articles": [
         {
+          "id": "https://news.ycombinator.com/item?id=51052051",
+          "author": "theanonymousone",
+          "description": "Article URL: https://freenet.org/about/news/freenet-1-0/\nComments URL: https://news.ycombinator.com/item?id=51052051\nPoints: 554\n# Comments: 175",
+          "link": "https://freenet.org/about/news/freenet-1-0/",
+          "publishedOn": "2026-12-25T18:01:56.000Z",
+          "wordCount": 534,
+          "title": "Freenet 1.0",
+          "imageUrl": "https://freenet.org/images/og-card.png"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51049398",
+          "author": "tosh",
+          "description": "Article URL: https://grugbrain.dev/\nComments URL: https://news.ycombinator.com/item?id=51049398\nPoints: 546\n# Comments: 180",
+          "link": "https://grugbrain.dev/",
+          "publishedOn": "2026-12-25T13:35:44.000Z",
+          "wordCount": 4768,
+          "title": "The Grug Brained Developer (2022)",
+          "imageUrl": null
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=51048937",
           "author": "kyzo",
           "description": "Article URL: https://twitter.com/ky__zo/status/2136193907243286847\nComments URL: https://news.ycombinator.com/item?id=51048937\nPoints: 649\n# Comments: 267",
@@ -2954,16 +2974,6 @@
           "wordCount": 5548,
           "title": "Tell HN: Happy Thanksgiving",
           "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50653667",
-          "author": "saikatsg",
-          "description": "Article URL: https://github.com/intel/intel-one-mono\nComments URL: https://news.ycombinator.com/item?id=50653667\nPoints: 501\n# Comments: 248",
-          "link": "https://github.com/intel/intel-one-mono",
-          "publishedOn": "2026-11-26T10:11:01.000Z",
-          "wordCount": 4411,
-          "title": "Intel One Mono font (2023)",
-          "imageUrl": "https://opengraph.githubassets.com/00f6b18d510fc024a47d7f367d990d4c893be293377a640745fb959bb2b62d66/intel/intel-one-mono"
         }
       ]
     },

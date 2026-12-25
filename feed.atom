@@ -2,10 +2,36 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://ksubbu199.github.io/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-25T18:32:09.427Z</updated>
+    <updated>2026-12-25T23:18:47.108Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://ksubbu199.github.io/index.html"/>
     <link rel="self" href="https://ksubbu199.github.io/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Freenet 1.0]]></title>
+        <id>https://news.ycombinator.com/item?id=51052051</id>
+        <link href="https://freenet.org/about/news/freenet-1-0/"/>
+        <updated>2026-12-25T18:01:56.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://freenet.org/about/news/freenet-1-0/
+Comments URL: https://news.ycombinator.com/item?id=51052051
+Points: 554
+# Comments: 175]]></summary>
+        <author>
+            <name>theanonymousone</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Grug Brained Developer (2022)]]></title>
+        <id>https://news.ycombinator.com/item?id=51049398</id>
+        <link href="https://grugbrain.dev/"/>
+        <updated>2026-12-25T13:35:44.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://grugbrain.dev/
+Comments URL: https://news.ycombinator.com/item?id=51049398
+Points: 546
+# Comments: 180]]></summary>
+        <author>
+            <name>tosh</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Opus disagreed with my decisions changed my project and lied about it]]></title>
         <id>https://news.ycombinator.com/item?id=51048937</id>
@@ -4371,19 +4397,6 @@ Points: 671
         <updated>2026-11-26T14:08:41.000Z</updated>
         <author>
             <name>Think School</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Intel One Mono font (2023)]]></title>
-        <id>https://news.ycombinator.com/item?id=50653667</id>
-        <link href="https://github.com/intel/intel-one-mono"/>
-        <updated>2026-11-26T10:11:01.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://github.com/intel/intel-one-mono
-Comments URL: https://news.ycombinator.com/item?id=50653667
-Points: 501
-# Comments: 248]]></summary>
-        <author>
-            <name>saikatsg</name>
         </author>
     </entry>
     <entry>
