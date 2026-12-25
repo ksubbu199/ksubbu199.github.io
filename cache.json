@@ -6,6 +6,16 @@
       "siteUrl": "https://news.ycombinator.com/newest",
       "articles": [
         {
+          "id": "https://news.ycombinator.com/item?id=51048937",
+          "author": "kyzo",
+          "description": "Article URL: https://twitter.com/ky__zo/status/2136193907243286847\nComments URL: https://news.ycombinator.com/item?id=51048937\nPoints: 649\n# Comments: 267",
+          "link": "https://twitter.com/ky__zo/status/2136193907243286847",
+          "publishedOn": "2026-12-25T12:45:18.000Z",
+          "wordCount": 342,
+          "title": "Opus disagreed with my decisions changed my project and lied about it",
+          "imageUrl": null
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=51046440",
           "author": "pr337h4m",
           "description": "Article URL: https://twitter.com/wufang40615703/status/2136311263143874671\nComments URL: https://news.ycombinator.com/item?id=51046440\nPoints: 787\n# Comments: 263",
@@ -14,6 +24,16 @@
           "wordCount": 342,
           "title": "Opus had silently removed full protein sequences from our mutation SFT data",
           "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51042083",
+          "author": "zacalot",
+          "description": "Article URL: https://github.com/openai/codex/issues/70477\nComments URL: https://news.ycombinator.com/item?id=51042083\nPoints: 508\n# Comments: 228",
+          "link": "https://github.com/openai/codex/issues/70477",
+          "publishedOn": "2026-12-24T20:02:13.000Z",
+          "wordCount": 9689,
+          "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+          "imageUrl": "https://opengraph.githubassets.com/9722d2a69587ebde3906e52958ccd1af084d6913986d8859664f393484a37ebe/openai/codex/issues/70477"
         },
         {
           "id": "https://news.ycombinator.com/item?id=51041924",
@@ -2944,16 +2964,6 @@
           "wordCount": 4411,
           "title": "Intel One Mono font (2023)",
           "imageUrl": "https://opengraph.githubassets.com/00f6b18d510fc024a47d7f367d990d4c893be293377a640745fb959bb2b62d66/intel/intel-one-mono"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50651117",
-          "author": "Herrera",
-          "description": "Article URL: https://twitter.com/thsottiaux/status/2125784147889393806\nComments URL: https://news.ycombinator.com/item?id=50651117\nPoints: 502\n# Comments: 272",
-          "link": "https://twitter.com/thsottiaux/status/2125784147889393806",
-          "publishedOn": "2026-11-26T03:36:58.000Z",
-          "wordCount": 2729,
-          "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
-          "imageUrl": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_400x400.jpg"
         }
       ]
     },

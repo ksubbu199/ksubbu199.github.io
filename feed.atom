@@ -2,10 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://ksubbu199.github.io/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-25T11:57:18.709Z</updated>
+    <updated>2026-12-25T18:32:09.427Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://ksubbu199.github.io/index.html"/>
     <link rel="self" href="https://ksubbu199.github.io/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Opus disagreed with my decisions changed my project and lied about it]]></title>
+        <id>https://news.ycombinator.com/item?id=51048937</id>
+        <link href="https://twitter.com/ky__zo/status/2136193907243286847"/>
+        <updated>2026-12-25T12:45:18.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://twitter.com/ky__zo/status/2136193907243286847
+Comments URL: https://news.ycombinator.com/item?id=51048937
+Points: 649
+# Comments: 267]]></summary>
+        <author>
+            <name>kyzo</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Opus had silently removed full protein sequences from our mutation SFT data]]></title>
         <id>https://news.ycombinator.com/item?id=51046440</id>
@@ -17,6 +30,19 @@ Points: 787
 # Comments: 263]]></summary>
         <author>
             <name>pr337h4m</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OpenAI Codex now refuses to compose original music via MIDI, notation, and code]]></title>
+        <id>https://news.ycombinator.com/item?id=51042083</id>
+        <link href="https://github.com/openai/codex/issues/70477"/>
+        <updated>2026-12-24T20:02:13.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://github.com/openai/codex/issues/70477
+Comments URL: https://news.ycombinator.com/item?id=51042083
+Points: 508
+# Comments: 228]]></summary>
+        <author>
+            <name>zacalot</name>
         </author>
     </entry>
     <entry>
@@ -4358,19 +4384,6 @@ Points: 501
 # Comments: 248]]></summary>
         <author>
             <name>saikatsg</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster]]></title>
-        <id>https://news.ycombinator.com/item?id=50651117</id>
-        <link href="https://twitter.com/thsottiaux/status/2125784147889393806"/>
-        <updated>2026-11-26T03:36:58.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://twitter.com/thsottiaux/status/2125784147889393806
-Comments URL: https://news.ycombinator.com/item?id=50651117
-Points: 502
-# Comments: 272]]></summary>
-        <author>
-            <name>Herrera</name>
         </author>
     </entry>
     <entry>
