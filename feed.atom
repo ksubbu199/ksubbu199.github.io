@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://ksubbu199.github.io/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-27T08:15:42.080Z</updated>
+    <updated>2026-12-27T15:52:46.456Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://ksubbu199.github.io/index.html"/>
     <link rel="self" href="https://ksubbu199.github.io/feed.atom"/>
@@ -4290,45 +4290,6 @@ Points: 572
 # Comments: 193]]></summary>
         <author>
             <name>abedelez</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Moratorium]]></title>
-        <id>https://news.ycombinator.com/item?id=50674452</id>
-        <link href="https://www-cs-faculty.stanford.edu/~knuth/moratorium.html"/>
-        <updated>2026-11-28T03:49:21.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://www-cs-faculty.stanford.edu/~knuth/moratorium.html
-Comments URL: https://news.ycombinator.com/item?id=50674452
-Points: 537
-# Comments: 362]]></summary>
-        <author>
-            <name>ultraficial</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Unkernel: Real Linux kernel, compiled to WebAssembly]]></title>
-        <id>https://news.ycombinator.com/item?id=50674218</id>
-        <link href="https://unkernel.dev/"/>
-        <updated>2026-11-28T03:19:20.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://unkernel.dev
-Comments URL: https://news.ycombinator.com/item?id=50674218
-Points: 511
-# Comments: 134]]></summary>
-        <author>
-            <name>nreece</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Google's DeepCrossAttention achieves comparable model quality up to 3x faster]]></title>
-        <id>https://news.ycombinator.com/item?id=50672565</id>
-        <link href="https://research.google/blog/supercharging-transformer-residual-connections/"/>
-        <updated>2026-11-27T23:06:29.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://research.google/blog/supercharging-transformer-residual-connections/
-Comments URL: https://news.ycombinator.com/item?id=50672565
-Points: 541
-# Comments: 187]]></summary>
-        <author>
-            <name>ComputedCamp995</name>
         </author>
     </entry>
     <entry>
