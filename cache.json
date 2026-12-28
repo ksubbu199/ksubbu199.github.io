@@ -6,6 +6,36 @@
       "siteUrl": "https://news.ycombinator.com/newest",
       "articles": [
         {
+          "id": "https://news.ycombinator.com/item?id=51074546",
+          "author": "joshstrange",
+          "description": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/\nComments URL: https://news.ycombinator.com/item?id=51074546\nPoints: 936\n# Comments: 428",
+          "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+          "publishedOn": "2026-12-27T15:02:38.000Z",
+          "wordCount": 1456,
+          "title": "Pulling Up the Ladder, Locking Down the Future",
+          "imageUrl": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/hero_hu_d742049834cbf8a0.jpg"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51072633",
+          "author": "quantumauditlab",
+          "description": "Article URL: https://eprint.iacr.org/2026/3595\nComments URL: https://news.ycombinator.com/item?id=51072633\nPoints: 538\n# Comments: 166",
+          "link": "https://eprint.iacr.org/2026/3595",
+          "publishedOn": "2026-12-27T11:10:56.000Z",
+          "wordCount": null,
+          "title": "New Collision Attacks on SHA-512",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51072023",
+          "author": "DeepLogin",
+          "description": "Article URL: https://www.nippon.com/en/articles/-/58275\nComments URL: https://news.ycombinator.com/item?id=51072023\nPoints: 500\n# Comments: 249",
+          "link": "https://www.nippon.com/en/articles/-/58275",
+          "publishedOn": "2026-12-27T09:16:39.000Z",
+          "wordCount": 1826,
+          "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+          "imageUrl": "https://nippon.ismcdn.jp/mwimgs/7/5/1200wm/img_75aa6ddbf4f1a92c8bc0b2d4735d5a3466906.jpg"
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=51065904",
           "author": "ndr",
           "description": "Article URL: https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/\nComments URL: https://news.ycombinator.com/item?id=51065904\nPoints: 533\n# Comments: 44",
@@ -2874,36 +2904,6 @@
           "wordCount": 2453,
           "title": "Silently degrading the model's capabilities is sabotage",
           "imageUrl": "https://pbs.twimg.com/profile_images/795819168629198849/SBY3ARvZ_400x400.jpg"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50676723",
-          "author": "DeepLogin",
-          "description": "Article URL: https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks\nComments URL: https://news.ycombinator.com/item?id=50676723\nPoints: 547\n# Comments: 229",
-          "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-          "publishedOn": "2026-11-28T11:51:27.000Z",
-          "wordCount": 2957,
-          "title": "Audible removes download option for purchased audiobooks",
-          "imageUrl": "https://consumerrights.wiki/images/logo/new_fixed_logo.png"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50676672",
-          "author": "nolist_policy",
-          "description": "Article URL: https://github.com/p-e-w/heretic/issues/601\nComments URL: https://news.ycombinator.com/item?id=50676672\nPoints: 811\n# Comments: 338",
-          "link": "https://github.com/p-e-w/heretic/issues/601",
-          "publishedOn": "2026-11-28T11:42:26.000Z",
-          "wordCount": 1168,
-          "title": "Farewell",
-          "imageUrl": "https://opengraph.githubassets.com/10d3edc775bffa457275761be57aab66f22543205ff45e93f2f3ddee68c6bfaa/p-e-w/heretic/issues/601"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50676390",
-          "author": "abedelez",
-          "description": "Article URL: https://xinyadu.github.io/blog/claude-code-sabotage.html\nComments URL: https://news.ycombinator.com/item?id=50676390\nPoints: 572\n# Comments: 193",
-          "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-          "publishedOn": "2026-11-28T10:37:40.000Z",
-          "wordCount": 2981,
-          "title": "Claude Code sabotage: preliminary benchmarking",
-          "imageUrl": null
         }
       ]
     },
