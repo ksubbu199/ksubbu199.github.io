@@ -6,6 +6,86 @@
       "siteUrl": "https://news.ycombinator.com/newest",
       "articles": [
         {
+          "id": "https://news.ycombinator.com/item?id=51097445",
+          "author": "matthieu_bl",
+          "description": "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude\nComments URL: https://news.ycombinator.com/item?id=51097445\nPoints: 655\n# Comments: 451",
+          "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+          "publishedOn": "2026-12-29T01:18:53.000Z",
+          "wordCount": 6799,
+          "title": "Removing a fraud prevention test from Claude",
+          "imageUrl": "https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51093851",
+          "author": "prototo3",
+          "description": "Article URL: https://github.com/LayoutXML/Umber-Finch-check\nComments URL: https://news.ycombinator.com/item?id=51093851\nPoints: 958\n# Comments: 330",
+          "link": "https://github.com/LayoutXML/Umber-Finch-check",
+          "publishedOn": "2026-12-28T20:36:56.000Z",
+          "wordCount": 3847,
+          "title": "Check if Claude Desktop's hidden device check ran on your computer",
+          "imageUrl": "https://opengraph.githubassets.com/598013981fa79dafdf988eee8b5e1c0d46ca882372712ca81612245a0d30a281/LayoutXML/Umber-Finch-check"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51093837",
+          "author": "hdjY28",
+          "description": "Article URL: https://de-claude.net/\nComments URL: https://news.ycombinator.com/item?id=51093837\nPoints: 1729\n# Comments: 401",
+          "link": "https://de-claude.net/",
+          "publishedOn": "2026-12-28T20:36:07.000Z",
+          "wordCount": 8006,
+          "title": "Time to DeClaude",
+          "imageUrl": "https://de-claude.net/art/cover.jpg"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51093501",
+          "author": "LawnGnome",
+          "description": "Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/\nComments URL: https://news.ycombinator.com/item?id=51093501\nPoints: 823\n# Comments: 370",
+          "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+          "publishedOn": "2026-12-28T20:16:25.000Z",
+          "wordCount": null,
+          "title": "Linux man-pages are no longer maintained due to lack of funding",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51093131",
+          "author": "airhangerf15",
+          "description": "Article URL: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer\nComments URL: https://news.ycombinator.com/item?id=51093131\nPoints: 620\n# Comments: 298",
+          "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+          "publishedOn": "2026-12-28T19:51:59.000Z",
+          "wordCount": 12511,
+          "title": "The Mind of a DeepSeek Engineer",
+          "imageUrl": "https://substackcdn.com/image/fetch/$s_!hnek!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9dcc0f43-e1dc-4c39-a4ba-023c3bf7cc59_1354x676.png"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51090466",
+          "author": "geerlingguy",
+          "description": "Article URL: https://lava.security/blog/ansible-galaxy-compromise\nComments URL: https://news.ycombinator.com/item?id=51090466\nPoints: 569\n# Comments: 153",
+          "link": "https://lava.security/blog/ansible-galaxy-compromise",
+          "publishedOn": "2026-12-28T17:00:54.000Z",
+          "wordCount": 1636,
+          "title": "Major breach of Ansible's official registry",
+          "imageUrl": "https://www.datocms-assets.com/235501/1798470377-lava-blog-brand_gemini-3-nano-banana-pro-2026-12-28_15-06-06.png?w=1200&h=630&fit=crop&auto=format"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51090336",
+          "author": "_doctor_love",
+          "description": "Article URL: https://github.com/fournarin/claymation\nComments URL: https://news.ycombinator.com/item?id=51090336\nPoints: 842\n# Comments: 144",
+          "link": "https://github.com/fournarin/claymation",
+          "publishedOn": "2026-12-28T16:52:49.000Z",
+          "wordCount": 7758,
+          "title": "Claymation with Three.js",
+          "imageUrl": "https://repository-images.githubusercontent.com/1492355998/c19f4932-8d42-43ad-aeaa-0de4e45ad043"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51087429",
+          "author": "hellcow",
+          "description": "Article URL: https://www.openssh.org/releasenotes.html\nComments URL: https://news.ycombinator.com/item?id=51087429\nPoints: 554\n# Comments: 154",
+          "link": "https://www.openssh.org/releasenotes.html",
+          "publishedOn": "2026-12-28T13:41:43.000Z",
+          "wordCount": 84645,
+          "title": "OpenSSH 10.7",
+          "imageUrl": null
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=51086611",
           "author": "helsinkiandrew",
           "description": "Article URL: https://twitter.com/centendwiz/status/2137249654743941211\nComments URL: https://news.ycombinator.com/item?id=51086611\nPoints: 1152\n# Comments: 377",
@@ -23,6 +103,16 @@
           "publishedOn": "2026-12-28T09:09:05.000Z",
           "wordCount": null,
           "title": "U.S. has launched military strike on Cuba",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51083354",
+          "author": "flexie",
+          "description": "https://www.reuters.com/live/live-trump-says-us-has-launched...\nhttps://www.nytimes.com/live/2026/12/28/world/cuba-us-strike...\nhttps://www.cnn.com/2026/12/28/politics/live-news/us-cuba-tr...\nComments URL: https://news.ycombinator.com/item?id=51083354\nPoints: 1073\n# Comments: 2192",
+          "link": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+          "publishedOn": "2026-12-28T07:39:31.000Z",
+          "wordCount": null,
+          "title": "US launches airstrikes on Cuba",
           "imageUrl": null
         },
         {
@@ -2894,56 +2984,6 @@
           "wordCount": 458,
           "title": "Banned from Google?",
           "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50691466",
-          "author": "bifftastic",
-          "description": "Article URL: https://twitter.com/AndrewCurran_/status/2127127873802911864\nComments URL: https://news.ycombinator.com/item?id=50691466\nPoints: 553\n# Comments: 469",
-          "link": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-          "publishedOn": "2026-11-29T19:54:02.000Z",
-          "wordCount": 8060,
-          "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-          "imageUrl": "https://pbs.twimg.com/media/HYUThxtaYAAsYpT?format=webp&name=large"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50690685",
-          "author": "amaccuish",
-          "description": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/\nComments URL: https://news.ycombinator.com/item?id=50690685\nPoints: 511\n# Comments: 253",
-          "link": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-          "publishedOn": "2026-11-29T18:35:02.000Z",
-          "wordCount": null,
-          "title": "Why I can't sell you a €1 email inbox",
-          "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50689816",
-          "author": "madflojo",
-          "description": "Article URL: https://bencane.com/posts/2026-11-25-failover-often/\nComments URL: https://news.ycombinator.com/item?id=50689816\nPoints: 538\n# Comments: 142",
-          "link": "https://bencane.com/posts/2026-11-25-failover-often/",
-          "publishedOn": "2026-11-29T17:02:54.000Z",
-          "wordCount": 1224,
-          "title": "If you want failover to work well, use it often",
-          "imageUrl": "https://bencane.com/assets/images/posts/2026-11-25-failover-often.png"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50687973",
-          "author": "tarr11",
-          "description": "Article URL: https://twitter.com/complex_maths/status/2126864616538165581\nComments URL: https://news.ycombinator.com/item?id=50687973\nPoints: 546\n# Comments: 347",
-          "link": "https://twitter.com/complex_maths/status/2126864616538165581",
-          "publishedOn": "2026-11-29T14:01:07.000Z",
-          "wordCount": 2996,
-          "title": "Google account banned due to Gemini usage?",
-          "imageUrl": "https://pbs.twimg.com/profile_images/1892532525815431168/fjddQPf__400x400.jpg"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50686688",
-          "author": "bloopernova",
-          "description": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1890\nComments URL: https://news.ycombinator.com/item?id=50686688\nPoints: 558\n# Comments: 283",
-          "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-          "publishedOn": "2026-11-29T10:46:31.000Z",
-          "wordCount": 9496,
-          "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-          "imageUrl": "https://opengraph.githubassets.com/a732bef6e5bb73dec525cf37fe11cde3919b6deed8d1f9565057c87590e89675/google-antigravity/antigravity-cli/issues/1890"
         }
       ]
     },
@@ -3340,76 +3380,6 @@
           "wordCount": null,
           "title": "India’s Game of Thrones! | How the Delimitation Bill Could Change Who Rules India",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/shorts/FLDVh2M8GeQ",
-          "author": null,
-          "description": "Could five decades of market history hold the key to India's next bull run?Harsh Madhusudan, equity fund manager, breaks down historical dollar cycles and ex...",
-          "link": "https://www.youtube.com/shorts/FLDVh2M8GeQ",
-          "publishedOn": "2026-11-29T19:15:11.000Z",
-          "wordCount": 4007,
-          "title": "Is India on the Verge of a Once-in-a-Decade Investment Opportunity?",
-          "imageUrl": "https://i.ytimg.com/vi/FLDVh2M8GeQ/oar2.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLAWqm7k5oELkLPNWUwFyyVIGhBruA"
-        },
-        {
-          "id": "https://www.youtube.com/shorts/CpV4CJ1M4pY",
-          "author": null,
-          "description": "Could India be the world's best investment opportunity over the next decade?Harsh Madhusudan, equity fund manager, explains why historical market cycles, cha...",
-          "link": "https://www.youtube.com/shorts/CpV4CJ1M4pY",
-          "publishedOn": "2026-11-29T19:00:05.000Z",
-          "wordCount": 4156,
-          "title": "Is India About to Enter Its Golden Decade of Wealth Creation?",
-          "imageUrl": "https://i.ytimg.com/vi/CpV4CJ1M4pY/oar2.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLC_BfwWoQjAAR-xzNFztnPseQ6Bew"
-        },
-        {
-          "id": "https://www.youtube.com/shorts/DdcPPC_HAxI",
-          "author": null,
-          "description": "Could the next global economic cycle trigger a massive bull run in India?Harsh Madhusudan, equity fund manager, explains how dollar cycles, global capital fl...",
-          "link": "https://www.youtube.com/shorts/DdcPPC_HAxI",
-          "publishedOn": "2026-11-29T18:45:10.000Z",
-          "wordCount": 3518,
-          "title": "Is India About to Enter Its Next Big Bull Run?",
-          "imageUrl": "https://i.ytimg.com/vi/DdcPPC_HAxI/oar2.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLDI53Uqx_QdpV6AN0ONNKg-PyMoDw"
-        },
-        {
-          "id": "https://www.youtube.com/shorts/mFMc52jodGM",
-          "author": null,
-          "description": "Who is really benefiting from India's stock market?Akshat Shrivastava, investor and founder of Wisdom Hatch, questions the wealth creation potential of India...",
-          "link": "https://www.youtube.com/shorts/mFMc52jodGM",
-          "publishedOn": "2026-11-29T15:30:04.000Z",
-          "wordCount": 4223,
-          "title": "Who Is Really Making Money in India's Stock Market?",
-          "imageUrl": "https://i.ytimg.com/vi/mFMc52jodGM/oar2.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLBTLC6tdXsXg3qWOPmdoi-oTcOiUw"
-        },
-        {
-          "id": "https://www.youtube.com/shorts/t7VXIvyxiGk",
-          "author": null,
-          "description": "Is India's financial system putting its own investors at a disadvantage?Akshat Shrivastava, investor and founder of Wisdom Hatch, explains the concept of fin...",
-          "link": "https://www.youtube.com/shorts/t7VXIvyxiGk",
-          "publishedOn": "2026-11-29T15:15:10.000Z",
-          "wordCount": 3735,
-          "title": "Are Indian Banks Making Money at Your Expense?",
-          "imageUrl": "https://i.ytimg.com/vi/t7VXIvyxiGk/oar2.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLBgt_kKxGrrYIfiaZWDCw6ORTOK1w"
-        },
-        {
-          "id": "https://www.youtube.com/shorts/4XdjFcauEmk",
-          "author": null,
-          "description": "Is investing in India essentially a bet against the AI revolution?Akshat Shrivastava, investor and founder of Wisdom Hatch, challenges the narrative around I...",
-          "link": "https://www.youtube.com/shorts/4XdjFcauEmk",
-          "publishedOn": "2026-11-29T14:45:03.000Z",
-          "wordCount": 4642,
-          "title": "What If the AI Revolution Is Bad News for Indian Investors?",
-          "imageUrl": "https://i.ytimg.com/vi/4XdjFcauEmk/oar2.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLDqWYiXpL_35d2Yfxf1N--mJyBFoQ"
-        },
-        {
-          "id": "https://www.youtube.com/shorts/me8EziIhgaM",
-          "author": null,
-          "description": "Is India's economic growth translating into real opportunities for investors?Akshat Shrivastava, investor and founder of Wisdom Hatch, questions India's manu...",
-          "link": "https://www.youtube.com/shorts/me8EziIhgaM",
-          "publishedOn": "2026-11-29T14:30:34.000Z",
-          "wordCount": 3510,
-          "title": "Is India Missing Out on the Next Wave of Wealth Creation?",
-          "imageUrl": "https://i.ytimg.com/vi/me8EziIhgaM/oar2.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLAmDLXtw3R577mWHoCY5KFTjL6NeQ"
         }
       ]
     },
