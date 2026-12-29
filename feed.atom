@@ -2,10 +2,72 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://ksubbu199.github.io/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-29T10:28:35.368Z</updated>
+    <updated>2026-12-29T18:31:38.783Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://ksubbu199.github.io/index.html"/>
     <link rel="self" href="https://ksubbu199.github.io/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[GitHub alternatives for the "AI era"]]></title>
+        <id>6b33c332fa59c80001d2fc9b</id>
+        <link href="https://blog.pragmaticengineer.com/github-alternatives-for-the-ai-era/"/>
+        <updated>2026-12-29T14:32:47.000Z</updated>
+        <summary type="html"><![CDATA[GitHub is struggling to deal with agentic load. An overview of vendors that are more fit for "AI-native" loads: Entire, Anthropic's Scion, OpenAI's Pando, Cloudflare Artifacts, and more]]></summary>
+        <author>
+            <name>Gergely Orosz</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I'm starting to feel like I need a lawyer present when talking to Claude]]></title>
+        <id>https://news.ycombinator.com/item?id=51104148</id>
+        <link href="https://twitter.com/dennisivy11/status/2137618379943084101"/>
+        <updated>2026-12-29T14:26:54.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://twitter.com/dennisivy11/status/2137618379943084101
+Comments URL: https://news.ycombinator.com/item?id=51104148
+Points: 543
+# Comments: 236]]></summary>
+        <author>
+            <name>mudil</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Google says attacker copied Gemini 4 Hydrogen and Carbon code]]></title>
+        <id>https://news.ycombinator.com/item?id=51104011</id>
+        <link href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"/>
+        <updated>2026-12-29T14:16:35.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
+Comments URL: https://news.ycombinator.com/item?id=51104011
+Points: 934
+# Comments: 528]]></summary>
+        <author>
+            <name>acossta</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Sony updates PlayStation privacy policy with AI rules users can't opt out of]]></title>
+        <id>https://news.ycombinator.com/item?id=51102198</id>
+        <link href="https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"/>
+        <updated>2026-12-29T11:37:46.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html
+Comments URL: https://news.ycombinator.com/item?id=51102198
+Points: 544
+# Comments: 307]]></summary>
+        <author>
+            <name>g0xA52A2A</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OpenRouter for Uncensored Models]]></title>
+        <id>https://news.ycombinator.com/item?id=51097527</id>
+        <link href="https://openuncensored.com/"/>
+        <updated>2026-12-29T01:30:04.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://openuncensored.com
+Comments URL: https://news.ycombinator.com/item?id=51097527
+Points: 637
+# Comments: 212]]></summary>
+        <author>
+            <name>mmh0000</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Removing a fraud prevention test from Claude]]></title>
         <id>https://news.ycombinator.com/item?id=51097445</id>
@@ -17,6 +79,19 @@ Points: 655
 # Comments: 451]]></summary>
         <author>
             <name>matthieu_bl</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Fraude – Anthropic Wall of Shame]]></title>
+        <id>https://news.ycombinator.com/item?id=51093899</id>
+        <link href="https://edison-land.github.io/fraude/?lang=en"/>
+        <updated>2026-12-28T20:39:57.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://edison-land.github.io/fraude/?lang=en
+Comments URL: https://news.ycombinator.com/item?id=51093899
+Points: 523
+# Comments: 106]]></summary>
+        <author>
+            <name>hdjY28</name>
         </author>
     </entry>
     <entry>
@@ -69,6 +144,19 @@ Points: 620
 # Comments: 298]]></summary>
         <author>
             <name>airhangerf15</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What will enter the public domain in 2027?]]></title>
+        <id>https://news.ycombinator.com/item?id=51092981</id>
+        <link href="https://publicdomainreview.org/features/entering-the-public-domain/2027/"/>
+        <updated>2026-12-28T19:39:32.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://publicdomainreview.org/features/entering-the-public-domain/2027/
+Comments URL: https://news.ycombinator.com/item?id=51092981
+Points: 578
+# Comments: 224]]></summary>
+        <author>
+            <name>ChrisArchitect</name>
         </author>
     </entry>
     <entry>
@@ -4292,32 +4380,6 @@ Points: 552
 # Comments: 176]]></summary>
         <author>
             <name>spichakovda</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Claude and I found a dwarf planet candidate]]></title>
-        <id>https://news.ycombinator.com/item?id=50693649</id>
-        <link href="https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"/>
-        <updated>2026-11-29T23:39:37.000Z</updated>
-        <summary type="html"><![CDATA[https://www.scientificamerican.com/article/amateur-astronome...
-Comments URL: https://news.ycombinator.com/item?id=50693649
-Points: 522
-# Comments: 196]]></summary>
-        <author>
-            <name>nhatcher</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Banned from Google?]]></title>
-        <id>https://news.ycombinator.com/item?id=50693315</id>
-        <link href="https://bannedfromgoogle.com/"/>
-        <updated>2026-11-29T23:02:27.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://bannedfromgoogle.com/
-Comments URL: https://news.ycombinator.com/item?id=50693315
-Points: 767
-# Comments: 347]]></summary>
-        <author>
-            <name>ondas</name>
         </author>
     </entry>
     <entry>

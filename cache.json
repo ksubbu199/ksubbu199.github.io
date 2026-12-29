@@ -6,6 +6,46 @@
       "siteUrl": "https://news.ycombinator.com/newest",
       "articles": [
         {
+          "id": "https://news.ycombinator.com/item?id=51104148",
+          "author": "mudil",
+          "description": "Article URL: https://twitter.com/dennisivy11/status/2137618379943084101\nComments URL: https://news.ycombinator.com/item?id=51104148\nPoints: 543\n# Comments: 236",
+          "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
+          "publishedOn": "2026-12-29T14:26:54.000Z",
+          "wordCount": 342,
+          "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51104011",
+          "author": "acossta",
+          "description": "Article URL: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/\nComments URL: https://news.ycombinator.com/item?id=51104011\nPoints: 934\n# Comments: 528",
+          "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "publishedOn": "2026-12-29T14:16:35.000Z",
+          "wordCount": 4426,
+          "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+          "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image-1.width-1300.jpg"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51102198",
+          "author": "g0xA52A2A",
+          "description": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html\nComments URL: https://news.ycombinator.com/item?id=51102198\nPoints: 544\n# Comments: 307",
+          "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+          "publishedOn": "2026-12-29T11:37:46.000Z",
+          "wordCount": 5293,
+          "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+          "imageUrl": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/PlayStations-Global-Privacy-Policy-Update-email-notifying-players-of-the-revised-terms.png"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51097527",
+          "author": "mmh0000",
+          "description": "Article URL: https://openuncensored.com\nComments URL: https://news.ycombinator.com/item?id=51097527\nPoints: 637\n# Comments: 212",
+          "link": "https://openuncensored.com/",
+          "publishedOn": "2026-12-29T01:30:04.000Z",
+          "wordCount": 5546,
+          "title": "OpenRouter for Uncensored Models",
+          "imageUrl": "https://openuncensored.com/opengraph-image?9607a8cd821d50a5"
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=51097445",
           "author": "matthieu_bl",
           "description": "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude\nComments URL: https://news.ycombinator.com/item?id=51097445\nPoints: 655\n# Comments: 451",
@@ -14,6 +54,16 @@
           "wordCount": 6799,
           "title": "Removing a fraud prevention test from Claude",
           "imageUrl": "https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51093899",
+          "author": "hdjY28",
+          "description": "Article URL: https://edison-land.github.io/fraude/?lang=en\nComments URL: https://news.ycombinator.com/item?id=51093899\nPoints: 523\n# Comments: 106",
+          "link": "https://edison-land.github.io/fraude/?lang=en",
+          "publishedOn": "2026-12-28T20:39:57.000Z",
+          "wordCount": 65,
+          "title": "Fraude – Anthropic Wall of Shame",
+          "imageUrl": null
         },
         {
           "id": "https://news.ycombinator.com/item?id=51093851",
@@ -54,6 +104,16 @@
           "wordCount": 12511,
           "title": "The Mind of a DeepSeek Engineer",
           "imageUrl": "https://substackcdn.com/image/fetch/$s_!hnek!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9dcc0f43-e1dc-4c39-a4ba-023c3bf7cc59_1354x676.png"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51092981",
+          "author": "ChrisArchitect",
+          "description": "Article URL: https://publicdomainreview.org/features/entering-the-public-domain/2027/\nComments URL: https://news.ycombinator.com/item?id=51092981\nPoints: 578\n# Comments: 224",
+          "link": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+          "publishedOn": "2026-12-28T19:39:32.000Z",
+          "wordCount": 1190,
+          "title": "What will enter the public domain in 2027?",
+          "imageUrl": "https://pdr-assets.b-cdn.net/features/countdown/2027/2027-opengraph.jpg"
         },
         {
           "id": "https://news.ycombinator.com/item?id=51090466",
@@ -2964,26 +3024,6 @@
           "wordCount": 9980,
           "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
           "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50693649",
-          "author": "nhatcher",
-          "description": "https://www.scientificamerican.com/article/amateur-astronome...\nComments URL: https://news.ycombinator.com/item?id=50693649\nPoints: 522\n# Comments: 196",
-          "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-          "publishedOn": "2026-11-29T23:39:37.000Z",
-          "wordCount": 1151,
-          "title": "Claude and I found a dwarf planet candidate",
-          "imageUrl": "https://joshuawolk.com/_next/image?url=https%3A%2F%2Fh5wg5tjy3d6s6uco.public.blob.vercel-storage.com%2F00_slideshow_hero-7Y6IbTcG8Tt5Pi38wyjC6UvH8n7TJF.gif&w=1200&q=75"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50693315",
-          "author": "ondas",
-          "description": "Article URL: https://bannedfromgoogle.com/\nComments URL: https://news.ycombinator.com/item?id=50693315\nPoints: 767\n# Comments: 347",
-          "link": "https://bannedfromgoogle.com/",
-          "publishedOn": "2026-11-29T23:02:27.000Z",
-          "wordCount": 458,
-          "title": "Banned from Google?",
-          "imageUrl": null
         }
       ]
     },
@@ -3124,6 +3164,16 @@
       "feedUrl": "https://blog.pragmaticengineer.com/rss/",
       "siteUrl": "https://blog.pragmaticengineer.com/",
       "articles": [
+        {
+          "id": "6b33c332fa59c80001d2fc9b",
+          "author": "Gergely Orosz",
+          "description": "GitHub is struggling to deal with agentic load. An overview of vendors that are more fit for \"AI-native\" loads: Entire, Anthropic's Scion, OpenAI's Pando, Cloudflare Artifacts, and more",
+          "link": "https://blog.pragmaticengineer.com/github-alternatives-for-the-ai-era/",
+          "publishedOn": "2026-12-29T14:32:47.000Z",
+          "wordCount": 1557,
+          "title": "GitHub alternatives for the \"AI era\"",
+          "imageUrl": null
+        },
         {
           "id": "6b238d0929d8dc0001858bcd",
           "author": "Ivan Klaric",
