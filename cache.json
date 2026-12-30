@@ -6,6 +6,16 @@
       "siteUrl": "https://news.ycombinator.com/newest",
       "articles": [
         {
+          "id": "https://news.ycombinator.com/item?id=51109767",
+          "author": "ex-aws-dude",
+          "description": "For example one I came across that I found really great is called The Machinery of Life\nIt basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations\nAny other books like this where it’s information dense but short and not just a textbook?\nTo put it like karpathy, a high “eurekas per second”\nComments URL: https://news.ycombinator.com/item?id=51109767\nPoints: 508\n# Comments: 357",
+          "link": "https://news.ycombinator.com/item?id=51109767",
+          "publishedOn": "2026-12-29T20:50:58.000Z",
+          "wordCount": 17342,
+          "title": "Ask HN: Best short but information dense books?",
+          "imageUrl": null
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=51109070",
           "author": "MrFinch",
           "description": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation\nComments URL: https://news.ycombinator.com/item?id=51109070\nPoints: 561\n# Comments: 204",
@@ -34,6 +44,16 @@
           "wordCount": 338,
           "title": "Europe's Electricity, Live",
           "imageUrl": "https://380kv.eu/og.png?v=63510d42"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51105330",
+          "author": "CostasSarantino",
+          "description": "Article URL: https://github.com/simeronAI/marlin\nComments URL: https://news.ycombinator.com/item?id=51105330\nPoints: 507\n# Comments: 126",
+          "link": "https://github.com/simeronAI/marlin",
+          "publishedOn": "2026-12-29T15:45:09.000Z",
+          "wordCount": 5569,
+          "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+          "imageUrl": "https://opengraph.githubassets.com/22154eaa768ad30c185eeef5c03af1b216a1b343430ef35d815b82ea423a442e/simeronAI/marlin"
         },
         {
           "id": "https://news.ycombinator.com/item?id=51104148",
@@ -2983,76 +3003,6 @@
           "publishedOn": "2026-11-30T19:48:01.000Z",
           "wordCount": 38981,
           "title": "CrowdGPT – A Collaboratively Trained AI",
-          "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50704546",
-          "author": "theanonymousone",
-          "description": "Article URL: https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/\nComments URL: https://news.ycombinator.com/item?id=50704546\nPoints: 581\n# Comments: 254",
-          "link": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
-          "publishedOn": "2026-11-30T19:15:22.000Z",
-          "wordCount": null,
-          "title": "Philip Emanuel Weidmann has died",
-          "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50701252",
-          "author": "aklein",
-          "description": "See also\nhttps://twitter.com/justalexoki/status/2127397764250456277\nhttps://www.theguardian.com/technology/2026/nov/30/anthropic...\nComments URL: https://news.ycombinator.com/item?id=50701252\nPoints: 556\n# Comments: 772",
-          "link": "https://scottaaronson.blog/?p=10405",
-          "publishedOn": "2026-11-30T15:41:36.000Z",
-          "wordCount": 19149,
-          "title": "Cryptanalytic result from Anthropic: paper title leaked",
-          "imageUrl": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvc2NvdHRhYXJvbnNvbi5ibG9nXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDIxXC8xMFwvY3JvcHBlZC1KYWNrZXQuZ2lmIiwidHh0IjoiU2h0ZXRsLU9wdGltaXplZCIsInRlbXBsYXRlIjoiZWRnZSIsImZvbnQiOiIiLCJibG9nX2lkIjoxMjk1MjA1ODB9.siOtN7gHw4tefA_rZickBw4GfI6tPxGgOQ1AXr2ZoOQMQ"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50701252",
-          "author": "aklein",
-          "description": "See also \nhttps://www.theguardian.com/technology/2026/nov/30/anthropic...\nhttps://scottaaronson.blog/?p=10405\nComments URL: https://news.ycombinator.com/item?id=50701252\nPoints: 540\n# Comments: 737",
-          "link": "https://twitter.com/justalexoki/status/2127397764250456277",
-          "publishedOn": "2026-11-30T15:41:36.000Z",
-          "wordCount": 2466,
-          "title": "Cryptanalytic result from Anthropic: paper title leaked",
-          "imageUrl": "https://pbs.twimg.com/media/HYYI_KBXMAAvcAq?format=webp&name=large"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50699609",
-          "author": "denysvitali",
-          "description": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-model...\nComments URL: https://news.ycombinator.com/item?id=50699609\nPoints: 546\n# Comments: 1177",
-          "link": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-          "publishedOn": "2026-11-30T13:35:52.000Z",
-          "wordCount": 9454,
-          "title": "We Must Pace the Frontier, Part 2",
-          "imageUrl": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2/opengraph-image?31ae5ca1f2759cab"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50699217",
-          "author": "umjunsik132",
-          "description": "Article URL: https://weights-as-code.pages.dev/\nComments URL: https://news.ycombinator.com/item?id=50699217\nPoints: 503\n# Comments: 167",
-          "link": "https://weights-as-code.pages.dev/",
-          "publishedOn": "2026-11-30T13:00:19.000Z",
-          "wordCount": 914,
-          "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-          "imageUrl": "https://weights-as-code.pages.dev/og.png"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50698903",
-          "author": "rreyes1979",
-          "description": "Article URL: https://github.com/QuixiAI/nvdriver\nComments URL: https://news.ycombinator.com/item?id=50698903\nPoints: 851\n# Comments: 419",
-          "link": "https://github.com/QuixiAI/nvdriver",
-          "publishedOn": "2026-11-30T12:24:47.000Z",
-          "wordCount": 7093,
-          "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-          "imageUrl": "https://opengraph.githubassets.com/c2926625794e7dd3468277b034c73b967e292627443f6d652000c18f59da94a0/QuixiAI/nvdriver"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50698797",
-          "author": "nvmdbljstm",
-          "description": "Article URL: https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/\nComments URL: https://news.ycombinator.com/item?id=50698797\nPoints: 1050\n# Comments: 352",
-          "link": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
-          "publishedOn": "2026-11-30T12:09:28.000Z",
-          "wordCount": null,
-          "title": "People report Claude sabotages any ML-related projects/tasks",
           "imageUrl": null
         }
       ]
