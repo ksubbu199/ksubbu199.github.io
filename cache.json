@@ -6,6 +6,16 @@
       "siteUrl": "https://news.ycombinator.com/newest",
       "articles": [
         {
+          "id": "https://news.ycombinator.com/item?id=51120999",
+          "author": "frabjoused",
+          "description": "Article URL: https://ladybird.org/posts/windows-alpha/\nComments URL: https://news.ycombinator.com/item?id=51120999\nPoints: 702\n# Comments: 337",
+          "link": "https://ladybird.org/posts/windows-alpha/",
+          "publishedOn": "2026-12-30T16:50:14.000Z",
+          "wordCount": 382,
+          "title": "Ladybird is now available for Windows",
+          "imageUrl": "/assets/img/logo-new.webp"
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=51114459",
           "author": "fireflysentinel",
           "description": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072\nComments URL: https://news.ycombinator.com/item?id=51114459\nPoints: 960\n# Comments: 412",
@@ -2974,26 +2984,6 @@
           "wordCount": 1644,
           "title": "Goals don't work. Rely on your values",
           "imageUrl": "https://adam.ci/images/train/og.jpg"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50712416",
-          "author": "PaoloBarbolini",
-          "description": "Article URL: https://www.hetzner.com/ai/inference-api/\nComments URL: https://news.ycombinator.com/item?id=50712416\nPoints: 535\n# Comments: 174",
-          "link": "https://www.hetzner.com/ai/inference-api/",
-          "publishedOn": "2026-12-01T08:51:47.000Z",
-          "wordCount": 2184,
-          "title": "Hetzner Inference API",
-          "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50712373",
-          "author": "BerislavLopac",
-          "description": "Article URL: https://lucumr.pocoo.org/2026/11/28/bob/\nComments URL: https://news.ycombinator.com/item?id=50712373\nPoints: 511\n# Comments: 300",
-          "link": "https://lucumr.pocoo.org/2026/11/28/bob/",
-          "publishedOn": "2026-12-01T08:46:34.000Z",
-          "wordCount": 863,
-          "title": "Bob's Company",
-          "imageUrl": "https://lucumr.pocoo.org/social/2026-11-28-bob-social.png"
         }
       ]
     },
