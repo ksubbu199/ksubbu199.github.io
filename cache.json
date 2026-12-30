@@ -6,6 +6,26 @@
       "siteUrl": "https://news.ycombinator.com/newest",
       "articles": [
         {
+          "id": "https://news.ycombinator.com/item?id=51114459",
+          "author": "fireflysentinel",
+          "description": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072\nComments URL: https://news.ycombinator.com/item?id=51114459\nPoints: 960\n# Comments: 412",
+          "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+          "publishedOn": "2026-12-30T04:39:27.000Z",
+          "wordCount": 395,
+          "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51110905",
+          "author": "chungusman",
+          "description": "Article URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/\nComments URL: https://news.ycombinator.com/item?id=51110905\nPoints: 647\n# Comments: 446",
+          "link": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+          "publishedOn": "2026-12-29T22:09:08.000Z",
+          "wordCount": 7929,
+          "title": "Why is everyone making the same game?",
+          "imageUrl": "https://hkattelu.com/images/mirage/neon-breaker-zh_hu_6cf982bcfb24e77e.jpg"
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=51109767",
           "author": "ex-aws-dude",
           "description": "For example one I came across that I found really great is called The Machinery of Life\nIt basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations\nAny other books like this where it’s information dense but short and not just a textbook?\nTo put it like karpathy, a high “eurekas per second”\nComments URL: https://news.ycombinator.com/item?id=51109767\nPoints: 508\n# Comments: 357",
@@ -2974,36 +2994,6 @@
           "wordCount": 863,
           "title": "Bob's Company",
           "imageUrl": "https://lucumr.pocoo.org/social/2026-11-28-bob-social.png"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50707866",
-          "author": "kartik147",
-          "description": "Article URL: https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/\nComments URL: https://news.ycombinator.com/item?id=50707866\nPoints: 689\n# Comments: 563",
-          "link": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
-          "publishedOn": "2026-11-30T22:58:26.000Z",
-          "wordCount": 2710,
-          "title": "Best Buy putting 4k UHD discs back on store shelves",
-          "imageUrl": "https://cdn.mediaplaynews.com/wp-content/uploads/2025/11/best-buy-storefront.jpg"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50707834",
-          "author": "nwcs",
-          "description": "Article URL: https://cirg.org/statements/1/\nComments URL: https://news.ycombinator.com/item?id=50707834\nPoints: 501\n# Comments: 283",
-          "link": "https://cirg.org/statements/1/",
-          "publishedOn": "2026-11-30T22:55:32.000Z",
-          "wordCount": 1223,
-          "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-          "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50705136",
-          "author": "Vxtzq",
-          "description": "Article URL: https://www.crowdgpt.net/\nComments URL: https://news.ycombinator.com/item?id=50705136\nPoints: 587\n# Comments: 238",
-          "link": "https://www.crowdgpt.net/",
-          "publishedOn": "2026-11-30T19:48:01.000Z",
-          "wordCount": 38981,
-          "title": "CrowdGPT – A Collaboratively Trained AI",
-          "imageUrl": null
         }
       ]
     },
@@ -3144,6 +3134,16 @@
       "feedUrl": "https://blog.pragmaticengineer.com/rss/",
       "siteUrl": "https://blog.pragmaticengineer.com/",
       "articles": [
+        {
+          "id": "6b34fb53fa59c80001d2fcc0",
+          "author": "Gergely Orosz",
+          "description": "How is AI changing the way we build software? Excerpts from six category winners of our recent essay contest, with links to 80 more by software engineers and experts",
+          "link": "https://blog.pragmaticengineer.com/how-is-ai-changing-the-way-we-build-software-essays-from-software-engineers/",
+          "publishedOn": "2026-12-30T13:10:22.000Z",
+          "wordCount": 2888,
+          "title": "How is AI changing the way we build software? Essays from software engineers",
+          "imageUrl": "https://storage.ghost.io/c/39/f8/39f85cc7-8637-40fc-a57c-f45754453717/content/images/size/w1200/2026/12/HaoMMLkWoAATK8x.jpeg"
+        },
         {
           "id": "6b33c332fa59c80001d2fc9b",
           "author": "Gergely Orosz",
@@ -3400,16 +3400,6 @@
           "wordCount": 3678,
           "title": "One Debate Every Investor Must Watch!",
           "imageUrl": "https://i.ytimg.com/vi/hFoQRTRGukg/oar2.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLDcH2q27GLib0AL1TFEMX7rTHRHVg"
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=XtvtzFF7-Ac",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=XtvtzFF7-Ac",
-          "publishedOn": "2026-11-30T16:10:21.000Z",
-          "wordCount": null,
-          "title": "India’s Game of Thrones! | How the Delimitation Bill Could Change Who Rules India",
-          "imageUrl": null
         }
       ]
     },
