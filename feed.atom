@@ -2,10 +2,50 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://ksubbu199.github.io/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-31T02:11:21.500Z</updated>
+    <updated>2026-12-31T10:14:34.342Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://ksubbu199.github.io/index.html"/>
     <link rel="self" href="https://ksubbu199.github.io/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Anthropic replaced the spyware Umber Finch with another: Glistening Summit]]></title>
+        <id>https://news.ycombinator.com/item?id=51127182</id>
+        <link href="https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/"/>
+        <updated>2026-12-31T01:14:32.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/
+Comments URL: https://news.ycombinator.com/item?id=51127182
+Points: 523
+# Comments: 133]]></summary>
+        <author>
+            <name>devy</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cryptographic Algorithm Transitions]]></title>
+        <id>https://news.ycombinator.com/item?id=51125724</id>
+        <link href="https://csrc.nist.gov/projects/crypto-transitions"/>
+        <updated>2026-12-30T22:47:32.000Z</updated>
+        <summary type="html"><![CDATA[https://www.reuters.com/business/finance/after-weeks-specula...
+Comments URL: https://news.ycombinator.com/item?id=51125724
+Points: 592
+# Comments: 365]]></summary>
+        <author>
+            <name>jacobedawson</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SpaceX used Anthropic AI to train Grok]]></title>
+        <id>https://news.ycombinator.com/item?id=51121955</id>
+        <link href="https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"/>
+        <updated>2026-12-30T18:09:34.000Z</updated>
+        <summary type="html"><![CDATA[https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-...
+https://www.reuters.com/business/media-telecom/spacex-covert...
+Comments URL: https://news.ycombinator.com/item?id=51121955
+Points: 522
+# Comments: 420]]></summary>
+        <author>
+            <name>mraniki</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Ladybird is now available for Windows]]></title>
         <id>https://news.ycombinator.com/item?id=51120999</id>
@@ -30,6 +70,19 @@ Points: 750
 # Comments: 164]]></summary>
         <author>
             <name>jonathanhuang</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Shrooms.md – recreational drugs for your agent]]></title>
+        <id>https://news.ycombinator.com/item?id=51120843</id>
+        <link href="https://github.com/xraymemory/shrooms.md"/>
+        <updated>2026-12-30T16:34:35.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://github.com/xraymemory/shrooms.md
+Comments URL: https://news.ycombinator.com/item?id=51120843
+Points: 577
+# Comments: 167]]></summary>
+        <author>
+            <name>idempotent_</name>
         </author>
     </entry>
     <entry>
@@ -4246,74 +4299,6 @@ Points: 1293
 # Comments: 505]]></summary>
         <author>
             <name>United857</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Amazon Ergo: A fast, cost-effective open-weights model]]></title>
-        <id>https://news.ycombinator.com/item?id=50718402</id>
-        <link href="https://www.aboutamazon.com/amazon-ergo"/>
-        <updated>2026-12-01T17:52:30.000Z</updated>
-        <summary type="html"><![CDATA[https://techcrunch.com/2026/12/01/amazon-releases-its-first-...
-https://huggingface.co/Amazon-FMR/Ergo, https://huggingface.co/collections/Amazon-FMR/amazon-ergo
-Comments URL: https://news.ycombinator.com/item?id=50718402
-Points: 1121
-# Comments: 462]]></summary>
-        <author>
-            <name>mtw14</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Michael Caine has died]]></title>
-        <id>https://news.ycombinator.com/item?id=50717648</id>
-        <link href="https://deadline.com/2026/12/michael-caine-dead-2-1237237066/"/>
-        <updated>2026-12-01T17:09:12.000Z</updated>
-        <summary type="html"><![CDATA[https://www.bbc.com/news/live/cq99erdvv2v4t
-https://www.theguardian.com/film/2026/dec/01/michael-caine-a...
-https://www.nytimes.com/2026/12/01/movies/michael-caine-dead..., https://archive.is/bTKjQ
-Comments URL: https://news.ycombinator.com/item?id=50717648
-Points: 613
-# Comments: 166]]></summary>
-        <author>
-            <name>toomuchtodo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ty 1.0: Fast Python type checker and language server]]></title>
-        <id>https://news.ycombinator.com/item?id=50717444</id>
-        <link href="https://astral.sh/blog/ty-1.0"/>
-        <updated>2026-12-01T16:55:20.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://astral.sh/blog/ty-1.0
-Comments URL: https://news.ycombinator.com/item?id=50717444
-Points: 709
-# Comments: 159]]></summary>
-        <author>
-            <name>burntsushi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Anthropic suspended us in the busiest week of the year]]></title>
-        <id>https://news.ycombinator.com/item?id=50716345</id>
-        <link href="https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/"/>
-        <updated>2026-12-01T15:41:50.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/
-Comments URL: https://news.ycombinator.com/item?id=50716345
-Points: 501
-# Comments: 364]]></summary>
-        <author>
-            <name>weli</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Cryptopocalypse]]></title>
-        <id>https://news.ycombinator.com/item?id=50716305</id>
-        <link href="https://www.argmin.net/p/cryptopocalypse"/>
-        <updated>2026-12-01T15:37:49.000Z</updated>
-        <summary type="html"><![CDATA[https://www.fastcompany.com/91650570/chaotic-rollout-anthrop...
-Comments URL: https://news.ycombinator.com/item?id=50716305
-Points: 519
-# Comments: 292]]></summary>
-        <author>
-            <name>_delirium</name>
         </author>
     </entry>
     <entry>

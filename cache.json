@@ -6,6 +6,36 @@
       "siteUrl": "https://news.ycombinator.com/newest",
       "articles": [
         {
+          "id": "https://news.ycombinator.com/item?id=51127182",
+          "author": "devy",
+          "description": "Article URL: https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/\nComments URL: https://news.ycombinator.com/item?id=51127182\nPoints: 523\n# Comments: 133",
+          "link": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+          "publishedOn": "2026-12-31T01:14:32.000Z",
+          "wordCount": null,
+          "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51125724",
+          "author": "jacobedawson",
+          "description": "https://www.reuters.com/business/finance/after-weeks-specula...\nComments URL: https://news.ycombinator.com/item?id=51125724\nPoints: 592\n# Comments: 365",
+          "link": "https://csrc.nist.gov/projects/crypto-transitions",
+          "publishedOn": "2026-12-30T22:47:32.000Z",
+          "wordCount": 751,
+          "title": "Cryptographic Algorithm Transitions",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51121955",
+          "author": "mraniki",
+          "description": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-...\nhttps://www.reuters.com/business/media-telecom/spacex-covert...\nComments URL: https://news.ycombinator.com/item?id=51121955\nPoints: 522\n# Comments: 420",
+          "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "publishedOn": "2026-12-30T18:09:34.000Z",
+          "wordCount": null,
+          "title": "SpaceX used Anthropic AI to train Grok",
+          "imageUrl": null
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=51120999",
           "author": "frabjoused",
           "description": "Article URL: https://ladybird.org/posts/windows-alpha/\nComments URL: https://news.ycombinator.com/item?id=51120999\nPoints: 702\n# Comments: 337",
@@ -24,6 +54,16 @@
           "wordCount": 4826,
           "title": "How LLMs work, an intuitive and visual guide",
           "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51120843",
+          "author": "idempotent_",
+          "description": "Article URL: https://github.com/xraymemory/shrooms.md\nComments URL: https://news.ycombinator.com/item?id=51120843\nPoints: 577\n# Comments: 167",
+          "link": "https://github.com/xraymemory/shrooms.md",
+          "publishedOn": "2026-12-30T16:34:35.000Z",
+          "wordCount": 1779,
+          "title": "Shrooms.md – recreational drugs for your agent",
+          "imageUrl": "https://opengraph.githubassets.com/8017ff69b02a95891afac0e6c77155596e484f2d7c1cd1e9f7956915db14e298/xraymemory/shrooms.md"
         },
         {
           "id": "https://news.ycombinator.com/item?id=51119124",
@@ -2934,56 +2974,6 @@
           "wordCount": 21741,
           "title": "Warren Buffett has died",
           "imageUrl": "https://image.cnbcfm.com/api/v1/image/104864179-20150331-0014-1180.jpg?v=1784647282&w=1920&h=1080"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50718402",
-          "author": "mtw14",
-          "description": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-...\nhttps://huggingface.co/Amazon-FMR/Ergo, https://huggingface.co/collections/Amazon-FMR/amazon-ergo\nComments URL: https://news.ycombinator.com/item?id=50718402\nPoints: 1121\n# Comments: 462",
-          "link": "https://www.aboutamazon.com/amazon-ergo",
-          "publishedOn": "2026-12-01T17:52:30.000Z",
-          "wordCount": 11061,
-          "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-          "imageUrl": "https://assets.aboutamazon.com/dims4/default/2949f79/2147483647/strip/true/crop/2000x1000+0+63/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F06%2F6f%2Ff4da98dd4557afc36ebf304929a7%2Fergo-hyphen.jpg"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50717648",
-          "author": "toomuchtodo",
-          "description": "https://www.bbc.com/news/live/cq99erdvv2v4t\nhttps://www.theguardian.com/film/2026/dec/01/michael-caine-a...\nhttps://www.nytimes.com/2026/12/01/movies/michael-caine-dead..., https://archive.is/bTKjQ\nComments URL: https://news.ycombinator.com/item?id=50717648\nPoints: 613\n# Comments: 166",
-          "link": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
-          "publishedOn": "2026-12-01T17:09:12.000Z",
-          "wordCount": 14613,
-          "title": "Michael Caine has died",
-          "imageUrl": "https://deadline.com/wp-content/uploads/2026/12/Michael-Caine-obit.jpg?w=1000"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50717444",
-          "author": "burntsushi",
-          "description": "Article URL: https://astral.sh/blog/ty-1.0\nComments URL: https://news.ycombinator.com/item?id=50717444\nPoints: 709\n# Comments: 159",
-          "link": "https://astral.sh/blog/ty-1.0",
-          "publishedOn": "2026-12-01T16:55:20.000Z",
-          "wordCount": 4543,
-          "title": "Ty 1.0: Fast Python type checker and language server",
-          "imageUrl": "https://astral.sh/static/OpenGraph/ty.png"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50716345",
-          "author": "weli",
-          "description": "Article URL: https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/\nComments URL: https://news.ycombinator.com/item?id=50716345\nPoints: 501\n# Comments: 364",
-          "link": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
-          "publishedOn": "2026-12-01T15:41:50.000Z",
-          "wordCount": null,
-          "title": "Anthropic suspended us in the busiest week of the year",
-          "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50716305",
-          "author": "_delirium",
-          "description": "https://www.fastcompany.com/91650570/chaotic-rollout-anthrop...\nComments URL: https://news.ycombinator.com/item?id=50716305\nPoints: 519\n# Comments: 292",
-          "link": "https://www.argmin.net/p/cryptopocalypse",
-          "publishedOn": "2026-12-01T15:37:49.000Z",
-          "wordCount": 3025,
-          "title": "Cryptopocalypse",
-          "imageUrl": "https://substackcdn.com/image/fetch/$s_!tXrc!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffeacda57-ab01-45a1-ac7b-ef05db0a9884_840x600.jpeg"
         }
       ]
     },
