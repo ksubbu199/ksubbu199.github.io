@@ -16,6 +16,26 @@
           "imageUrl": "/assets/img/logo-new.webp"
         },
         {
+          "id": "https://news.ycombinator.com/item?id=51120884",
+          "author": "jonathanhuang",
+          "description": "Article URL: https://www.jonathanlhuang.com/llms/\nComments URL: https://news.ycombinator.com/item?id=51120884\nPoints: 750\n# Comments: 164",
+          "link": "https://www.jonathanlhuang.com/llms/",
+          "publishedOn": "2026-12-30T16:38:29.000Z",
+          "wordCount": 4826,
+          "title": "How LLMs work, an intuitive and visual guide",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51119124",
+          "author": "cainxinth",
+          "description": "Article URL: https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/\nComments URL: https://news.ycombinator.com/item?id=51119124\nPoints: 531\n# Comments: 281",
+          "link": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+          "publishedOn": "2026-12-30T14:15:09.000Z",
+          "wordCount": null,
+          "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+          "imageUrl": null
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=51114459",
           "author": "fireflysentinel",
           "description": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072\nComments URL: https://news.ycombinator.com/item?id=51114459\nPoints: 960\n# Comments: 412",
@@ -2964,26 +2984,6 @@
           "wordCount": 3025,
           "title": "Cryptopocalypse",
           "imageUrl": "https://substackcdn.com/image/fetch/$s_!tXrc!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffeacda57-ab01-45a1-ac7b-ef05db0a9884_840x600.jpeg"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50714945",
-          "author": "meffmadd",
-          "description": "Article URL: https://adventofcode.com/2026\nComments URL: https://news.ycombinator.com/item?id=50714945\nPoints: 746\n# Comments: 4",
-          "link": "https://adventofcode.com/2026",
-          "publishedOn": "2026-12-01T13:47:57.000Z",
-          "wordCount": 314,
-          "title": "Advent of Code 2026",
-          "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50713342",
-          "author": "adamci",
-          "description": "Article URL: https://adam.ci/train/goals-do-not-work/\nComments URL: https://news.ycombinator.com/item?id=50713342\nPoints: 541\n# Comments: 204",
-          "link": "https://adam.ci/train/goals-do-not-work/",
-          "publishedOn": "2026-12-01T11:00:09.000Z",
-          "wordCount": 1644,
-          "title": "Goals don't work. Rely on your values",
-          "imageUrl": "https://adam.ci/images/train/og.jpg"
         }
       ]
     },
