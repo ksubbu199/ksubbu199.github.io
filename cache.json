@@ -6,6 +6,66 @@
       "siteUrl": "https://news.ycombinator.com/newest",
       "articles": [
         {
+          "id": "https://news.ycombinator.com/item?id=51148915",
+          "author": "lasajar",
+          "description": "Article URL: https://microsoft.github.io/TRELLIS.3/\nComments URL: https://news.ycombinator.com/item?id=51148915\nPoints: 500\n# Comments: 159",
+          "link": "https://microsoft.github.io/TRELLIS.3/",
+          "publishedOn": "2027-01-01T17:06:58.000Z",
+          "wordCount": 1483,
+          "title": "TRELLIS.3",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51146184",
+          "author": "michalc",
+          "description": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/\nComments URL: https://news.ycombinator.com/item?id=51146184\nPoints: 782\n# Comments: 176",
+          "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+          "publishedOn": "2027-01-01T12:46:10.000Z",
+          "wordCount": 126,
+          "title": "localhost has automatic subdomains",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51143884",
+          "author": "aiunpacks",
+          "description": "Article URL: https://github.com/openai/codex/issues/71902\nComments URL: https://news.ycombinator.com/item?id=51143884\nPoints: 968\n# Comments: 2",
+          "link": "https://github.com/openai/codex/issues/71902",
+          "publishedOn": "2027-01-01T07:21:10.000Z",
+          "wordCount": 12101,
+          "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+          "imageUrl": "https://opengraph.githubassets.com/67d2c76710c6f6160a282cd55db52997f488edb89b2abcc9e43e325be8b79c3c/openai/codex/issues/71902"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51143406",
+          "author": "Jimmc414",
+          "description": "Article URL: https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/\nComments URL: https://news.ycombinator.com/item?id=51143406\nPoints: 588\n# Comments: 215",
+          "link": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+          "publishedOn": "2027-01-01T05:54:22.000Z",
+          "wordCount": 12635,
+          "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+          "imageUrl": "https://storage.ghost.io/c/95/96/9596ca6b-e09d-4cad-ac1c-03f11680f732/content/images/size/w1200/2026/12/HT7A2851-1.jpg"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51139671",
+          "author": "matt3210",
+          "description": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.\nI removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / CLAUDE.md) is being written that causes other agents to enforce this.\nI didn't ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5.5 NOT opus-5.6\nPretty much untrustable now... Maybe I'll switch to codex.\nComments URL: https://news.ycombinator.com/item?id=51139671\nPoints: 883\n# Comments: 632",
+          "link": "https://news.ycombinator.com/item?id=51139671",
+          "publishedOn": "2026-12-31T22:33:02.000Z",
+          "wordCount": 42192,
+          "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51139409",
+          "author": "Michelangelo11",
+          "description": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, without telling me about it or telling me very little. And that's without getting into the recent privacy breaches.\nAstra is currently ... OK, but not as good as Opus 5.5, I guess. Neon seems to be the best alternative, right? What else is there, Grok 5?\nComments URL: https://news.ycombinator.com/item?id=51139409\nPoints: 531\n# Comments: 345",
+          "link": "https://news.ycombinator.com/item?id=51139409",
+          "publishedOn": "2026-12-31T22:05:00.000Z",
+          "wordCount": 22623,
+          "title": "Ask HN: Good alternatives to Claude?",
+          "imageUrl": null
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=51138528",
           "author": "jdoliner",
           "description": "Article URL: https://spacexsi.com/news/grok-5\nComments URL: https://news.ycombinator.com/item?id=51138528\nPoints: 883\n# Comments: 629",
@@ -14,6 +74,16 @@
           "wordCount": 11849,
           "title": "Grok 5",
           "imageUrl": "https://spacexsi.com/images/news-covers/cards/grok-5.png"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51137492",
+          "author": "rzk",
+          "description": "Article URL: https://thelastshelf.org/\nComments URL: https://news.ycombinator.com/item?id=51137492\nPoints: 1017\n# Comments: 221",
+          "link": "https://thelastshelf.org/",
+          "publishedOn": "2026-12-31T19:19:02.000Z",
+          "wordCount": 421,
+          "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+          "imageUrl": "https://thelastshelf.org/social.jpg"
         },
         {
           "id": "https://news.ycombinator.com/item?id=51136885",
@@ -2954,46 +3024,6 @@
           "wordCount": 2435,
           "title": "Cloudflare will be fully post-quantum in 2027",
           "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M8XW4A9XHK978VWC1J7FZFR2.01M8XW4AMK5YM74353F3PXW3B8.png"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50742477",
-          "author": "tastyface",
-          "description": "Article URL: https://ai-killchain.airwars.org\nComments URL: https://news.ycombinator.com/item?id=50742477\nPoints: 536\n# Comments: 419",
-          "link": "https://ai-killchain.airwars.org/",
-          "publishedOn": "2026-12-03T08:18:38.000Z",
-          "wordCount": null,
-          "title": "A fictional, and simplified, account of an AI-enabled attack",
-          "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50736464",
-          "author": "cpach",
-          "description": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html\nComments URL: https://news.ycombinator.com/item?id=50736464\nPoints: 531\n# Comments: 129",
-          "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-          "publishedOn": "2026-12-02T21:26:00.000Z",
-          "wordCount": 497,
-          "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-          "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50735572",
-          "author": "jekude",
-          "description": "Article URL: https://www.dwarkesh.com/p/no-internal-external-gap\nComments URL: https://news.ycombinator.com/item?id=50735572\nPoints: 590\n# Comments: 382",
-          "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
-          "publishedOn": "2026-12-02T20:28:54.000Z",
-          "wordCount": 10298,
-          "title": "Anthropic and OpenAI should release their secret internal models",
-          "imageUrl": "https://substackcdn.com/image/fetch/$s_!QObo!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F73eed74a-d142-4e76-aba6-a043d1a7f37d_3072x2007.avif"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50734452",
-          "author": "jvdheyden",
-          "description": "Article URL: https://words.filippo.io/nsa-advisory/\nComments URL: https://news.ycombinator.com/item?id=50734452\nPoints: 627\n# Comments: 191",
-          "link": "https://words.filippo.io/nsa-advisory/",
-          "publishedOn": "2026-12-02T19:24:41.000Z",
-          "wordCount": 1633,
-          "title": "What to Make of the NSA Advisory",
-          "imageUrl": "https://assets.buttondown.email/images/9de91808-1162-407e-a3c4-4f5c21180e7d.jpeg?w=960&fit=max"
         }
       ]
     },
