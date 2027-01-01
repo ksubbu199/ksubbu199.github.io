@@ -6,6 +6,76 @@
       "siteUrl": "https://news.ycombinator.com/newest",
       "articles": [
         {
+          "id": "https://news.ycombinator.com/item?id=51138528",
+          "author": "jdoliner",
+          "description": "Article URL: https://spacexsi.com/news/grok-5\nComments URL: https://news.ycombinator.com/item?id=51138528\nPoints: 883\n# Comments: 629",
+          "link": "https://spacexsi.com/news/grok-5",
+          "publishedOn": "2026-12-31T20:43:39.000Z",
+          "wordCount": 11849,
+          "title": "Grok 5",
+          "imageUrl": "https://spacexsi.com/images/news-covers/cards/grok-5.png"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51136885",
+          "author": "jasondavies",
+          "description": "https://x.com/river_ai_inc/status/2138699338805301254\nComments URL: https://news.ycombinator.com/item?id=51136885\nPoints: 753\n# Comments: 183",
+          "link": "https://river.ai/river-1-base",
+          "publishedOn": "2026-12-31T18:35:42.000Z",
+          "wordCount": 4094,
+          "title": "River-1-Base: 2.66T-parameter open-weight model",
+          "imageUrl": "https://river.ai/assets/river-1-base-og.jpg?v=4"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51134890",
+          "author": "saaaaaam",
+          "description": "https://x.com/DavidRBellamy/status/2138458339247833340\nClaude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain:\nhttps://www.tomshardware.com/tech-industry/cyber-security/cl...\nChat titles and location data erroneously shared with fraud prevention provider:\nhttps://support.claude.com/en/articles/19350237-chat-titles-...\nComments URL: https://news.ycombinator.com/item?id=51134890\nPoints: 801\n# Comments: 601",
+          "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+          "publishedOn": "2026-12-31T16:22:24.000Z",
+          "wordCount": 1555,
+          "title": "Claude Sift Beacon Evidence",
+          "imageUrl": "https://opengraph.githubassets.com/3e4dcf8cdd29848e9b1a3ae1229a806f8fc306dea6d8b380b7c0a68eb0d88c37/DavidBellamy/claude-sift-beacon-evidence"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51133672",
+          "author": "ff00rr",
+          "description": "https://github.com/openai/codex/issues/71902\nhttps://x.com/thsottiaux/status/2138705110570336332\nComments URL: https://news.ycombinator.com/item?id=51133672\nPoints: 1368\n# Comments: 479",
+          "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+          "publishedOn": "2026-12-31T15:01:25.000Z",
+          "wordCount": null,
+          "title": "ChatGPT Desktop uploads local code with training and analytics off",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51130763",
+          "author": "pranshuchittora",
+          "description": "from sympy import nextprime\nprint(nextprime(2017))\nComments URL: https://news.ycombinator.com/item?id=51130763\nPoints: 743\n# Comments: 254",
+          "link": "https://news.ycombinator.com/item?id=51130763",
+          "publishedOn": "2026-12-31T10:11:24.000Z",
+          "wordCount": 10127,
+          "title": "Tell HN: Happy New Year",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51130327",
+          "author": "vrganj",
+          "description": "Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite\nComments URL: https://news.ycombinator.com/item?id=51130327\nPoints: 507\n# Comments: 514",
+          "link": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+          "publishedOn": "2026-12-31T09:16:33.000Z",
+          "wordCount": null,
+          "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51130170",
+          "author": "jacquesm",
+          "description": "https://x.com/DavidRBellamy/status/2138458339247833340\nComments URL: https://news.ycombinator.com/item?id=51130170\nPoints: 1350\n# Comments: 2",
+          "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+          "publishedOn": "2026-12-31T08:50:46.000Z",
+          "wordCount": 1555,
+          "title": "Claude Sift Beacon Evidence",
+          "imageUrl": "https://opengraph.githubassets.com/3e4dcf8cdd29848e9b1a3ae1229a806f8fc306dea6d8b380b7c0a68eb0d88c37/DavidBellamy/claude-sift-beacon-evidence"
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=51127182",
           "author": "devy",
           "description": "Article URL: https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/\nComments URL: https://news.ycombinator.com/item?id=51127182\nPoints: 523\n# Comments: 133",
@@ -33,6 +103,16 @@
           "publishedOn": "2026-12-30T18:09:34.000Z",
           "wordCount": null,
           "title": "SpaceX used Anthropic AI to train Grok",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51121362",
+          "author": "speckx",
+          "description": "Article URL: https://chuck.is/usb-c/\nComments URL: https://news.ycombinator.com/item?id=51121362\nPoints: 509\n# Comments: 315",
+          "link": "https://chuck.is/usb-c/",
+          "publishedOn": "2026-12-30T17:21:28.000Z",
+          "wordCount": 1083,
+          "title": "Down the USB-C rabbit hole",
           "imageUrl": null
         },
         {
@@ -2914,66 +2994,6 @@
           "wordCount": 1633,
           "title": "What to Make of the NSA Advisory",
           "imageUrl": "https://assets.buttondown.email/images/9de91808-1162-407e-a3c4-4f5c21180e7d.jpeg?w=960&fit=max"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50732864",
-          "author": "vishnugupta",
-          "description": "Article URL: https://marcarea.com/weblog/2026/11/04/ai-and-me\nComments URL: https://news.ycombinator.com/item?id=50732864\nPoints: 616\n# Comments: 507",
-          "link": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-          "publishedOn": "2026-12-02T18:00:41.000Z",
-          "wordCount": 821,
-          "title": "The end of freelance web development",
-          "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50730738",
-          "author": "intunderflow",
-          "description": "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\nComments URL: https://news.ycombinator.com/item?id=50730738\nPoints: 1727\n# Comments: 893",
-          "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-          "publishedOn": "2026-12-02T15:52:27.000Z",
-          "wordCount": null,
-          "title": "NSA advises immediate transition to post-quantum cryptography",
-          "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50730556",
-          "author": "jonbaer",
-          "description": "Article URL: https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880\nComments URL: https://news.ycombinator.com/item?id=50730556\nPoints: 556\n# Comments: 1646",
-          "link": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-          "publishedOn": "2026-12-02T15:41:51.000Z",
-          "wordCount": 7047,
-          "title": "Nvidia partners with SpaceX to launch datacenters into space",
-          "imageUrl": "https://image.nextplatform.com/5313884.jpg?imageId=5313884&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50728302",
-          "author": "baud147258",
-          "description": "Article URL: https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this\nComments URL: https://news.ycombinator.com/item?id=50728302\nPoints: 943\n# Comments: 418",
-          "link": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
-          "publishedOn": "2026-12-02T12:37:23.000Z",
-          "wordCount": 4064,
-          "title": "Don't Trust People Who Talk Like This",
-          "imageUrl": "https://substackcdn.com/image/fetch/$s_!XpbK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c709231-b6c6-428f-a67c-1b6b34e25962_1282x1062.png"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50726701",
-          "author": "estebandalelr",
-          "description": "Article URL: https://deepmind.google/models/gemma/cellgemma/\nComments URL: https://news.ycombinator.com/item?id=50726701\nPoints: 568\n# Comments: 113",
-          "link": "https://deepmind.google/models/gemma/cellgemma/",
-          "publishedOn": "2026-12-02T08:41:23.000Z",
-          "wordCount": 1405,
-          "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
-          "imageUrl": "https://lh3.googleusercontent.com/dQ9tFQfbpIo-FZLbCcBjJ7xllFjnY5JFTTBGJTEO1nJMIN0jR23KxCndD5f81bqZw3SY7BWN1XqlclC_tisaqrWFueleAYS8XtrGdDAOQsf2CFX0=w1200-h630-n-nu-rw"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50722317",
-          "author": "United857",
-          "description": "https://berkshirehathaway.com/dec0126.pdf\nhttps://www.nbcnews.com/business/business-news/warren-buffet...\nComments URL: https://news.ycombinator.com/item?id=50722317\nPoints: 1293\n# Comments: 505",
-          "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-          "publishedOn": "2026-12-01T23:04:12.000Z",
-          "wordCount": 21741,
-          "title": "Warren Buffett has died",
-          "imageUrl": "https://image.cnbcfm.com/api/v1/image/104864179-20150331-0014-1180.jpg?v=1784647282&w=1920&h=1080"
         }
       ]
     },

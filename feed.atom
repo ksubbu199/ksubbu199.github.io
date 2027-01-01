@@ -2,10 +2,107 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://ksubbu199.github.io/index.html</id>
     <title>osmos::feed</title>
-    <updated>2027-01-01T00:00:23.802Z</updated>
+    <updated>2027-01-01T06:31:34.419Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://ksubbu199.github.io/index.html"/>
     <link rel="self" href="https://ksubbu199.github.io/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Grok 5]]></title>
+        <id>https://news.ycombinator.com/item?id=51138528</id>
+        <link href="https://spacexsi.com/news/grok-5"/>
+        <updated>2026-12-31T20:43:39.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://spacexsi.com/news/grok-5
+Comments URL: https://news.ycombinator.com/item?id=51138528
+Points: 883
+# Comments: 629]]></summary>
+        <author>
+            <name>jdoliner</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[River-1-Base: 2.66T-parameter open-weight model]]></title>
+        <id>https://news.ycombinator.com/item?id=51136885</id>
+        <link href="https://river.ai/river-1-base"/>
+        <updated>2026-12-31T18:35:42.000Z</updated>
+        <summary type="html"><![CDATA[https://x.com/river_ai_inc/status/2138699338805301254
+Comments URL: https://news.ycombinator.com/item?id=51136885
+Points: 753
+# Comments: 183]]></summary>
+        <author>
+            <name>jasondavies</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Claude Sift Beacon Evidence]]></title>
+        <id>https://news.ycombinator.com/item?id=51134890</id>
+        <link href="https://github.com/DavidBellamy/claude-sift-beacon-evidence"/>
+        <updated>2026-12-31T16:22:24.000Z</updated>
+        <summary type="html"><![CDATA[https://x.com/DavidRBellamy/status/2138458339247833340
+Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain:
+https://www.tomshardware.com/tech-industry/cyber-security/cl...
+Chat titles and location data erroneously shared with fraud prevention provider:
+https://support.claude.com/en/articles/19350237-chat-titles-...
+Comments URL: https://news.ycombinator.com/item?id=51134890
+Points: 801
+# Comments: 601]]></summary>
+        <author>
+            <name>saaaaaam</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ChatGPT Desktop uploads local code with training and analytics off]]></title>
+        <id>https://news.ycombinator.com/item?id=51133672</id>
+        <link href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"/>
+        <updated>2026-12-31T15:01:25.000Z</updated>
+        <summary type="html"><![CDATA[https://github.com/openai/codex/issues/71902
+https://x.com/thsottiaux/status/2138705110570336332
+Comments URL: https://news.ycombinator.com/item?id=51133672
+Points: 1368
+# Comments: 479]]></summary>
+        <author>
+            <name>ff00rr</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Tell HN: Happy New Year]]></title>
+        <id>https://news.ycombinator.com/item?id=51130763</id>
+        <link href="https://news.ycombinator.com/item?id=51130763"/>
+        <updated>2026-12-31T10:11:24.000Z</updated>
+        <summary type="html"><![CDATA[from sympy import nextprime
+print(nextprime(2017))
+Comments URL: https://news.ycombinator.com/item?id=51130763
+Points: 743
+# Comments: 254]]></summary>
+        <author>
+            <name>pranshuchittora</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate]]></title>
+        <id>https://news.ycombinator.com/item?id=51130327</id>
+        <link href="https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite"/>
+        <updated>2026-12-31T09:16:33.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite
+Comments URL: https://news.ycombinator.com/item?id=51130327
+Points: 507
+# Comments: 514]]></summary>
+        <author>
+            <name>vrganj</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Claude Sift Beacon Evidence]]></title>
+        <id>https://news.ycombinator.com/item?id=51130170</id>
+        <link href="https://github.com/DavidBellamy/claude-sift-beacon-evidence"/>
+        <updated>2026-12-31T08:50:46.000Z</updated>
+        <summary type="html"><![CDATA[https://x.com/DavidRBellamy/status/2138458339247833340
+Comments URL: https://news.ycombinator.com/item?id=51130170
+Points: 1350
+# Comments: 2]]></summary>
+        <author>
+            <name>jacquesm</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Anthropic replaced the spyware Umber Finch with another: Glistening Summit]]></title>
         <id>https://news.ycombinator.com/item?id=51127182</id>
@@ -44,6 +141,19 @@ Points: 522
 # Comments: 420]]></summary>
         <author>
             <name>mraniki</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Down the USB-C rabbit hole]]></title>
+        <id>https://news.ycombinator.com/item?id=51121362</id>
+        <link href="https://chuck.is/usb-c/"/>
+        <updated>2026-12-30T17:21:28.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://chuck.is/usb-c/
+Comments URL: https://news.ycombinator.com/item?id=51121362
+Points: 509
+# Comments: 315]]></summary>
+        <author>
+            <name>speckx</name>
         </author>
     </entry>
     <entry>
@@ -4213,45 +4323,6 @@ Points: 627
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The end of freelance web development]]></title>
-        <id>https://news.ycombinator.com/item?id=50732864</id>
-        <link href="https://marcarea.com/weblog/2026/11/04/ai-and-me"/>
-        <updated>2026-12-02T18:00:41.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://marcarea.com/weblog/2026/11/04/ai-and-me
-Comments URL: https://news.ycombinator.com/item?id=50732864
-Points: 616
-# Comments: 507]]></summary>
-        <author>
-            <name>vishnugupta</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[NSA advises immediate transition to post-quantum cryptography]]></title>
-        <id>https://news.ycombinator.com/item?id=50730738</id>
-        <link href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"/>
-        <updated>2026-12-02T15:52:27.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
-Comments URL: https://news.ycombinator.com/item?id=50730738
-Points: 1727
-# Comments: 893]]></summary>
-        <author>
-            <name>intunderflow</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Nvidia partners with SpaceX to launch datacenters into space]]></title>
-        <id>https://news.ycombinator.com/item?id=50730556</id>
-        <link href="https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880"/>
-        <updated>2026-12-02T15:41:51.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880
-Comments URL: https://news.ycombinator.com/item?id=50730556
-Points: 556
-# Comments: 1646]]></summary>
-        <author>
-            <name>jonbaer</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[One Debate Every Investor Must Watch!]]></title>
         <id>https://www.youtube.com/shorts/hFoQRTRGukg</id>
         <link href="https://www.youtube.com/shorts/hFoQRTRGukg"/>
@@ -4259,46 +4330,6 @@ Points: 556
         <summary type="html"><![CDATA[Two contrasting perspectives on the future of India's wealth creation.Akshat Shrivastava, investor and founder of Wisdom Hatch, and Harsh Madhusudan, equity ...]]></summary>
         <author>
             <name>Think School</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Don't Trust People Who Talk Like This]]></title>
-        <id>https://news.ycombinator.com/item?id=50728302</id>
-        <link href="https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this"/>
-        <updated>2026-12-02T12:37:23.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this
-Comments URL: https://news.ycombinator.com/item?id=50728302
-Points: 943
-# Comments: 418]]></summary>
-        <author>
-            <name>baud147258</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[CellGemma – Model built to help accelerate discovery of new cancer therapies]]></title>
-        <id>https://news.ycombinator.com/item?id=50726701</id>
-        <link href="https://deepmind.google/models/gemma/cellgemma/"/>
-        <updated>2026-12-02T08:41:23.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://deepmind.google/models/gemma/cellgemma/
-Comments URL: https://news.ycombinator.com/item?id=50726701
-Points: 568
-# Comments: 113]]></summary>
-        <author>
-            <name>estebandalelr</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Warren Buffett has died]]></title>
-        <id>https://news.ycombinator.com/item?id=50722317</id>
-        <link href="https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"/>
-        <updated>2026-12-01T23:04:12.000Z</updated>
-        <summary type="html"><![CDATA[https://berkshirehathaway.com/dec0126.pdf
-https://www.nbcnews.com/business/business-news/warren-buffet...
-Comments URL: https://news.ycombinator.com/item?id=50722317
-Points: 1293
-# Comments: 505]]></summary>
-        <author>
-            <name>United857</name>
         </author>
     </entry>
     <entry>
